@@ -27,9 +27,11 @@ test('an approved batch activates only on a real, non-future release date', () =
   }
   assert.equal(policy.publicPostDate(post, 'approved-post', '2026-12-01', '2026-12-01'), '2026-12-01');
   assert.ok(policy.validatePost({...post, date: '2026-12-01'}, 'approved-post').length);
-  assert.equal(policy.getReleaseDate({BLOG_RELEASE_DATE: '2026-12-01', BLOG_PREVIEW: 'true'}), undefined);
-  assert.equal(policy.getReleaseDate({BLOG_RELEASE_DATE: '2026-12-01', VERCEL_ENV: 'preview'}), undefined);
-  assert.equal(policy.getReleaseDate({BLOG_RELEASE_DATE: '2026-12-01'}), '2026-12-01');
+  assert.equal(policy.getReleaseDate({BLOG_PREVIEW: 'true'}), undefined);
+  assert.equal(policy.getReleaseDate({VERCEL_ENV: 'preview'}), undefined);
+  assert.equal(policy.getReleaseDate({VERCEL_ENV: 'production'}), '2026-12-01');
+  assert.equal(policy.getReleaseDate({VERCEL_ENV: 'development'}), undefined);
+  assert.equal(policy.getReleaseDate({}), '2026-12-01');
   assert.equal(policy.publicPostDate(sample, 'draft-post', '2026-12-01', '2026-12-01'), undefined);
 });
 

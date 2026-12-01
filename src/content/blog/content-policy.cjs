@@ -18,8 +18,8 @@ function dateString(value) {
 }
 // A hosted Vercel preview must never activate the approved production batch.
 function getReleaseDate(env = process.env) {
-  if (env.BLOG_PREVIEW === "true" || env.VERCEL_ENV === "preview") return undefined;
-  return dateString(env.BLOG_RELEASE_DATE);
+  if (env.BLOG_PREVIEW === "true" || (env.VERCEL_ENV && env.VERCEL_ENV !== "production")) return undefined;
+  return "2026-12-01"; // First production release of the approved 500-article batch (UTC).
 }
 
 function validatePost(data, slug) {

@@ -85,7 +85,7 @@ AI-generated illustrations must be disclosed and never represented as photograph
 
 The prior staging pass prepared 418 individually revised educational and historical match articles from a frozen 503-draft membership snapshot. 421 source drafts have received individual editorial review; the venue average/par manuscript has additionally been consolidated into the existing venue URL, the probable/confirmed playing-XI manuscript is consolidated into its existing guide, and probability-interpretation material is consolidated into the match-prediction guide. That prior pass left 82 manuscripts outside staging. All 418 staged articles have also passed an independent scoped source/arithmetic audit; this is not publication approval. The hit-wicket article is expressly MCC-scoped and no longer asserts the disputed cross-reference interpretation.
 
-This batch selects 500 approved articles: 418 already in the repository and 82 additionally sourced from the manuscript collection. Consolidated topics do not get duplicate URLs. The approval is for this PR and does not authorize merging, deployment or indexing. Full manual visual review remains outstanding. Local Chromium cannot start under this environment's socket restriction; HTML tests are not a substitute for visual QA. Independent review corrected a VJD report-date wording issue; all current staged articles have completed scoped second factual/arithmetic review. Private source pages and provenance manifests must never enter this public repository.
+This batch selects 500 approved articles: 418 already in the repository and 82 additionally sourced from the manuscript collection. Consolidated topics do not get duplicate URLs. The initial PR staged the full batch; the subsequent approved production deployment makes its articles crawlable. Full manual visual review remains outstanding. Local Chromium cannot start under this environment's socket restriction; HTML tests are not a substitute for visual QA. Independent review corrected a VJD report-date wording issue; all current staged articles have completed scoped second factual/arithmetic review. Private source pages and provenance manifests must never enter this public repository.
 
 ## Release checklist
 
@@ -99,22 +99,17 @@ This batch selects 500 approved articles: 418 already in the repository and 82 a
 
 ## Approved batch and sitemap
 
-An article with `status: approved` is approved for this batch but is not deployed
-automatically. Do not give an approved Markdown file a `date` or `updated`: the
-configured `BLOG_RELEASE_DATE` supplies its first publication date. Configure
-that variable only in an authorized production build, using the actual first
-public date in UTC (`YYYY-MM-DD`). Keep that date fixed in later builds. Missing,
-invalid, and future dates do not activate the batch. Hosted Vercel previews
-cannot activate it, and local `BLOG_PREVIEW=true` remains noindex with an empty
-sitemap.
+The approved 500-article batch is activated by a normal production deployment.
+No environment variable is needed. The content policy records its first public
+date, 2026-12-01 UTC, and later builds must retain that date. Hosted Vercel previews
+and development deployments do not activate the batch. Explicit local editorial
+preview (`BLOG_PREVIEW=true`) remains noindex with an empty sitemap.
 
 The production build derives the blog index, real article routes and sitemap
 entries from the same content policy. `npm run test:export` checks an exact
 match, unique sitemap URLs, canonical page URLs, indexability, Article
 structured data, and dates. Keep the four active legacy blog URLs and the
-five legacy archive URLs; archive URLs are not in the sitemap. Review both
-the normal release-disabled build and a local release-enabled simulation
-before merging. Do not submit to Search Console before the production URLs
+five legacy archive URLs; archive URLs are not in the sitemap. Review the normal production build and the local editorial preview before merging. Do not submit to Search Console before the production URLs
 are served and verified.
 
 ## Organic growth
