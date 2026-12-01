@@ -1,7 +1,7 @@
 ---
 title: "How to read an IPL bowling leaderboard"
 excerpt: "Read IPL bowling tables correctly by separating season wickets, best figures, bowling average, economy and strike rate, with a worked comparison."
-status: draft
+status: approved
 ---
 
 An IPL bowling table can tell you who has taken the most wickets, who has conceded the fewest runs per over, or who has taken wickets most frequently. Start with the column being ranked. Each answers a different question.

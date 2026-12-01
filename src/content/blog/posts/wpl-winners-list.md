@@ -1,7 +1,7 @@
 ---
 title: "WPL winners 2023–2026: captains and final results"
 excerpt: "Four editions, two champion franchises, every final result and the historical RCB name distinction."
-status: draft
+status: approved
 ---
 
 *Complete through WPL 2026. Checked on 14 November 2026.*

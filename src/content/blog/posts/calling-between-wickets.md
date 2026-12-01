@@ -1,7 +1,7 @@
 ---
 title: "Calling between wickets yes no wait and shared decisions"
 excerpt: "Understand yes, no and wait calls, shared running decisions, and why communication errors differ from the rules deciding a run-out."
-status: draft
+status: approved
 ---
 
 A run between wickets is a shared action, even when only one batter has struck the ball. One player can see a gap and be ready to move while the other is still trying to locate the ball. Calling is the bridge between those two views.

@@ -1,7 +1,7 @@
 ---
 title: "England vs India, 2017 Women’s World Cup final: a chase overturned"
 excerpt: "India needed 38 from 43 balls before wickets transformed the 2017 final; this explains Shrubsole’s role and the nine-run margin."
-status: draft
+status: approved
 ---
 
 England beat India by nine runs in the Women's ODI World Cup final at Lord's on 23 July 2017. England made 228/7, and India were dismissed for 219 with eight balls unused. Anya Shrubsole took 6/46, while Punam Raut's 86 and Harmanpreet Kaur's 51 had earlier put India in a strong position. [BCCI match report](https://www.bcci.tv/news/article/england-beat-india-in-gripping-final-to-win-world-cup)

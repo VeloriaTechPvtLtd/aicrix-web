@@ -1,7 +1,7 @@
 ---
 title: "Red soil vs black soil cricket pitches explained"
 excerpt: "Why soil colour alone cannot predict pace, bounce or turn, and which observations make a pitch report useful."
-status: draft
+status: approved
 ---
 
 ## Red or black is a starting description

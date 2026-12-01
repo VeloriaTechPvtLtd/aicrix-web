@@ -1,7 +1,7 @@
 ---
 title: "Deepti Sharma WPL stats through 2026: runs, wickets and workload"
 excerpt: "A season-by-season view of Deepti’s WPL batting peak, bowling workload and changing match roles."
-status: draft
+status: approved
 ---
 
 Deepti Sharma’s WPL career through the completed 2026 season contains 638 runs and 34 wickets in 33 matches for UP Warriorz. The headline describes genuine involvement in both disciplines, but the seasons differ substantially. Her exceptional 2024 batting return and her reduced 2026 bowling volume should not disappear inside one career average. [Career ledger](https://www.cricbuzz.com/profiles/11098/deepti-sharma).

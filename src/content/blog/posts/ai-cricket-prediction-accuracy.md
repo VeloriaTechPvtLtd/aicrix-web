@@ -1,7 +1,7 @@
 ---
 title: "How to check AI cricket prediction accuracy"
 excerpt: "Audit cricket prediction claims with locked forecasts, clear exclusions, fair baselines and worked error calculations."
-status: draft
+status: approved
 ---
 
 A claim that an AI cricket predictor is accurate is incomplete until it says what was predicted, when the prediction was made and how the result was scored. Picking a match winner, estimating a player’s points and naming a top-three performer are different tasks. One percentage cannot summarize all three.

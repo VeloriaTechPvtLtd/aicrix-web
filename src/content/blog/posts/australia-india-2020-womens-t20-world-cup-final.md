@@ -1,7 +1,8 @@
 ---
 title: "Australia vs India, 2020 Women’s T20 World Cup final: two decisive powerplays"
 excerpt: "Australia’s opening stand and India’s early wickets explain the 2020 final, with the concussion replacement and attendance kept in context."
-status: draft
+seoTitle: "Australia vs India: 2020 Women’s T20 World Cup Final Powerplays"
+status: approved
 ---
 
 Australia beat India by 85 runs in the Women's T20 World Cup final at the Melbourne Cricket Ground on 8 March 2020. Australia scored 184/4 before bowling India out for 99. Alyssa Healy made 75 from 39 balls, Beth Mooney finished unbeaten on 78 from 54, and Megan Schutt took 4/18. [Cricket Australia match report](https://www.cricket.com.au/news/3306109)

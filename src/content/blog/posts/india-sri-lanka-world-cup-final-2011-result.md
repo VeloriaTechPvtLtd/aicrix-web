@@ -1,7 +1,7 @@
 ---
 title: "India vs Sri Lanka 2011 World Cup final result and chase"
 excerpt: "Follow the 2011 World Cup final through Sri Lanka\u2019s late surge, India\u2019s recovery partnerships and the 275-run target."
-status: draft
+status: approved
 ---
 
 **India beat Sri Lanka by six wickets in the men’s ODI World Cup final at Wankhede Stadium, Mumbai, on 2 April 2011.** Sri Lanka made 274/6; India reached 277/4 in 48.2 overs, with ten legal deliveries unused. MS Dhoni was Player of the Match. [Complete match scorecard](https://cricketdatabase.com/matches/2011-04-02-india-v-sri-lanka).

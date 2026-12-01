@@ -1,7 +1,8 @@
 ---
 title: "Australia vs England, 2022 Women’s World Cup final: Healy, Sciver and the partnerships"
 excerpt: "Healy’s 170 and Sciver’s unbeaten 148 illustrate how partnerships shaped the 2022 World Cup final."
-status: draft
+seoTitle: "Australia vs England: 2022 Women’s World Cup Final"
+status: approved
 ---
 
 Australia won the Women's ODI World Cup final at Hagley Oval in Christchurch on 3 April 2022, defeating England by 71 runs. Alyssa Healy's 170 helped Australia reach 356/5. England were dismissed for 285 despite Nat Sciver remaining unbeaten on 148. Australia completed the tournament with nine wins from nine matches and claimed their seventh title. [Cricket Australia match report](https://www.cricket.com.au/news/3315925)

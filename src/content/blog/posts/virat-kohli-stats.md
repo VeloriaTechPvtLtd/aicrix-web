@@ -1,7 +1,7 @@
 ---
 title: "Virat Kohli stats by format and career stage"
 excerpt: "Kohli’s completed Test and T20I records, active ODI figures through 13 November 2026, and separate IPL totals."
-status: draft
+status: approved
 ---
 
 **Virat Kohli had scored 28,608 international runs and 86 international centuries through India’s ODI against New Zealand on 13 November 2026.** That combines 9,230 Test runs, 15,190 ODI runs and 4,188 T20I runs. His IPL record is listed separately because franchise matches do not count as internationals. The format totals match the [Cricbuzz profile](https://www.cricbuzz.com/profiles/1413/virat-kohli-c) and [the format-filtered ODI ledger](https://www.cricbuzz.com/profiles/1413/virat-kohli/all-matches/batting?matchType=2).

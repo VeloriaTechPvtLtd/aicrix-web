@@ -1,7 +1,7 @@
 ---
 title: "1998 KnockOut final: Kallis and Cronje deliver South Africa\u2019s title"
 excerpt: "A five-wicket haul and a repaired chase helped South Africa overcome Philo Wallace\u2019s century in Dhaka."
-status: draft
+status: approved
 ---
 
 South Africa beat West Indies by four wickets in Dhaka on 1 November 1998 to win the first edition of the competition later known as the Champions Trophy. Jacques Kallis’s bowling and Hansie Cronje’s unbeaten innings shaped different halves of the final.

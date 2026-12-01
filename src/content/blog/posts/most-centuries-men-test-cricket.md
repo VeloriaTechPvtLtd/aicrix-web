@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in men’s Tests: the complete 30-hundred club"
 excerpt: "All 17 batters at the dated cutoff, preserved ties and why full-career records differ from ball-by-ball samples."
-status: draft
+status: approved
 ---
 
 **Sachin Tendulkar holds the men’s Test record with 51 centuries.** His 100 international hundreds include 49 in ODIs, so 100 is not his Test total. [ICC Hall of Fame profile](https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-sachin-tendulkar?appview=true)

@@ -1,7 +1,7 @@
 ---
 title: "Hybrid cricket pitches construction and format rules"
 excerpt: "Learn what hybrid cricket pitches contain, why clubs consider them, and how surface construction differs from match behaviour and permission."
-status: draft
+status: approved
 ---
 
 A hybrid cricket pitch combines natural grass with synthetic reinforcement. It is not simply another name for a wholly artificial playing strip, and the word “hybrid” does not tell you whether the next match will be high-scoring, seam-friendly or dominated by spin.

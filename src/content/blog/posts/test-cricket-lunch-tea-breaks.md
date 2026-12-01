@@ -1,7 +1,7 @@
 ---
 title: "Test cricket lunch and tea breaks explained"
 excerpt: "Understand Test lunch and tea durations, early intervals and late breaks, with a practical checklist for following official restart updates."
-status: draft
+status: approved
 ---
 
 You return to a Test broadcast at the advertised restart time, but the players are still in the pavilion. Or you expect lunch and find the last batting pair still defending. The useful question is not simply how long the break lasts. First establish whether the interval has started, whether its timing changed, and which match conditions apply.

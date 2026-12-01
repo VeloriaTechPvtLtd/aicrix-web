@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs South Africa 2023: the one-wicket finish"
 excerpt: "South Africa had balls to spare but only one wicket left. Markram’s 91, Pakistan’s late wickets and the final pair’s eleven runs explained."
-status: draft
+status: approved
 ---
 
 South Africa beat Pakistan by one wicket at MA Chidambaram Stadium in Chennai on 27 October 2023. Pakistan were all out for 270 in 46.4 overs; South Africa reached 271/9 in 47.2. This was Match 26 of the men's ODI World Cup, not a T20 international. [BCCI match details](https://www.bcci.tv/matches/216777/More/match-details).

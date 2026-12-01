@@ -1,7 +1,7 @@
 ---
 title: "Dead ball rules and whether the delivery counts"
 excerpt: "A dead ball does not always mean another delivery. Learn how timing, readiness and distraction affect the score and legal-ball count."
-status: draft
+status: approved
 ---
 
 Dead ball means that play on that ball has ended. It does not automatically erase the delivery, remove runs or require the bowler to bowl again. A boundary is an everyday counterexample: the ball becomes dead, but an otherwise valid delivery still counts.

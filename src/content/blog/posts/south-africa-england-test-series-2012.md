@@ -1,7 +1,7 @@
 ---
 title: "South Africa’s 2012 Test series win in England"
 excerpt: "The Oval, Headingley and Lord’s produced different contests on the way to a 2–0 result and the top Test ranking."
-status: draft
+status: approved
 ---
 
 South Africa won the 2012 Test series in England 2–0 and took the top position in the ICC Test team rankings. They won the first and third matches, with a draw between them. Hashim Amla’s unbeaten 311 belonged to The Oval, not the deciding match at Lord’s. [ICC series report](https://www.icc-cricket.com/news/south-africa-claim-famous-win-over-england), [ICC Oval assessment](https://www.icc-cricket.com/news/kallis-rises-to-second-in-reliance-icc-test-batting-rankings)

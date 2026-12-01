@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs Netherlands 2026: Faheem’s late rescue"
 excerpt: "Pakistan chased 148 with three balls left. Examine the collapse to 114/7 and Faheem Ashraf’s boundary-heavy rescue in Colombo."
-status: draft
+status: approved
 ---
 
 Pakistan beat the Netherlands by three wickets in the opening match of the 2026 men's T20 World Cup at the Sinhalese Sports Club Ground in Colombo on 7 February. The Netherlands were dismissed for 147 in 19.5 overs; Pakistan reached 148/7 in 19.3. Faheem Ashraf was Player of the Match for an unbeaten 29 from 11 balls. [BCCI match record](https://www.bcci.tv/matches/3fcda428-d2d2-4b8e-859b-ebe32b249acf/pakistan-vs-netherlands/match-details).

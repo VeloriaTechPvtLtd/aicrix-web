@@ -1,7 +1,7 @@
 ---
 title: "Most international centuries: the complete 60-hundred club"
 excerpt: "Six men, their Test, ODI and T20I components, and why format leaders differ from the combined record."
-status: draft
+status: approved
 ---
 
 Sachin Tendulkar leads men’s international cricket with 100 centuries: 51 in Tests and 49 in ODIs. Six batters have reached at least 60 hundreds across recognised Tests, ODIs and T20Is as checked on 14 November 2026.

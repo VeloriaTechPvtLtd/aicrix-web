@@ -1,7 +1,7 @@
 ---
 title: "Double bounce and off pitch deliveries in cricket"
 excerpt: "Learn when a second bounce is a no-ball, why the popping crease and wicket line differ, and when a stopped or unreachable delivery becomes dead."
-status: draft
+status: approved
 ---
 
 A delivery bouncing twice is not automatically judged by where the batter happens to stand. The second bounce’s position relative to the popping crease matters. A ball landing off the pitch has a different cutoff: the line of the striker’s wicket. A ball that stops short introduces a further distinction between no-ball and dead ball.

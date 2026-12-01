@@ -1,7 +1,7 @@
 ---
 title: "KKR vs GT IPL 2026 results: the two matches compared"
 excerpt: "Compare the Ahmedabad chase with Kolkata’s 247-run innings, Gill’s similar contributions and the different outcomes."
-status: draft
+status: approved
 ---
 
 Kolkata Knight Riders and Gujarat Titans took **one win each in the two IPL 2026 matches compared here**. Gujarat won the first match in Ahmedabad by five wickets; Kolkata won the return at Eden Gardens by 29 runs. The same side batted first both times, but KKR's second total was substantially harder to chase.

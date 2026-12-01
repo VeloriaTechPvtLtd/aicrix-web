@@ -1,7 +1,7 @@
 ---
 title: "Bouncers per over in Tests ODIs and T20Is explained"
 excerpt: "Compare men's Test, ODI and T20I bouncer limits, why a high wide counts, and how the quota differs from dangerous-bowling rules."
-status: draft
+status: approved
 ---
 
 In men's international cricket, the allowance is **one fast short delivery per over in T20Is and two in Tests and ODIs**. A delivery can use that allowance even when it is called wide. The allowance belongs to the over, not to each batter who faces a ball.

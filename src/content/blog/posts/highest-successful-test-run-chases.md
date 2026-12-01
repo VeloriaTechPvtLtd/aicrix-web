@@ -1,7 +1,7 @@
 ---
 title: "Highest successful Test chases: the four 400-run finishes"
 excerpt: "Why targets and final totals rank India’s 1976 chase differently from Australia’s 1948 win."
-status: draft
+status: approved
 ---
 
 West Indies’ 418/7 against Australia in Antigua in 2003 leads the successful men’s Test fourth-innings totals in the record ledger checked on 13 November 2026. Four winning innings reach 400. But the table needs two score columns: the target and the total actually recorded at the finish are not always identical.

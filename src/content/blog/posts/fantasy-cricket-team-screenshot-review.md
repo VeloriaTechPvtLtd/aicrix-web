@@ -1,7 +1,7 @@
 ---
 title: "How to review a fantasy cricket team screenshot"
 excerpt: "Check fixture identity, player names and captain markers before trusting a fantasy team screenshot review, with a worked example of an ambiguous import."
-status: draft
+status: approved
 ---
 
 **Before judging a fantasy team, check that the review contains the team you actually selected.** A screenshot can preserve a lineup, but cropped names, missing match details and unclear captain markers can leave essential information unresolved. A polished verdict does not repair those gaps.

@@ -1,7 +1,7 @@
 ---
 title: "Rohit Sharma’s last 10 ODI innings through 13 November 2026"
 excerpt: "A dated ten-innings table shows 502 runs, two hundreds and two ducks, with calculations that distinguish this sample from career form."
-status: draft
+status: approved
 ---
 
 Rohit Sharma’s ten most recent ODI batting innings through 13 November 2026 produced **502 runs from 477 balls**, with a batting average of **50.20** and strike rate of **105.24**. All ten innings ended in dismissal. This is a frozen form snapshot, not a live statistic or his career record.

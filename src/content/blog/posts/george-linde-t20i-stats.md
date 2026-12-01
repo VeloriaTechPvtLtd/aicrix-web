@@ -1,7 +1,7 @@
 ---
 title: "George Linde T20I record: batting, bowling and opportunities"
 excerpt: "Read Linde’s T20I batting and bowling totals alongside the Durban all-round performance and a tour with three batting innings in five appearances."
-status: draft
+status: approved
 ---
 
 George Linde's men's T20I record stood at **403 runs and 35 wickets in 37 matches** at the 14 November 2026 check. The South African all-rounder bats left-handed and bowls slow left-arm orthodox spin. His batting and bowling totals describe different opportunities: he had batted in 26 innings and bowled in 36. [Career profile](https://www.cricbuzz.com/profiles/10187/george-linde) · [ICC player identity](https://www.icc-cricket.com/rankings/57533/george-linde)

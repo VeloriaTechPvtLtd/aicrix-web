@@ -1,7 +1,7 @@
 ---
 title: "Most sixes in an IPL innings: the seven 12-plus performances"
 excerpt: "Gayle’s 17, the tied ranks and why equal boundary counts do not mean equal innings."
-status: draft
+status: approved
 ---
 
 Chris Gayle holds the IPL individual-innings sixes record with **17**, struck for Royal Challengers Bangalore against Pune Warriors India on 23 April 2013. His unbeaten 175 contained 102 runs from sixes alone. The [official match report](https://www.iplt20.com/news/article/report-match-31-rcb-vs-pwi) records the innings and its 17 sixes.

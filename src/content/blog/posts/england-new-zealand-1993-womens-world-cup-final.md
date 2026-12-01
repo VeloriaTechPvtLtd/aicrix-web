@@ -1,7 +1,7 @@
 ---
 title: "England vs New Zealand, 1993 Women’s World Cup final: the late acceleration"
 excerpt: "Chamberlain’s rapid contribution lifted England’s total before a restrictive defence at Lord’s."
-status: draft
+status: approved
 ---
 
 England won the 1993 Women’s World Cup final at Lord’s on 1 August by 67 runs. Janette Brittin’s 48 and Carole Hodges’s 45 established the innings, before Jo Chamberlain’s 38 from 33 balls helped England reach 195/5. [Lord’s historical account](https://www.lords.org/lords/our-history/father-time-wall/1993-england-beat-new-zealand-in-the-women-s-world)

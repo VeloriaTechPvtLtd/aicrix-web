@@ -1,7 +1,7 @@
 ---
 title: "IPL 2026 Orange Cap: winner and final run leaderboard"
 excerpt: "Sooryavanshi led with 776 runs. Compare the final top ten, the 563-run tie and the difference between innings and dismissals."
-status: draft
+status: approved
 ---
 
 ## Vaibhav Sooryavanshi finished first with 776 runs

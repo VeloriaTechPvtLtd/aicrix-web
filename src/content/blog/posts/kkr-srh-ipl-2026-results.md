@@ -1,7 +1,7 @@
 ---
 title: "KKR vs SRH IPL 2026: two results and contrasting recoveries"
 excerpt: "The Kolkata and Hyderabad scorecards explain a 1–1 split without turning two matches into a prediction."
-status: draft
+status: approved
 ---
 
 **KKR and Sunrisers Hyderabad won one meeting each in IPL 2026.** SRH won by 65 runs at Eden Gardens on 2 April; KKR won by seven wickets in Hyderabad on 3 May. The visiting side won both games, but in different ways: one defended 226, while the other chased a target of 166. [KKR’s completed fixture listing](https://www.kkr.in/scores-fixtures)

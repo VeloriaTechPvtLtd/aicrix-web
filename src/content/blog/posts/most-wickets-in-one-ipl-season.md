@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in one IPL season: Bravo and Harshal’s 32"
 excerpt: "The four campaigns with at least 29 wickets through 2026, their workloads and why a Purple Cap is not always a record."
-status: draft
+status: approved
 ---
 
 *Records through the completed 2026 IPL season. Checked on 14 November 2026.*

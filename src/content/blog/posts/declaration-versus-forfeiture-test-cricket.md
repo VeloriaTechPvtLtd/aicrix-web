@@ -1,7 +1,7 @@
 ---
 title: "Declaration versus forfeiture in Test cricket"
 excerpt: "Learn when a captain can declare or forfeit an innings, why the final innings is excluded under 2026 rules, and how each decision changes the target."
-status: draft
+status: approved
 ---
 
 **A declaration closes an innings that has begun; a forfeiture gives up an innings before it starts.** Neither should be confused with conceding the match. Under the 2026 MCC Laws and October 2026 ICC men’s Test conditions, neither option is available for the final innings of the match.

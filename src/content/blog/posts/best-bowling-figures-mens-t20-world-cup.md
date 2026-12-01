@@ -1,7 +1,7 @@
 ---
 title: "Best bowling figures in the men’s T20 World Cup through 2026"
 excerpt: "All fourteen five-or-more-wicket innings through the 2026 men’s tournament, with tied figures and overs notation explained."
-status: draft
+status: approved
 ---
 
 **Ajantha Mendis’s 6/8 against Zimbabwe remains the best bowling return in a men’s T20 World Cup innings through the completed 2026 tournament.** Rangana Herath’s 5/3 is the least expensive five-wicket haul, but six wickets place Mendis ahead when ranking innings figures. [ICC historical record](https://www.icc-cricket.com/news/game-changers-and-record-makers-statistical-standouts-from-the-icc-men-s-t20-world-cups), [record review updated 20 August 2026](https://www.sportsadda.asia/cricket/features/most-wickets-in-t20-world-cup/).

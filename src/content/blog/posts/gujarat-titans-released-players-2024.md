@@ -1,7 +1,7 @@
 ---
 title: "Gujarat Titans\u2019 IPL 2024 releases and Hardik Pandya\u2019s separate trade"
 excerpt: "GT released eight players before IPL 2024. Hardik\u2019s later trade and Shami\u2019s injury replacement belonged to different roster stages."
-status: draft
+status: approved
 ---
 
 Gujarat Titans released **eight players** ahead of IPL 2024. Hardik Pandya’s departure was a separate trade to Mumbai Indians, not a ninth name on that release list.

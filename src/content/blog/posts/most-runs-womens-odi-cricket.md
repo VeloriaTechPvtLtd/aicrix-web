@@ -1,7 +1,7 @@
 ---
 title: "Most runs in women’s ODIs: the complete 6,000-run club"
 excerpt: "Mithali Raj, Stafanie Taylor and the threshold boundary, with clearly attributed career records."
-status: draft
+status: approved
 ---
 
 Mithali Raj leads women’s ODI career run-scoring with 7,805 runs. The complete 6,000-run group in the all-time ledger checked on 14 November 2026 contains two players: Raj and West Indies’ Stafanie Taylor. This is an ODI-only record, not a combined international tally or a Women’s World Cup leaderboard. [ACS career list](https://stats.acscricket.com/Records/Womens_ODI/Overall/Players/Most_Career_Runs.html).

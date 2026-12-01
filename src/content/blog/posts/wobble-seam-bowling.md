@@ -1,7 +1,7 @@
 ---
 title: "Wobble seam bowling flight bounce and uncertainty"
 excerpt: "Separate swing in flight from movement after the bounce, and understand what a wobbling seam does and does not tell you."
-status: draft
+status: approved
 ---
 
 A ball can curve before it bounces, change direction after it lands, or do a little of both. Calling all three things “swing” makes wobble-seam bowling harder to understand than it needs to be. The useful starting point is to separate the ball’s seam presentation from the movement that eventually results.

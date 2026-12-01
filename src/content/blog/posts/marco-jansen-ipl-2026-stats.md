@@ -1,7 +1,7 @@
 ---
 title: "Marco Jansen’s IPL 2026 record"
 excerpt: "Thirteen appearances produced twelve bowling innings and five batting innings, so the season needs more than a match count."
-status: draft
+status: approved
 ---
 
 Marco Jansen finished IPL 2026 with **nine wickets and 51 runs in 13 appearances** for Punjab Kings. His season included 12 bowling innings and five batting innings, which makes the opportunity counts essential to reading the totals. [Official PBKS statistics](https://www.punjabkingsipl.in/players/69409-marco-jansen-profile), [innings ledger](https://iplrecords.com/players/ipl-2026/marco-jansen)

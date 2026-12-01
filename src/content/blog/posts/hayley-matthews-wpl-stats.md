@@ -1,7 +1,7 @@
 ---
 title: "Hayley Matthews’ WPL record through 2026"
 excerpt: "Career batting and bowling totals, plus a 2026 match that contributed more than half her season runs and wickets."
-status: draft
+status: approved
 ---
 
 Hayley Matthews’ WPL record through the completed 2026 season includes **867 runs and 46 wickets in 34 matches**. Her batting and bowling totals describe separate contributions; combining them into one supposed success percentage would hide their different denominators. [WPL career ledger](https://www.cricbuzz.com/profiles/11256/hayley-matthews-c)

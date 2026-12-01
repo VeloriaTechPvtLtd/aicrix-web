@@ -1,7 +1,7 @@
 ---
 title: "Cricket weather forecasts and why rain chance is not washout chance"
 excerpt: "Read cricket weather forecasts without confusing rain probability, humidity and match status. Includes interval, dew and timestamp examples."
-status: draft
+status: approved
 ---
 
 A weather app’s rain percentage is not the probability that a cricket match will be abandoned. It concerns a defined weather event at a location over a specified period. A washout is a different outcome. Before interpreting the number, check what the weather provider has actually measured or forecast.

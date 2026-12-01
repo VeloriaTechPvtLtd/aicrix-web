@@ -1,7 +1,7 @@
 ---
 title: "IPL 2024 auction: date, venue and major purchases"
 excerpt: "The auction for IPL 2024 took place in December 2023. Here are the confirmed arrangements and five major winning bids."
-status: draft
+status: approved
 ---
 
 The auction for **IPL 2024 was held on 19 December 2023 at the Coca-Cola Arena in Dubai**. The edition name refers to the season the franchises were preparing for, not the calendar year in which the auction happened.

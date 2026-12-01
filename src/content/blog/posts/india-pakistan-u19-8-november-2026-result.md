@@ -1,7 +1,7 @@
 ---
 title: "India vs Pakistan U19, 8 November 2026: two centuries and a recovery"
 excerpt: "Pakistan’s three-wicket group-stage win at Al Amerat, Rajput and Zahoor’s centuries, and the chase from 61/5."
-status: draft
+status: approved
 ---
 
 ## Pakistan recovered from 61/5 to beat India U19

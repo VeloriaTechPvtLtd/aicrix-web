@@ -1,7 +1,7 @@
 ---
 title: "Cricket pitch dimensions and crease distances"
 excerpt: "Understand the 22-yard pitch, bowling and popping creases, and how official measurements differ from the space between the popping creases."
-status: draft
+status: approved
 ---
 
 **A standard cricket pitch is 22 yards long and 10 feet wide, conventionally written as 20.12 metres by 3.05 metres.** Its ends are the bowling creases. [MCC Laws 6 and 7](https://www.lords.org/getattachment/e8b12929-1e84-4927-af4e-2a5875b53589/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29.pdf).

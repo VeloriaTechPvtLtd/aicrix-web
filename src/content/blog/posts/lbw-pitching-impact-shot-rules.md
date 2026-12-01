@@ -1,7 +1,7 @@
 ---
 title: "LBW explained: pitching, impact and the shot attempt"
 excerpt: "Follow every LBW test, separating where the ball lands from where it first hits the batter."
-status: draft
+status: approved
 ---
 
 LBW means leg before wicket, but a ball striking the pad is not enough for dismissal. The umpire has to connect the delivery’s legality, its landing point, contact with the bat, the point of impact and its projected path to the stumps. A failure at one required step can make the batter not out even when another step looks obvious.

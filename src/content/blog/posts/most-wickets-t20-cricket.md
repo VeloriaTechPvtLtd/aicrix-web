@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in men’s T20 cricket: the 500-wicket club"
 excerpt: "The six career leaders at the November 2026 check, Rashid’s milestones and why the Hundred belongs in the broader record."
-status: draft
+status: approved
 ---
 
 **Rashid Khan leads men's T20 cricket with 743 wickets** in the ACS career records checked on 14 November 2026. Sunil Narine is second on 658, ahead of Dwayne Bravo on 631. This is the overall recognized T20 record, not just internationals, the IPL or one World Cup. [ACS career wickets](https://stats.acscricket.com/Records/Twenty20/Overall/Players/Most_Wickets_in_Career.html).

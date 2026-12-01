@@ -1,7 +1,7 @@
 ---
 title: "Brandon King T20I batting record through November 2026"
 excerpt: "King’s international T20 totals, 85 not out against India and recent Sri Lanka series, with averages and batting opportunities explained."
-status: draft
+status: approved
 ---
 
 Brandon King had **2,028 runs in 87 men's T20 internationals** at the 14 November 2026 check. His highest score was **85 not out**, and his record included 14 fifties but no century. These are West Indies international figures, not his combined record across franchise and international T20 cricket. [Career batting record](https://www.crictracker.com/cricket-players/brandon-king/stats/)

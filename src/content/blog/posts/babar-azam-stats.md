@@ -1,7 +1,7 @@
 ---
 title: "Babar Azam ODI stats and 2026 form"
 excerpt: "A dated ODI career record, all eight 2026 innings and the difference between milestones and recent form."
-status: draft
+status: approved
 ---
 
 *Checked on 14 November 2026. ODI figures include the tri-series final against Sri Lanka on 31 October 2026.*

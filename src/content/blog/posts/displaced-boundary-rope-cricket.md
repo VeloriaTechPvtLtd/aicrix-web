@@ -1,7 +1,7 @@
 ---
 title: "Displaced boundary rope and the original boundary position"
 excerpt: "A moved rope does not automatically enlarge the cricket field. See how the original boundary, restoration timing and contact evidence affect the decision."
-status: draft
+status: approved
 ---
 
 **Pushing the boundary rope backwards does not automatically enlarge the field.** Under the [MCC 2026 Laws, 19.3](https://www.lords.org/getattachment/e8b12929-1e84-4927-af4e-2a5875b53589/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29.pdf), the boundary retains its original position when its solid marker is disturbed. The marker must be restored promptly when practical, with restoration during play taking place once the ball is dead.

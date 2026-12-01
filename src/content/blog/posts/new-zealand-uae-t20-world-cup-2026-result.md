@@ -1,7 +1,7 @@
 ---
 title: "New Zealand vs UAE 2026: an unbroken opening chase"
 excerpt: "Seifert and Allen finished a 174-run chase without losing a wicket. Compare UAE’s platform, powerplays and New Zealand’s 28 balls remaining."
-status: draft
+status: approved
 ---
 
 New Zealand beat the UAE by ten wickets at MA Chidambaram Stadium in Chennai on 10 February 2026. After the UAE made 173/6, Tim Seifert and Finn Allen completed an unbroken chase of 175/0 in 15.2 overs. Seifert was Player of the Match. [BCCI match details](https://www.bcci.tv/matches/b98d7b19-c7a4-4530-ba64-089c6c8f0084/new-zealand-vs-united-arab-emirates/match-details).

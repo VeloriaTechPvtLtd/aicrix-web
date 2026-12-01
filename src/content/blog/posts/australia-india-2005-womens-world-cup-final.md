@@ -1,7 +1,7 @@
 ---
 title: "Australia vs India, 2005 Women’s World Cup final: Rolton and the recovery"
 excerpt: "Rolton’s unbeaten century and her partnership with Sthalekar turned a restrained first half into a winning total."
-status: draft
+status: approved
 ---
 
 Australia beat India by 98 runs at Centurion on 10 April 2005 in the Women’s World Cup final. Karen Rolton finished unbeaten on 107 from 128 balls as Australia made 215/4 and won their fifth title. [ICC final-centuries retrospective](https://www.icc-cricket.com/tournaments/world-test-championship/news/memory-lane-the-best-hundreds-seen-in-icc-tournament-finals)

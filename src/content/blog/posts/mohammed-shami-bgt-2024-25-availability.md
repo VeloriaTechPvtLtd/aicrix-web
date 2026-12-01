@@ -1,7 +1,7 @@
 ---
 title: "Why Shami missed the 2024–25 Border-Gavaskar Trophy"
 excerpt: "The dated selection and fitness updates explain why a domestic comeback did not become a Test-tour return."
-status: draft
+status: approved
 ---
 
 Mohammed Shami was absent from India’s original Australia squad in October 2024. By December, after returning to domestic cricket, he was still not cleared for the remaining two Border-Gavaskar Trophy Tests. This is the historical 2024–25 timeline, not a statement about his current fitness. [Original BCCI squad](https://www.bcci.tv/news/article/squads-for-india-s-tour-of-south-africa-border-gavaskar-trophy-announced), [BCCI’s December assessment](https://www.bcci.tv/news/article/medical-fitness-update-mohammed-shami)

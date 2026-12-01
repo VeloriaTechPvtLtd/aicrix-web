@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs England: the 1992 World Cup final explained"
 excerpt: "Pakistan’s rebuilding partnership and late acceleration set up the defence remembered for Wasim Akram’s consecutive wickets."
-status: draft
+status: approved
 ---
 
 Pakistan defeated England by 22 runs at Melbourne on 25 March 1992 to win their first men's ODI World Cup. Imran Khan made 72, Javed Miandad 58, Inzamam-ul-Haq 42 and Wasim Akram 33. The result is often remembered through Akram's bowling, but the batting order had already solved an important problem before England began their chase. [ICC's England–Pakistan World Cup history](https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc-memories-england-v-pakistan)

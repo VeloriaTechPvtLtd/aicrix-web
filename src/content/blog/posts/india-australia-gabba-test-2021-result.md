@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia Gabba Test 2021 result and the 328 chase"
 excerpt: "Trace India\u2019s Gabba victory from the first-innings recovery to the 328-run target and the final-day chase."
-status: draft
+status: approved
 ---
 
 India beat Australia by three wickets at the Gabba on 19 January 2021, winning the four-Test series 2–1. The Brisbane match began on 15 January. Set 328, India finished at 329/7, with Rishabh Pant unbeaten on 89. The target, the final score and the runs still needed on the last morning are three different figures. [ICC final-day report](https://www.icc-cricket.com/news/rishabh-pant-leads-brilliant-india-to-historic-win-at-the-gabba)

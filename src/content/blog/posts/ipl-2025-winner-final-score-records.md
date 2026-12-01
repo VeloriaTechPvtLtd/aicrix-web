@@ -1,7 +1,7 @@
 ---
 title: "IPL 2025 winner, final score and awards"
 excerpt: "How RCB won their first IPL title, the final score and playoff route, and why the season awards tell a different story."
-status: draft
+status: approved
 ---
 
 **Royal Challengers Bengaluru won IPL 2025, defeating Punjab Kings by six runs in the final on 3 June 2025.** RCB scored 190/9 and restricted Punjab to 184/7 at the Narendra Modi Stadium in Ahmedabad. Krunal Pandya was named Player of the Match. [Official IPL final details](https://www.iplt20.com/matches/9d39ed1b-0cee-4eff-a018-e6f7e1e59a17/royal-challengers-bengaluru-vs-punjab-kings/match-details).

@@ -1,7 +1,7 @@
 ---
 title: "Australia vs India women, WACA Test 2026: why the target was 25"
 excerpt: "Four innings, two six-wicket match aggregates and the first-innings lead behind Australia’s ten-wicket win."
-status: draft
+status: approved
 ---
 
 ## Australia won by ten wickets in Perth

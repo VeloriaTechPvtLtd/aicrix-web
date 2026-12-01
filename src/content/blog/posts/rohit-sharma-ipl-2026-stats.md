@@ -1,7 +1,7 @@
 ---
 title: "Rohit Sharma IPL 2026: all nine batting innings"
 excerpt: "The 283-run ledger, two fifties and why the retirement entry changes the batting-average denominator."
-status: draft
+status: approved
 ---
 
 ## Rohit made 283 runs in nine IPL 2026 innings

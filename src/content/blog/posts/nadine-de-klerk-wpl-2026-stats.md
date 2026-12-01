@@ -1,7 +1,7 @@
 ---
 title: "Nadine de Klerk WPL 2026: runs, wickets and opportunity"
 excerpt: "Nine matches, six batting innings and 16 wickets: read the complete all-round ledger without confusing appearances with opportunity."
-status: draft
+status: approved
 ---
 
 Nadine de Klerk finished WPL 2026 with 133 runs and 16 wickets for Royal Challengers Bengaluru, but those totals came from different amounts of opportunity. She bowled in all nine matches and batted in six. Three of those batting innings ended unbeaten, producing an average of 44.33, while her bowling average was 15.69. [Season-specific player record](https://timesofindia.indiatimes.com/sports/cricket/wpl/player-stats/nadine-de-klerk/67302)

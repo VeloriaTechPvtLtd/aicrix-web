@@ -1,7 +1,7 @@
 ---
 title: "Powerplay rules in men’s ODIs and T20Is"
 excerpt: "Compare men's ODI and T20I powerplay fielding restrictions, scheduled phases and shortened-match adjustments without mixing international and league rules."
-status: draft
+status: approved
 ---
 
 A Powerplay limits how many fielders can stand outside the marked fielding-restriction area. The full-length men’s ODI pattern is **two, four, then five outside** across three phases. A full-length men’s T20I allows **two outside for the first six overs, then five** under the normal fielding limit.

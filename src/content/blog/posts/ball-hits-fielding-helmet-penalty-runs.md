@@ -1,7 +1,7 @@
 ---
 title: "Five penalty runs when the ball hits a helmet on the ground"
 excerpt: "Why a ground helmet can cost five runs, when completed runs also count, and how worn helmets and scoring exclusions change the answer."
-status: draft
+status: approved
 ---
 
 A live ball hitting a fielding helmet placed behind the wicketkeeper can add five penalty runs to the batting total. Those five are not necessarily the entire award: qualifying running runs can also count. But neither “helmet means five” nor “five replaces everything else” is a safe universal shortcut.

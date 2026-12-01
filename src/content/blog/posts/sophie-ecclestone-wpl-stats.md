@@ -1,7 +1,7 @@
 ---
 title: "Sophie Ecclestone’s WPL record through 2026"
 excerpt: "Her 43-wicket career record and eight-match 2026 ledger distinguish wickets per appearance from wicket-taking appearances."
-status: draft
+status: approved
 ---
 
 Sophie Ecclestone’s record through WPL 2026 comprises **43 wickets in 33 matches**, with best innings figures of 4/13. This is a WPL-only snapshot, separate from her England bowling record. [Career statistics](https://www.cricbuzz.com/profiles/11531/ecclestone)

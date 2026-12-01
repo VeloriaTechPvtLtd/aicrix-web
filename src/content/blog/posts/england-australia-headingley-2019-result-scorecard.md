@@ -1,7 +1,7 @@
 ---
 title: "England vs Australia Headingley 2019 result and the 359 chase"
 excerpt: "Follow the four-innings calculation behind England\u2019s target of 359 and separate Stokes\u2019s runs, Leach\u2019s survival and the final partnership at Headingley."
-status: draft
+status: approved
 ---
 
 ## Headingley 2019 result

@@ -1,7 +1,7 @@
 ---
 title: "Women’s cricket ball size: weight, circumference and the MCC sizes"
 excerpt: "Check both dimensions of a new ball and avoid confusing circumference with diameter."
-status: draft
+status: approved
 ---
 
 ## The current women’s ODI measurement

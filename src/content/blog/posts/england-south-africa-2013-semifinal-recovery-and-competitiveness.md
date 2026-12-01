@@ -1,7 +1,7 @@
 ---
 title: "England vs South Africa, 2013 semifinal: a recovery with limits"
 excerpt: "Miller and Kleinveldt rescued the scoreline, but England’s third-wicket stand kept the chase under control."
-status: draft
+status: approved
 ---
 
 England beat South Africa by seven wickets at The Oval on 19 June 2013. South Africa recovered from 80/8 to 175; England reached 179/3 in 37.3 overs. [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/11560/eng-vs-rsa-1st-semi-final-icc-champions-trophy-2013)

@@ -1,7 +1,7 @@
 ---
 title: "Best women’s ODI bowling figures: seven seven-wicket innings"
 excerpt: "All seven qualifying performances in the 28 October 2026 snapshot, ranked by wickets and runs conceded."
-status: draft
+status: approved
 ---
 
 **Sajjida Shah’s 7/4 against Japan leads the checked women’s ODI bowling-figures record.** Seven innings have reached seven wickets in the 28 October 2026 source snapshot used here. The most recent addition is Melie Kerr’s 7/34 against Zimbabwe in March 2026. [ACS women’s ODI record](https://stats.acscricket.com/Records/Womens_ODI/Overall/Bowling/Best_Bowling_in_an_Innings_by_BB.html), [ICC seven-wicket table](https://www.icc-cricket.com/news/new-zealand-star-breaks-44-year-record-with-seven-wicket-haul).

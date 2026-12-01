@@ -1,7 +1,7 @@
 ---
 title: "DLS par score versus target and how to read a rain affected chase"
 excerpt: "Understand DLS par scores and winning targets, why wickets and overs matter, and how to read the official benchmark during a rain-affected chase."
-status: draft
+status: approved
 ---
 
 DLS par score and a revised target answer different questions. **Par is the score that would leave a chase level at a specified interruption point. A revised target is the total required to win over the remaining allocated innings.** A team can be ahead of live par without having finished its chase.

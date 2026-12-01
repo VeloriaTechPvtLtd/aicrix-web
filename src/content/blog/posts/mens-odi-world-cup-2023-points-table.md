@@ -1,7 +1,7 @@
 ---
 title: "2023 men\u2019s ODI World Cup: final table and qualification"
 excerpt: "India topped the league table, four teams reached the semifinals, and eighth place decided the last Champions Trophy berth."
-status: draft
+status: approved
 ---
 
 India finished first in the **2023 men’s ODI World Cup league table**, winning all nine matches. This is the completed league-stage archive, not the knockout results or current standings.

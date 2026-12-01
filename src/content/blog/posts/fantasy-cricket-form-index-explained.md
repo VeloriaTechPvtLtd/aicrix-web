@@ -1,7 +1,7 @@
 ---
 title: "How to read a fantasy cricket form index"
 excerpt: "Understand recent-form averages, scoring coverage and weighted fantasy indices. Worked examples show why similar-looking player ratings can differ."
-status: draft
+status: approved
 ---
 
 A fantasy cricket form index is only interpretable when you know what went into it. A score of 35 might be a recent average, a weighted blend of several averages or a provider’s custom scale. Those are not interchangeable, and none automatically means the player is expected to score 35 points next match.

@@ -1,7 +1,7 @@
 ---
 title: "How to read batter versus bowler stats without overrating a small sample"
 excerpt: "Read batter versus bowler records using balls faced, dismissals, match phase and sample size. See how one short spell can change a head-to-head statistic."
-status: draft
+status: approved
 ---
 
 A batter’s record against a bowler can help you decide what to watch in a match. Start with the number of balls and dismissals behind the headline, then check when and where those deliveries happened.

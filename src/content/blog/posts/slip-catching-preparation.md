@@ -1,7 +1,7 @@
 ---
 title: "Slip catching readiness movement and shared responsibility"
 excerpt: "Review slip catching through preparation, movement and completion, with coaching sources and first-person examples rather than one compulsory stance."
-status: draft
+status: approved
 ---
 
 A slip catch can decide a match in an instant, but the work begins before the edge. The fielder must be ready when the ball arrives, able to move towards it and clear about the space shared with neighbouring catchers. Watching only the hands at the end of a replay leaves much of that work invisible.

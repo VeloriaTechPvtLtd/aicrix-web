@@ -1,7 +1,7 @@
 ---
 title: "Wicketkeeping standing up and standing back depth and reception"
 excerpt: "Compare standing up and standing back, how keepers adjust their depth, and the legal restriction on moving in front of the wicket."
-status: draft
+status: approved
 ---
 
 The wicketkeeper's position is one of the quickest visual clues to how a delivery is being approached. Close to the stumps, the keeper is described as standing up. Farther behind them, the keeper is standing back. Neither label, by itself, tells us whether the position is well chosen.

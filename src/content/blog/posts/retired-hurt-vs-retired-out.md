@@ -1,7 +1,7 @@
 ---
 title: "Retired hurt vs retired out: Test return rules and batting averages"
 excerpt: "Compare retired hurt and retired out, competition-specific return rules and how final scorecard classifications affect batting averages and dismissals."
-status: draft
+status: approved
 ---
 
 A batter leaving the field has not necessarily been dismissed. The official retirement classification matters, both for a possible return and for the final statistical record. “Retired hurt” and “retired out” should not be treated as interchangeable scorecard labels.

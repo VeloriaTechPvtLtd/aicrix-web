@@ -1,7 +1,7 @@
 ---
 title: "Why a wicket in the last over does not automatically mean stumps"
 excerpt: "Separate a late wicket, an innings ending and a session interval under the October 2026 rules."
-status: draft
+status: approved
 ---
 
 A wicket in the final over does not automatically mean stumps under the October 2026 rules. If the innings continues and conditions remain fit, the remaining deliveries still matter. But that does not mean every wicket before lunch or tea must be followed by another ball immediately.

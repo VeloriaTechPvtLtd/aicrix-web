@@ -1,7 +1,7 @@
 ---
 title: "Most runs in women’s Tests: the complete 1,000-run club"
 excerpt: "A dated career-runs table with all eleven qualifying batters, Test appearances and innings, plus Perry’s Australian milestone."
-status: draft
+status: approved
 ---
 
 ## Janette Brittin leads the career list

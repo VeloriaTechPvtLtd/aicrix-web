@@ -1,7 +1,7 @@
 ---
 title: "2004 Champions Trophy final: Browne and Bradshaw\u2019s ninth-wicket rescue"
 excerpt: "West Indies needed 71 with two wickets left. Courtney Browne and Ian Bradshaw stayed together to beat England at The Oval."
-status: draft
+status: approved
 ---
 
 West Indies won the 2004 Champions Trophy final by two wickets after an unbeaten ninth-wicket partnership of 71 between Courtney Browne and Ian Bradshaw. The most revealing detail is that they had time available even when almost all their wickets were gone.

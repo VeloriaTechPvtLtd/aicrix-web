@@ -1,7 +1,7 @@
 ---
 title: "CSK vs Punjab Kings IPL 2026: how Punjab chased 210"
 excerpt: "The completed Chennai fixture, reconciled batting figures and the changing equation in Punjab’s five-wicket win."
-status: draft
+status: approved
 ---
 
 Punjab Kings beat Chennai Super Kings by five wickets at Chepauk on 3 April 2026. CSK made 209/5; Punjab reached 210/5 in 18.4 overs, with eight legal balls remaining. Priyansh Arya was player of the match after scoring 39 from 11 deliveries. [Official match details](https://www.iplt20.com/matches/9cdb7483-d3f8-4120-a9bc-37c779f6878f/chennai-super-kings-vs-punjab-kings/match-details)

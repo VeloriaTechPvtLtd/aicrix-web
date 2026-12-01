@@ -1,7 +1,7 @@
 ---
 title: "Vaibhav Sooryavanshi’s IPL 2026 sixes record"
 excerpt: "Why 65 was an interim tally and 72 the final total, with the completed season’s boundary contribution calculated from official figures."
-status: draft
+status: approved
 ---
 
 Vaibhav Sooryavanshi finished IPL 2026 with **72 sixes**. The often-cited figure of 65 describes an earlier stage of Rajasthan Royals’ playoff campaign, not the completed season. The IPL’s season compilation explicitly identifies all 72 sixes. [Official compilation listing](https://www.iplt20.com/videos/s-all-72-sixes-by-vaibhav-sooryavanshi-in-tata-ipl-2026-oi97ga)

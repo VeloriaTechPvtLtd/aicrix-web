@@ -1,7 +1,7 @@
 ---
 title: "Fastest century in men’s T20Is: records by category"
 excerpt: "Chauhan’s 27-ball record, Abhishek’s Full Member mark and how World Cup and IPL records differ."
-status: draft
+status: approved
 ---
 
 *Records checked on 14 November 2026. Scope: men’s cricket.*

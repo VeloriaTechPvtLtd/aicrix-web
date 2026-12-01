@@ -1,7 +1,7 @@
 ---
 title: "Zimbabwe’s 344 against Gambia: where the runs came from"
 excerpt: "Raza’s hundred powered a dated world record, but the full batting card shows how six contributors built the total."
-status: draft
+status: approved
 ---
 
 Zimbabwe scored 344/4 against Gambia on 23 October 2024 in the men’s T20 World Cup Africa Sub Regional Qualifier B. At the time, it overtook Nepal’s 314/3 against Mongolia as the highest men’s T20I total. This was a qualifying match, not a match in the main World Cup tournament. [ICC’s contemporary report](https://www.icc-cricket.com/news/zimbabwe-smash-world-record-for-highest-t20i-total)

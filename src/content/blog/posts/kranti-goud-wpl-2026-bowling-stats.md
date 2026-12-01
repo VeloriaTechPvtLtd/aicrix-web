@@ -1,7 +1,7 @@
 ---
 title: "Kranti Goud WPL 2026: all eight bowling appearances"
 excerpt: "The full bowling log, 23-over workload and three wickets, separating opportunity from season averages."
-status: draft
+status: approved
 ---
 
 Kranti Goud bowled in all eight of UP Warriorz’s WPL 2026 matches, taking three wickets from 23 overs. Her best figures were 2/18 against Gujarat Giants on 22 January. That performance supplied two-thirds of her season wickets, but it was only one part of a workload that varied between two and four overs per match.

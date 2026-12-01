@@ -1,7 +1,7 @@
 ---
 title: "Bumrah’s IPL 2023 replacement: signing did not mean selection"
 excerpt: "Sandeep Warrier filled Mumbai’s squad vacancy in 2023; the later Shami replacement announcement belonged to a different season and team."
-status: draft
+status: approved
 ---
 
 Sandeep Warrier was Mumbai Indians’ official replacement for Jasprit Bumrah in IPL 2023. The league announced the signing on 31 March for INR 50 lakh. Warrier did not play an IPL match that season, so his squad registration should not be mistaken for an on-field replacement in the XI. [Official IPL advisory](https://www.iplt20.com/news/article/delhi-capitals-name-abhishek-porel-as-rishabh-pants-replacement-sandeep-warrier-joins-mumbai-indians-as-jasprit-bumrahs-replacement), [Contemporary season review](https://www.wisden.com/series/indian-premier-league-2023/cricket-news/cut-or-keep-what-should-mumbai-indians-do-with-squad-for-next-season-ipl-2023-2)

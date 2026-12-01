@@ -1,7 +1,7 @@
 ---
 title: "Ellyse Perry’s WPL record through 2026"
 excerpt: "Three played seasons, a 972-run batting record and the six-wicket match behind a substantial share of her bowling total."
-status: draft
+status: approved
 ---
 
 Ellyse Perry’s WPL record through the completed 2026 season remains **972 runs from 25 innings** across the 2023–2025 editions. She withdrew from the 2026 tournament; that absence is not a zero-run playing season. Wisden’s dated report reproduces the league statement confirming her withdrawal. [Withdrawal report](https://www.wisden.com/series/wpl-2026/cricket-news/star-australia-all-rounders-ellyse-perry-sutherland-withdraw-from-wpl-2026-replacements-named)

@@ -1,7 +1,7 @@
 ---
 title: "Men’s Ashes 2027: schedule, start times and calendar gaps"
 excerpt: "All five announced men’s Ashes Tests, local and India/Australia start times, clear calendar gaps and the conditional Lions warm-up."
-status: draft
+status: approved
 ---
 
 ## Men’s Ashes 2027 schedule and start times

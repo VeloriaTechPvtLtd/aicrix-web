@@ -1,7 +1,7 @@
 ---
 title: "Most Test wickets for India: every bowler with 200 or more"
 excerpt: "A dated men’s Test career table, tied ranks and the difference between career, match and innings figures."
-status: draft
+status: approved
 ---
 
 Anil Kumble has the most wickets for India in men’s Test cricket: **619**. Ravichandran Ashwin is second with **537**, followed by Kapil Dev and Harbhajan Singh. Kumble’s total comes from 132 Tests; Ashwin finished with 106. [ICC’s Kumble profile](https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-anil-kumble?appview=true) and [BCCI’s Ashwin retirement announcement](https://www.bcci.tv/news/article/bcci-congratulates-ravichandran-ashwin-on-a-phenomenal-career).

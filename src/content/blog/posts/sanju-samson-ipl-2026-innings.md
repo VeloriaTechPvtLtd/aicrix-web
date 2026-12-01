@@ -1,7 +1,7 @@
 ---
 title: "Sanju Samson IPL 2026: every innings and the 477-run season"
 excerpt: "All fourteen batting innings, three unbeaten scores and the calculations behind his season average."
-status: draft
+status: approved
 ---
 
 Sanju Samson finished IPL 2026 with **477 runs from 14 innings for Chennai Super Kings**, including two hundreds and one fifty. His 288 balls faced give a season strike rate of **165.63**, while three not-outs leave 11 dismissals and a batting average of **43.36**. Those two denominators matter: 477 divided by 14 is runs per innings, not his batting average. [Cricbuzz season record](https://www.cricbuzz.com/player-match-performance/match/151878/player/8271/batting?inningsId=1).

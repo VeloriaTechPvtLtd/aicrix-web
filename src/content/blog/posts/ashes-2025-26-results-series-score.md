@@ -1,7 +1,7 @@
 ---
 title: "Men’s Ashes 2025–26: all five results and the 4–1 score"
 excerpt: "Actual playing dates, innings totals and the arithmetic behind every fourth-innings target."
-status: draft
+status: approved
 ---
 
 **Australia won the men’s Ashes 2025–26 series 4–1**, beating England in Perth, Brisbane, Adelaide and Sydney. England’s only victory came in the fourth Test at Melbourne. The series ended on 8 January 2026, when Australia completed a five-wicket win at the Sydney Cricket Ground. [ICC’s completed-series report](https://www.icc-cricket.com/news/australia-seal-4-1-ashes-win-in-sydney).

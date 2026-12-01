@@ -1,7 +1,7 @@
 ---
 title: "Illegal bowling actions fifteen degree measurement and assessment"
 excerpt: "Understand the 15-degree elbow-extension rule, the difference between a report and a finding, and how assessment decisions are documented."
-status: draft
+status: approved
 ---
 
 A bowler being reported for a suspect action is not the same as a bowler being found to have an illegal action. That distinction is essential when reading cricket news. One announcement starts a review; another records what the assessment found. Treating the first as the second can turn a procedural update into an unfair accusation.

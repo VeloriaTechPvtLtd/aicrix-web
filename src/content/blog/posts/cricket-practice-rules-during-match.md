@@ -1,7 +1,7 @@
 ---
 title: "Cricket practice rules during a match explained"
 excerpt: "Understand cricket practice restrictions on the pitch, square and outfield, plus trial run-ups, umpire approval and team warnings."
-status: draft
+status: approved
 ---
 
 Players throwing a ball on the outfield during lunch may be doing something permitted. Similar activity beside the match pitch while play is underway can raise a different question. “Practice during a match” is not one unrestricted category: location, timing, participants and the ball being used all matter.

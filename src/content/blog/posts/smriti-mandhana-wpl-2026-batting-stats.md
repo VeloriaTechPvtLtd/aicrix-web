@@ -1,7 +1,7 @@
 ---
 title: "Smriti Mandhana WPL 2026: all nine batting innings"
 excerpt: "The 377-run ledger, two unbeaten chases and how the final changed her completed-season scoring rate."
-status: draft
+status: approved
 ---
 
 Smriti Mandhana finished WPL 2026 with **377 runs in nine innings**, including two not-outs. Her highest score was 96, and her season contained three scores of at least fifty. The tournament’s [official final report](https://www.wplt20.com/news/article/match-report-tata-wpl-2026-final) confirms that she won the Orange Cap after helping Royal Challengers Bengaluru win the title.

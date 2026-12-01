@@ -1,7 +1,7 @@
 ---
 title: "RCB v Mumbai in 2020: Kohli’s Super Over against Bumrah"
 excerpt: "The six-ball sequence separates Kohli’s five runs from RCB’s eleven and keeps the tie-break apart from the tied innings."
-status: draft
+status: approved
 ---
 
 Royal Challengers Bangalore and Mumbai Indians tied on 201 in Dubai on 28 September 2020. RCB then won the Super Over, scoring 11/0 after Mumbai’s 7/1. Virat Kohli hit the winning four off Jasprit Bumrah, but did not score all eleven runs himself. [Official IPL report](https://www.iplt20.com/news/article/dream11-ipl-2020-match-10-rcb-vs-mi-match-report)

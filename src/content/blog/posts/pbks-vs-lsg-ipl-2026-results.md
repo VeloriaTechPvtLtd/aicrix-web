@@ -1,7 +1,7 @@
 ---
 title: "PBKS vs LSG IPL 2026: both Punjab wins compared"
 excerpt: "The April defence and May chase, with verified scores and a careful comparison of two major partnerships."
-status: draft
+status: approved
 ---
 
 Punjab Kings won both of their IPL 2026 meetings with Lucknow Super Giants. They defended 254/7 in New Chandigarh on 19 April, then chased 197 in Lucknow on 23 May.

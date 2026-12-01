@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs Australia: the 1975 World Cup final explained"
 excerpt: "Lloyd’s century, lower-order runs and five run-outs shaped the first men’s World Cup final."
-status: draft
+status: approved
 ---
 
 West Indies won the first men's Cricket World Cup final, beating Australia by 17 runs at Lord's in 1975. Clive Lloyd made 102 from 85 balls, West Indies reached 291 for eight, and five Australian batters were run out in the chase. It was a final in which the fielding deserves to stand beside the century. [MCC's Father Time Wall history](https://www.lords.org/lords/our-history/father-time-wall/1975-west-indies-beat-australia-to-win-the-first-m)

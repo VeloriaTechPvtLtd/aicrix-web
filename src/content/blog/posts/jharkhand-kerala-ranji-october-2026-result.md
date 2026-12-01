@@ -1,7 +1,7 @@
 ---
 title: "Jharkhand vs Kerala Ranji 2026: a draw and a 192-run lead"
 excerpt: "Jharkhand made 587 and led Kerala by 192 runs in the October 2026 Ranji draw. Understand the partnerships, follow-on and unfinished second innings."
-status: draft
+status: approved
 ---
 
 Jharkhand and Kerala drew their Ranji Trophy Elite match at Keenan Stadium, Jamshedpur, played from 11 to 14 October 2026. Jharkhand scored 587, Kerala replied with 395 and then reached 62/2 following on. Jharkhand's first-innings lead was 192 runs.

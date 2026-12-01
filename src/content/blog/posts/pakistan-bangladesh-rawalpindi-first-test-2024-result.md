@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs Bangladesh first Test 2024: how a 117-run lead became victory"
 excerpt: "The Rawalpindi innings, crucial partnerships and final-day bowling explain Bangladesh’s ten-wicket win and target of 30."
-status: draft
+status: approved
 ---
 
 Bangladesh beat Pakistan by ten wickets in the first Rawalpindi Test, played from 21 to 25 August 2024. It was Bangladesh's first Test victory over Pakistan, arriving in their 14th meeting after twelve defeats and a draw. A large first-innings response gave Bangladesh a lead; their final-day bowling then made a small chase possible. [ICC report](https://www.icc-cricket.com/tournaments/world-test-championship/news/bangladesh-script-history-with-momentous-test-victory-over-pakistan?sf198969327=1)

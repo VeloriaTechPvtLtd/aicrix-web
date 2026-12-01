@@ -1,7 +1,7 @@
 ---
 title: "Australia vs India: Ponting and Martyn in the 2003 World Cup final"
 excerpt: "Ponting’s changing strike rate and his unbeaten partnership with Martyn explain Australia’s 359 in the 2003 final."
-status: draft
+status: approved
 ---
 
 Australia's 2003 men's World Cup final victory over India was built around Ricky Ponting's unbeaten 140 and Damien Martyn's unbeaten 88. Their unbroken third-wicket stand of 234 carried Australia to 359 for two. India were dismissed for 234, leaving Australia with their third title. [ICC's 2003 tournament overview](https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-2003-overview)

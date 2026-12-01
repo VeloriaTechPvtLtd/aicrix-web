@@ -1,7 +1,7 @@
 ---
 title: "Pink ball Tests and bad light decisions"
 excerpt: "Understand advance agreement for pink balls in daytime Tests, the match-long colour choice and the separate authority to stop play for bad light."
-status: draft
+status: approved
 ---
 
 A daytime Test can use a pink ball under the ICC trial, but the teams must agree before the match begins. That colour choice lasts throughout the Test. It is not permission to start with red, change to pink when clouds arrive, and switch back when the sun returns. [ICC announcement, 1 October 2026](https://www.icc-cricket.com/news/key-changes-across-formats-with-new-icc-playing-conditions).

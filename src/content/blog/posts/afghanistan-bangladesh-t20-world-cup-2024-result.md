@@ -1,7 +1,7 @@
 ---
 title: "Afghanistan vs Bangladesh 2024: the eight-run DLS win"
 excerpt: "Understand the revised target of 114, the 105 all-out chase and the result that sent Afghanistan into the semifinals."
-status: draft
+status: approved
 ---
 
 Afghanistan beat Bangladesh by eight runs under the DLS method at Arnos Vale Ground in Kingstown, St Vincent, to reach the semifinals of the 2024 men's T20 World Cup. Afghanistan made 115/5; Bangladesh, chasing a revised 114 from 19 overs, were dismissed for 105 in 17.5 overs. [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/87857/afg-vs-ban-52nd-match-super-8-group-1-icc-mens-t20-world-cup-2024).

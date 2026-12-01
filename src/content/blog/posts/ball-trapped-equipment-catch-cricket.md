@@ -1,7 +1,7 @@
 ---
 title: "Ball trapped in cricket equipment and when it can be a catch"
 excerpt: "A ball trapped in a batter’s pad and one lodged in a fielder’s clothing have different outcomes. Learn the catch, control and safety distinctions."
-status: draft
+status: approved
 ---
 
 A ball stuck in clothing is not automatically a dead ball, and a ball touching a helmet is not automatically five penalty runs. Start with whose equipment it is, whether it is being worn and what actually happened: a rebound, genuine trapping or deliberate use of clothing.

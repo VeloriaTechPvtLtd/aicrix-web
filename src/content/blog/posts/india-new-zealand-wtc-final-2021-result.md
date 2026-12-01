@@ -1,7 +1,7 @@
 ---
 title: "India vs New Zealand WTC final 2021 result and scorecard"
 excerpt: "Follow all four innings of New Zealand\u2019s 2021 WTC final victory, the changing 32-run lead and the specific reason the reserve day was used."
-status: draft
+status: approved
 ---
 
 New Zealand beat India by eight wickets in Southampton on **23 June 2021**, winning the inaugural World Test Championship. Kane Williamson and Ross Taylor completed the chase on the scheduled reserve day, finishing unbeaten on 52 and 47 respectively. Kyle Jamieson was Player of the Match. [ICC final report](https://www.icc-cricket.com/news/new-zealand-crowned-world-test-champions-after-thrilling-final-day).

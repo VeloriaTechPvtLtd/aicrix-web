@@ -1,7 +1,7 @@
 ---
 title: "Women’s Ashes 2027: schedule, India times and points"
 excerpt: "The seven announced women’s Ashes fixtures, start times in India, weighted points examples and England’s revised red-ball preparation."
-status: draft
+status: approved
 ---
 
 ## Women’s Ashes 2027 schedule and points

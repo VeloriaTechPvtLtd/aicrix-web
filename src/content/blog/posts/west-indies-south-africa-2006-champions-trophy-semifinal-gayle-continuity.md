@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs South Africa, 2006 semifinal: Gayle carried the chase"
 excerpt: "A major opening partnership and an unbeaten century shaped a chase interrupted by retirement rather than an early wicket."
-status: draft
+status: approved
 ---
 
 Chris Gayle’s unbeaten 133 carried West Indies past South Africa in the Champions Trophy semifinal at Jaipur on 2 November 2006. South Africa had made 258/8, with Herschelle Gibbs scoring 77; West Indies reached another final. [ICC retrospective](https://www.icc-cricket.com/news/top-five-the-best-of-chris-gayle-in-odis)

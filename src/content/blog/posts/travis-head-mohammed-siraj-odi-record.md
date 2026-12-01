@@ -1,7 +1,7 @@
 ---
 title: "Travis Head vs Mohammed Siraj: seven ODI meetings"
 excerpt: "A seven-match ledger separating Head’s runs against Siraj from his complete innings, with three dismissals and clear sample limits."
-status: draft
+status: approved
 ---
 
 *Seven selected ODI meetings, 17 March 2023 to 25 October 2025; rechecked 14 November 2026.*

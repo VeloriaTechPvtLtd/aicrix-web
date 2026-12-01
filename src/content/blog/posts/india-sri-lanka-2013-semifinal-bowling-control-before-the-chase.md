@@ -1,7 +1,7 @@
 ---
 title: "India vs Sri Lanka, 2013 semifinal: control before the chase"
 excerpt: "India restricted a full 50-over innings, then used an opening stand to make the pursuit manageable."
-status: draft
+status: approved
 ---
 
 India beat Sri Lanka by eight wickets at Cardiff on 20 June 2013. Sri Lanka made 181/8 from 50 overs; India reached 182/2 in 35. Ishant Sharma took 3/33 and was player of the match. [BCCI match report](https://www.bcci.tv/news/article/report-ct-2013-sf-2-india-vs-sri-lanka)

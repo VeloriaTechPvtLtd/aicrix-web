@@ -1,7 +1,7 @@
 ---
 title: "IPL 2021 playoffs: the four matches that decided the title"
 excerpt: "Follow Chennai and Kolkata through the playoff bracket, then compare their contrasting halves in the final."
-status: draft
+status: approved
 ---
 
 Chennai Super Kings won IPL 2021 by beating Kolkata Knight Riders in Dubai on 15 October. Their routes to the final were different: Chennai won Qualifier 1, while Kolkata had to survive both the Eliminator and Qualifier 2.

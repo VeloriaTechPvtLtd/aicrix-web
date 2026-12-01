@@ -1,7 +1,7 @@
 ---
 title: "M Siddharth’s IPL bowling record through 2026"
 excerpt: "His 2026 season brought more frequent wickets but a higher economy rate than his first two IPL seasons combined."
-status: draft
+status: approved
 ---
 
 M Siddharth is Manimaran Siddharth, Lucknow Super Giants’ slow left-arm orthodox bowler. Through IPL 2026, his official franchise record lists nine appearances and nine wickets, including six wickets in four matches that season. [LSG player profile](https://www.lucknowsupergiants.in/team/manimaran-siddharth-67476-profile)

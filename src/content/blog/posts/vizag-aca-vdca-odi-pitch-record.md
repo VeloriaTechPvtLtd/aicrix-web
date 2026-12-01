@@ -1,7 +1,7 @@
 ---
 title: "Vizag ODI record: the five-match sample behind the 262 average"
 excerpt: "Five completed men’s ODIs, the tied-game denominator and why a venue average is not a promised par score."
-status: draft
+status: approved
 ---
 
 **The five latest men's ODIs in the checked ACA-VDCA venue record produced a first-innings average of 262 runs.** They include three successful chases, one successful defence and one tie. The matches span **17 December 2017 to 6 December 2025**, so “last five” does not mean five recent months.

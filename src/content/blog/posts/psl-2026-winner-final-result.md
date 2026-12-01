@@ -1,7 +1,7 @@
 ---
 title: "PSL 2026 final: how Peshawar Zalmi recovered to win"
 excerpt: "Aaron Hardie’s all-round performance and an 85-run partnership repaired a difficult chase against Hyderabad Kingsmen."
-status: draft
+status: approved
 ---
 
 ## PSL 2026 winner and final result

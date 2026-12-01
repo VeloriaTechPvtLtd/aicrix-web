@@ -1,7 +1,7 @@
 ---
 title: "Best bowling figures in men's T20Is: the seven-plus group"
 excerpt: "Four qualifying spells in the 1 November 2026 snapshot, including Sonam Yeshey’s 8/7 and Sachin Gill’s 7/7."
-status: draft
+status: approved
 ---
 
 *Men’s T20I single-innings records: retained 1 November 2026 snapshot, rechecked 14 November 2026.*

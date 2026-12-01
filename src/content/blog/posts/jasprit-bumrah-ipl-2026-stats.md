@@ -1,7 +1,7 @@
 ---
 title: "Jasprit Bumrah’s IPL 2026 bowling record"
 excerpt: "The completed 2026 figures show why wicket-taking and run control need separate comparisons with his 2025 season."
-status: draft
+status: approved
 ---
 
 Jasprit Bumrah finished IPL 2026 with **four wickets in 13 matches**, a bowling average of 102.50 and best figures of 1/15. Those are completed IPL-season figures, not his international or career totals. [Official Mumbai Indians statistics](https://www.mumbaiindians.com/player-stats)

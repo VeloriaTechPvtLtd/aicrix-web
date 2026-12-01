@@ -1,7 +1,7 @@
 ---
 title: "Reverse sweep versus switch hit technique and match analysis"
 excerpt: "Watch grip and stance to distinguish a reverse sweep from a switch hit, rather than naming a shot by its destination."
-status: draft
+status: approved
 ---
 
 A reverse sweep and a switch hit can send the ball into similar gaps, but they are not the same movement. The useful distinction is what happens before contact: watch the batter’s grip and stance, rather than naming the stroke from where the ball finishes.

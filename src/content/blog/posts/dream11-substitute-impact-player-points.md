@@ -1,7 +1,7 @@
 ---
 title: "Dream11 substitute points and the backup distinction"
 excerpt: "Separate Dream11 substitute scoring from fantasy backups, with cases for activated Impact Players, ordinary fielders and players who never start."
-status: draft
+status: approved
 ---
 
 A player entering a cricket match and a player entering your fantasy team are different events. To understand a missing Dream11 contribution, check both the player’s official match status and the final selection recorded in your fantasy entry.

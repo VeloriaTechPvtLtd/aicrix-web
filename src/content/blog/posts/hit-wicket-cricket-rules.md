@@ -1,7 +1,7 @@
 ---
 title: "Hit wicket rules and when breaking your own stumps is not out"
 excerpt: "Understand hit wicket during a delivery, balance recovery and the first run, plus no-balls, fielder contact and why later running is different."
-status: draft
+status: approved
 ---
 
 Breaking your own stumps is not automatically hit wicket. The decision depends on what the striker was doing, when the wicket broke and whether an exception applies. The same contact with a stump can therefore produce different decisions.

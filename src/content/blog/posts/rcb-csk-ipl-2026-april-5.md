@@ -1,7 +1,7 @@
 ---
 title: "RCB vs CSK 2026: Tim David’s 70 and the late surge"
 excerpt: "The April 5 result, the 99-run partnership and 97-run final-five-over finish, plus CSK’s chase and Suyash’s control."
-status: draft
+status: approved
 ---
 
 *Completed IPL match from 5 April 2026. Checked on 14 November 2026.*

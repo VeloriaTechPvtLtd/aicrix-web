@@ -1,7 +1,7 @@
 ---
 title: "Non-striker run-outs: the timing limit and warning rule"
 excerpt: "Distinguish the bowler’s arm cutoff, optional warnings and the consequences of an undelivered ball."
-status: draft
+status: approved
 ---
 
 A bowler does not have to warn the non-striker before attempting a lawful run-out. But the permission is not unlimited: leaving early does not let the bowler finish the delivery action and then turn back for a dismissal under this particular rule.

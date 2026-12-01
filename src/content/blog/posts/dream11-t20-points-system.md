@@ -1,7 +1,7 @@
 ---
 title: "Dream11 T20 points system with three worked examples"
 excerpt: "Understand Dream11 T20 scoring through three worked examples covering batting bonuses, bowling points, eligibility checks and captain multipliers."
-status: draft
+status: approved
 ---
 
 *Rules checked on 14 November 2026. All three scorecards below are fictional teaching examples.*

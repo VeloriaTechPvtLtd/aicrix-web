@@ -1,7 +1,7 @@
 ---
 title: "India vs Afghanistan June 2026 Test: an innings and 300 runs"
 excerpt: "The three innings, India’s declaration and the absent-hurt entry behind the final wicket ledger."
-status: draft
+status: approved
 ---
 
 India beat Afghanistan by an innings and 300 runs in the one-off Test at New Chandigarh, completing the match on 8 June 2026. India’s 564/8 declared was followed by Afghanistan’s 152 and 112 after the follow-on. The match began on 6 June; the advertised 6–10 June window was the scheduled allocation, not five days of actual play. [BCCI match centre](https://www.bcci.tv/matches/0e966904-9653-4b3f-937c-90f01e42d0e2/india-vs-afghanistan/scorecard) · [ICC’s 8 June report](https://www.icc-cricket.com/news/dream-debut-guides-india-to-record-test-win-over-afghanistan).

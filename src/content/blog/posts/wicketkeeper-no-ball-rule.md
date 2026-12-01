@@ -1,7 +1,7 @@
 ---
 title: "Wicketkeeper no ball rule and the winning extra"
 excerpt: "When a keeper’s position causes a no-ball, how the extra affects bowling figures, and why a level-score chase can finish without another delivery."
-status: draft
+status: approved
 ---
 
 **A wicketkeeper can cause a no-ball even when the bowler’s delivery is otherwise legal.** If its extra supplies the winning run, the chase can finish without another delivery. The apparent contradiction disappears when the keeper’s position, the score and the legal-ball count are considered separately.

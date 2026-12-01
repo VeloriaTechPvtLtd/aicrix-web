@@ -1,7 +1,7 @@
 ---
 title: "Why fantasy cricket points can decrease during a match"
 excerpt: "Understand falling live fantasy totals through a worked strike-rate example, snapshot differences and a practical check for bonus changes or corrections."
-status: draft
+status: approved
 ---
 
 A fantasy total can fall even when a batter has not lost any runs. Some components are recalculated from the current innings, rather than permanently earned with each delivery. When a rate-based bonus drops, the new total can be lower than the previous snapshot.

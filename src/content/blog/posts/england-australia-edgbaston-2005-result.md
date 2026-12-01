@@ -1,7 +1,7 @@
 ---
 title: "England vs Australia Edgbaston 2005 result and the two run finish"
 excerpt: "See how England\u2019s 99-run lead, two last-wicket partnerships and Australia\u2019s 282-run target produced a two-run finish."
-status: draft
+status: approved
 ---
 
 England beat Australia by **two runs at Edgbaston on 7 August 2005**, levelling the men’s Ashes series at 1–1. Australia were dismissed for 279 while chasing 282, with Brett Lee unbeaten on 43. Andrew Flintoff was player of the match. The game was scheduled for 4–8 August but finished on its fourth day, so the five-day fixture label is not its actual playing duration. [Contemporary scorecard](https://img.cricinfo.com/db/ARCHIVE/2005/AUS_IN_ENG/SCORECARDS/AUS_ENG_T2_04-08AUG2005.html).

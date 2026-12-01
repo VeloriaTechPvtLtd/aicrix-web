@@ -1,7 +1,7 @@
 ---
 title: "CSK vs Rajasthan Royals IPL 2026: bowling sets up the chase"
 excerpt: "The Guwahati result, shared bowling effort and 15-ball fifty explain Rajasthan’s eight-wicket victory over Chennai."
-status: draft
+status: approved
 ---
 
 Rajasthan Royals beat Chennai Super Kings by **eight wickets on 30 March 2026**, reaching 128/2 after dismissing CSK for 127 at Barsapara Cricket Stadium in Guwahati. This archive covers that completed match, not the rivalry’s all-time balance. [Official match details](https://www.iplt20.com/matches/237143/More/match-details).

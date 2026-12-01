@@ -1,7 +1,7 @@
 ---
 title: "India vs Afghanistan, 2024: why two Super Overs were needed"
 excerpt: "A 190-run recovery did not settle the match: tied scores in the innings and first Super Over required a second decider."
-status: draft
+status: approved
 ---
 
 India and Afghanistan each made 212 in Bengaluru on 17 January 2024. Their first Super Over also finished level, so a second one decided the third T20I. India won that decider and completed a 3–0 series sweep. [ICC match report](https://www.icc-cricket.com/news/record-ton-for-rohit-sharma-in-strong-comeback-knock)

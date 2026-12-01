@@ -1,7 +1,7 @@
 ---
 title: "Scotland vs Italy 2026: result and the nine-dismissal finish"
 excerpt: "The 73-run result, Leask’s all-round contribution and why Italy’s completed innings contained nine dismissals."
-status: draft
+status: approved
 ---
 
 ## Scotland vs Italy on 9 February 2026

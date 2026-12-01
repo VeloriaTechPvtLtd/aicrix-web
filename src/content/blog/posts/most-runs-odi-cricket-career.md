@@ -1,7 +1,7 @@
 ---
 title: "Most runs in men’s ODIs: the 12,000-run club"
 excerpt: "All seven members, updated batting opportunities and the difference between runs, averages and strike rates."
-status: draft
+status: approved
 ---
 
 Sachin Tendulkar leads men’s ODI career run scoring with 18,426 runs. As checked on 14 November 2026, seven batters have reached 12,000: Tendulkar, Virat Kohli, Kumar Sangakkara, Ricky Ponting, Sanath Jayasuriya, Mahela Jayawardene and Rohit Sharma.

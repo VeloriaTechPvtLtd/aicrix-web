@@ -1,7 +1,7 @@
 ---
 title: "Harleen Deol WPL 2026: batting record and positions"
 excerpt: "All eight innings, the unbeaten Mumbai chase and the distinction between opening once and a regular No. 4 role."
-status: draft
+status: approved
 ---
 
 Harleen Deol scored 167 runs from 144 balls for UP Warriorz in WPL 2026. She batted in all eight matches, usually at No. 4, and made her only half-century in a successful chase against Mumbai Indians. Her season average was 23.86 and her strike rate 115.97. [Season record](https://timesofindia.indiatimes.com/sports/cricket/wpl/player-stats/harleen-deol/70726)

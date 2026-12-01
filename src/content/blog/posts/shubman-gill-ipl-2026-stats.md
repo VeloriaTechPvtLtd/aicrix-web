@@ -1,7 +1,7 @@
 ---
 title: "Shubman Gill IPL 2026: all 16 batting innings"
 excerpt: "Gill’s 732 runs, every score and the difference between his league and playoff returns, through the 31 May final."
-status: draft
+status: approved
 ---
 
 ## Gill finished IPL 2026 with 732 runs

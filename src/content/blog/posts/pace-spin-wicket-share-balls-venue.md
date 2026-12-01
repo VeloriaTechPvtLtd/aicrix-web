@@ -1,7 +1,7 @@
 ---
 title: "Pace versus spin at a venue and why wicket share can mislead"
 excerpt: "Compare wicket share with wickets per legal ball, and see why bowling workload changes the conclusion."
-status: draft
+status: approved
 ---
 
 If pace takes 70% of a ground’s wickets, does that make it a pace-friendly venue? Not by itself. Pace may also have bowled most of the deliveries. A wicket share describes how the wickets were divided; a wicket rate relates those wickets to bowling opportunity. Both can be useful, but they answer different questions.

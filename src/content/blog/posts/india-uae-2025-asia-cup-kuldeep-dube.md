@@ -1,7 +1,7 @@
 ---
 title: "India vs UAE, 2025: seven wickets and a 27-ball chase"
 excerpt: "Kuldeep Yadav and Shivam Dube shared seven wickets before India completed a nine-wicket Asia Cup victory."
-status: draft
+status: approved
 ---
 
 India dismissed United Arab Emirates for 57 and reached 60/1 in 4.3 overs in Dubai on 10 September 2025. The nine-wicket win combined a collapse in UAE’s innings with a chase completed inside five overs. [Mumbai Indians’ match report](https://www.mumbaiindians.com/news/asia-cup-2025-india-vs-uae-report-mumbai-indians-cricket), [Scorecard](https://www.cricbuzz.com/live-cricket-scorecard/130019/uae-vs-ind-2nd-match-group-a-asia-cup-2025)

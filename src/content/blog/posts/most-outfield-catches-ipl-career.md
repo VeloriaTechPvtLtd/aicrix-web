@@ -1,7 +1,7 @@
 ---
 title: "IPL outfield catches through 2026: the 100-catch club"
 excerpt: "Five fielders reach 100 in the dated career record, with wicketkeeping and catch-conversion rates kept separate."
-status: draft
+status: approved
 ---
 
 Virat Kohli leads the checked IPL career outfield-catch record with **126 catches**. Ravindra Jadeja follows with 110 and Suresh Raina with 109. Five fielders meet the inclusive 100-catch threshold in the 31 May 2026 season-end table. [Dated CricTracker table](https://www.crictracker.com/most-catches-by-a-fielder-in-ipl-history/), [CricPrism’s explicitly keeper-excluded table](https://www.cricprism.com/cricket-records/ipl/most-catches).

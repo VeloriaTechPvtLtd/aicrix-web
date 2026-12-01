@@ -1,7 +1,7 @@
 ---
 title: "Toss prediction versus toss result and bat or bowl choice"
 excerpt: "Separate a coin-toss forecast, a captain’s bat-or-bowl decision and the confirmed match result."
-status: draft
+status: approved
 ---
 
 ## What does a toss prediction actually predict

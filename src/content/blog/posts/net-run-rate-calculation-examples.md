@@ -1,7 +1,7 @@
 ---
 title: "How net run rate is calculated with worked examples"
 excerpt: "Calculate cricket net run rate with examples covering partial overs, successful chases, all-out innings and why qualification needs more than one number."
-status: draft
+status: approved
 ---
 
 Net run rate, usually shortened to NRR, compares how quickly a team has scored with how quickly its opponents have scored across the relevant tournament matches. Calculate the two aggregate rates first, then subtract the rate conceded from the rate scored.

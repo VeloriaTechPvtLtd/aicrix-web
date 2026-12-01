@@ -24,12 +24,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const imageUrl = post.image?.startsWith("http")
     ? post.image
     : `${SITE_URL}${post.image ?? "/og-image.png"}`;
+  const searchTitle = post.seoTitle ?? post.title;
   return {
-    title: post.title,
+    title: searchTitle,
     description: post.excerpt,
     alternates: { canonical: postUrl },
     openGraph: {
-      title: post.title,
+      title: searchTitle,
       type: "article",
       description: post.excerpt,
       url: postUrl,
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...(post.author && { authors: [post.author] }),
     },
     twitter: {
-      title: post.title,
+      title: searchTitle,
       card: "summary_large_image",
       description: post.excerpt,
       images: [imageUrl],

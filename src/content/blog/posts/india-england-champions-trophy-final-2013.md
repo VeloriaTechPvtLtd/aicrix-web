@@ -1,7 +1,7 @@
 ---
 title: "India vs England 2013 Champions Trophy final score and chase"
 excerpt: "Understand how India defended 129 in a rain-shortened ODI final, including the recovery from five wickets down and England\u2019s final-over equation."
-status: draft
+status: approved
 ---
 
 India won the 2013 Champions Trophy final by five runs at Edgbaston, Birmingham, on 23 June. After rain reduced the match to 20 overs per side, India made 129/7 and held England to 124/8. Ravindra Jadeja was Player of the Match for 33 not out and 2/24. The match remained an ODI despite its shortened length. [Completed match record](https://cricketdatabase.com/matches/2013-06-23-england-v-india)

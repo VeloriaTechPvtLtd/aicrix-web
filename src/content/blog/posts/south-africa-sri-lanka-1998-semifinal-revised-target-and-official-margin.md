@@ -1,7 +1,8 @@
 ---
 title: "South Africa vs Sri Lanka, 1998 semifinal: reading the revised-target record"
 excerpt: "The historical scorecard records a revised target and a D/L margin that should not be replaced with a calculation from the raw totals."
-status: draft
+seoTitle: "South Africa vs Sri Lanka: 1998 ICC KnockOut revised target"
+status: approved
 ---
 
 South Africa beat Sri Lanka in the rain-affected semifinal at Dhaka on 30 October 1998. The contemporary report records 240/7 from 39 overs, a revised target of 224 from 34 overs, Sri Lanka’s 132, and a published winning margin of 92 runs under Duckworth/Lewis. [Contemporary on-site report](https://img.cricinfo.com/link_to_database/ARCHIVE/1998-99/OD_TOURNEYS/WIC/SCORECARDS/RSA_SL_WIC_ODI-SF1_30OCT1998_CI365_MR.html)

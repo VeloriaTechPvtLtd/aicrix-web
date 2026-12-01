@@ -1,7 +1,7 @@
 ---
 title: "Overthrow vs misfield: boundary scoring explained"
 excerpt: "See why a misfield boundary is not normally added to completed runs, while an overthrow boundary can be, with worked 2026-law examples."
-status: draft
+status: approved
 ---
 
 A fielding mistake that sends the ball over the rope does not always produce “runs already taken plus four.” Under the MCC’s 2026 Laws, an overthrow boundary and a misfield boundary follow different calculations. First classify the incident, then count the runs.

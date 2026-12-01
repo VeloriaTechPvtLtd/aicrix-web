@@ -1,7 +1,7 @@
 ---
 title: "Most men’s T20 centuries: the ten-hundred club"
 excerpt: "Six qualifying players, a shared fourth place and the October 2026 milestone that changed the ranking."
-status: draft
+status: approved
 ---
 
 **Chris Gayle leads men's T20 career centuries with 22 in the ACS record checked on 12 November 2026.** Babar Azam follows with 13 and Abhishek Sharma with 11. Quinton de Kock, Virat Kohli and David Warner share fourth place with ten each. [ACS all-T20 table](https://stats.acscricket.com/Records/Twenty20/Overall/Players/Most_Centuries_in_Career.html).

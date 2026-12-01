@@ -1,7 +1,7 @@
 ---
 title: "Projected cricket scores and rate scenarios"
 excerpt: "Calculate projected totals from legal balls and future scoring rates without mistaking a scenario for a forecast."
-status: draft
+status: approved
 ---
 
 A projected cricket score can answer a simple question: what total would follow if a side scored at a specified rate for the remaining balls? That arithmetic is useful, but it is not automatically a forecast of what the side will actually make.

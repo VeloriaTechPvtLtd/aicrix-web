@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in men’s T20Is: the complete 150-wicket club"
 excerpt: "Ten qualifying bowlers, three tied ranks and the difference between career snapshots and milestone reports."
-status: draft
+status: approved
 ---
 
 Rashid Khan leads men's T20 international career wickets with 200 in the Association of Cricket Statisticians and Historians table checked on 14 November 2026. Adil Rashid follows with 171. Ten bowlers meet the 150-wicket threshold in that snapshot. This is a T20I list, not a combination of international and franchise cricket. [ACS career wickets table](https://stats.acscricket.com/Records/International_Twenty20/Overall/Players/Most_Wickets_in_Career.html)

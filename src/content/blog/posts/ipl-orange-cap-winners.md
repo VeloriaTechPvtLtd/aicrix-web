@@ -1,7 +1,7 @@
 ---
 title: "IPL Orange Cap winners: every season from 2008 to 2026"
 excerpt: "Nineteen awards, fifteen winners and why Warner’s 848 runs did not earn another cap."
-status: draft
+status: approved
 ---
 
 **David Warner has won the most IPL Orange Caps: three, in 2015, 2017 and 2019.** Chris Gayle and Virat Kohli have won two each. This count covers completed seasons through **IPL 2026**. [Completed winners list](https://news.abplive.com/sports/ipl/full-list-of-ipl-orange-cap-purple-cap-winners-from-2008-to-2026-1847385).

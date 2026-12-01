@@ -1,7 +1,7 @@
 ---
 title: "Cricket umpire signals and similar gestures"
 excerpt: "Learn cricket umpire signals, distinguish similar shoulder gestures and follow the full sequence before interpreting the score."
-status: draft
+status: approved
 ---
 
 Cricket umpire signals are easiest to learn in groups: arms held out, hands raised, and gestures around the shoulders. Watching the complete movement matters. A frozen image can hide the difference between a repeated tap and a hand simply resting in place.

@@ -1,7 +1,7 @@
 ---
 title: "BBL designated batter and fielder rule for 2026–27"
 excerpt: "Understand who can bat, bowl, field and keep wicket under BBL 2026–27’s optional designated-player rule, with practical examples and fantasy caveats."
-status: draft
+status: approved
 ---
 
 ## What the BBL rule allows

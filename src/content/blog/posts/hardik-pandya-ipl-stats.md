@@ -1,7 +1,7 @@
 ---
 title: "Hardik Pandya’s IPL record and 2026 season"
 excerpt: "Separate his completed Mumbai season from the November 2026 trade announcement and the career totals published with it."
-status: draft
+status: approved
 ---
 
 Hardik Pandya’s IPL record stood at **162 matches, 2,955 runs and 82 wickets** in the league’s 11 November 2026 trade announcement. That release confirmed his move from Mumbai Indians to Punjab Kings ahead of IPL 2027, with Arshdeep Singh moving the other way. [Official IPL advisory](https://www.iplt20.com/news/article/hardik-pandya-and-arshdeep-singh-complete-major-trade-between-pbks-and-mi)

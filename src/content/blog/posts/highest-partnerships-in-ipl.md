@@ -1,7 +1,7 @@
 ---
 title: "Highest IPL partnerships: all five stands of 210 or more"
 excerpt: "The 229-run record, the 2026 challenge and why partnerships differ from individual innings totals."
-status: draft
+status: approved
 ---
 
 Virat Kohli and AB de Villiers’ **229-run stand for Royal Challengers Bangalore against Gujarat Lions on 14 May 2016** remains the highest IPL partnership through the completed 2026 season. The closest challenge in 2026 was KL Rahul and Nitish Rana’s 220 for Delhi Capitals against Punjab Kings. Both were second-wicket partnerships. [IPL record table through 2026](https://www.crictracker.com/highest-partnerships-in-ipl-history/)

@@ -1,7 +1,7 @@
 ---
 title: "Who is run out when both batters reach the same end"
 excerpt: "Learn how ground ownership decides which batter can be run out when both reach one end, including a later departure and an exact-level crossing."
-status: draft
+status: approved
 ---
 
 Two batters can finish at the same end without either being run out at that instant. The missing detail is which wicket the fielders break. Before identifying a dismissed batter, assign a ground to each batter; being physically beside a partner does not give both batters ownership of that end.

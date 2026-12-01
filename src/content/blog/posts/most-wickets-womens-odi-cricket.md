@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in women’s ODIs: every bowler with 150"
 excerpt: "The complete twelve-player group, tied positions and why bowling workload matters."
-status: draft
+status: approved
 ---
 
 ## Women’s ODI career wicket leaders

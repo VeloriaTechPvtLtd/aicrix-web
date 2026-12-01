@@ -1,7 +1,7 @@
 ---
 title: "RCB vs SRH IPL 2026: two chases, opposite results"
 excerpt: "Both completed meetings, the 202 and 256 targets, and why similar final totals conceal very different scoring rates."
-status: draft
+status: approved
 ---
 
 ## RCB and SRH shared the two wins

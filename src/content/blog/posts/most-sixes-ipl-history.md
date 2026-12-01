@@ -1,7 +1,7 @@
 ---
 title: "Most sixes in IPL history: the 250-six club"
 excerpt: "Five career six-hitters through 2026, balls-per-six comparisons and transparent notes on conflicting source totals."
-status: draft
+status: approved
 ---
 
 ## Most sixes in IPL history

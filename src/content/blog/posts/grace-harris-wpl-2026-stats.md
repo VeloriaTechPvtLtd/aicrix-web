@@ -1,7 +1,7 @@
 ---
 title: "Grace Harris WPL 2026: batting pace and bowling workload"
 excerpt: "The nine-innings batting ledger, boundary contribution and single bowling appearance behind Grace Harris’s RCB season."
-status: draft
+status: approved
 ---
 
 Grace Harris made 237 runs in nine innings for Royal Challengers Bengaluru in WPL 2026. Her highest score was 85, and both her half-centuries came against UP Warriorz. Although she could contribute with the ball, she bowled in only one match during the completed season. [Cricket Australia season review](https://www.cricket.com.au/news/4446575/the-aussies-report-card-wpl-2026-womens-premier-league-australia-india-gardner-lanning-mooney-harris-voll-litchfield-wareham-carey-mandhana-harmanpreet-deepti)

@@ -1,7 +1,7 @@
 ---
 title: "LSG vs RR in IPL 2026: two wins, contrasting innings"
 excerpt: "Compare Rajasthan’s defended total in Lucknow with the larger Jaipur chase, preserving dates and scoring phases."
-status: draft
+status: approved
 ---
 
 *Completed 2026 matches. Evidence checked on 14 November 2026.*

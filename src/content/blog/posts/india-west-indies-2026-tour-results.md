@@ -1,7 +1,7 @@
 ---
 title: "India vs West Indies 2026: ODI and T20I tour results"
 excerpt: "All eight September–October fixtures, India’s ODI series win and the drawn T20I series, with the Bengaluru no-result explained."
-status: draft
+status: approved
 ---
 
 **India won the ODI series against West Indies 2–1 in September and October 2026. The five-match T20I series finished 2–2, with the final game producing no result.** The tour ran from 27 September to 17 October: three ODIs first, followed by five T20Is.

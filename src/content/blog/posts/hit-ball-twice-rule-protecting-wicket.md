@@ -1,7 +1,7 @@
 ---
 title: "Hit the ball twice rule and protecting the wicket"
 excerpt: "Understand lawful second strikes to protect the wicket, the limits around catches and returning the ball, and why a defensive second hit earns no runs."
-status: draft
+status: approved
 ---
 
 **Touching the ball twice is not automatically a dismissal.** The important questions are whether the second contact was deliberate, what it was intended to do, whether a fielder had touched the ball and whether another dismissal rule applies.

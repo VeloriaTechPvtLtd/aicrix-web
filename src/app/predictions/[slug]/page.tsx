@@ -3,16 +3,21 @@ import { PredictionDetailPage } from "@/features/pages/PredictionDetailPage";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aicrix.com";
 
+const PLACEHOLDER_SLUG = "placeholder-prediction-1";
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
   return [
-    { slug: "placeholder-prediction-1" }
+    { slug: PLACEHOLDER_SLUG }
   ];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+  if (slug === PLACEHOLDER_SLUG) {
+    return { title: "Prediction example", robots: "noindex, follow" };
+  }
   const title = decodeURIComponent(slug.replace(/-/g, " "));
   const displayTitle = title.charAt(0).toUpperCase() + title.slice(1);
   const pageTitle = `Prediction: ${displayTitle}`;
@@ -70,6 +75,7 @@ function slugToSportsEventJsonLd(slug: string) {
 
 export default async function Page({ params }: Props) {
   const { slug } = await params;
+  if (slug === PLACEHOLDER_SLUG) return <PredictionDetailPage slug={slug} />;
   const sportsEventJsonLd = slugToSportsEventJsonLd(slug);
   return (
     <>

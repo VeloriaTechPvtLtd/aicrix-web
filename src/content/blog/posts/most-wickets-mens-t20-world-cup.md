@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in men’s T20 World Cups: the 40-wicket club"
 excerpt: "Six bowlers through the completed 2026 tournament, preserved ties and the difference between career and edition totals."
-status: draft
+status: approved
 ---
 
 **Shakib Al Hasan leads the men’s T20 World Cup career wicket list with 50.** Adam Zampa and Adil Rashid share second place on 44 after the 2026 edition. This is the tournament’s career record, not the record for all T20 internationals or for one World Cup. [Career wicket table](https://www.mykhel.com/cricket/most-wickets-in-t20-world-cup-s2rs20/)

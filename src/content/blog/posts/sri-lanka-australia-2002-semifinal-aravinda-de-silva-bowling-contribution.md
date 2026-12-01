@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka vs Australia, 2002 semifinal: de Silva’s bowling value"
 excerpt: "An award-winning spell, rather than a large batting score, defined Aravinda de Silva’s contribution."
-status: draft
+status: approved
 ---
 
 Sri Lanka beat Australia by seven wickets at Colombo on 27 September 2002. Aravinda de Silva was player of the match after bowling ten overs for 16 with one wicket; he later finished on two not out. [Contemporary scorecard](https://img.cricinfo.com/link_to_database/ARCHIVE/2002-03/OD_TOURNEYS/ICCCT/SCORECARDS/KNOCKOUTS/AUS_SL_ICCCT_ODI-SEMI2_27SEP2002.html)

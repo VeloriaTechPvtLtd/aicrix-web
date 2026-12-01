@@ -1,7 +1,7 @@
 ---
 title: "Fake Fielding Rule Explained With Scoring Examples"
 excerpt: "Understand deliberate fielding deception, the five-run penalty, why a missed stop is not automatically an offence and how the scoring can work."
-status: draft
+status: approved
 ---
 
 **A missed stop is not automatically fake fielding.** The important question is whether the fielder deliberately tried to deceive, distract or obstruct a batter, and what the umpire decided.

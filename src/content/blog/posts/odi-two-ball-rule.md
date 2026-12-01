@@ -1,7 +1,7 @@
 ---
 title: "The ODI two-ball rule: selection, rain and ball replacement"
 excerpt: "Compare men’s and women’s ODI ball allocations and see why the timing of a rain reduction matters."
-status: draft
+status: approved
 ---
 
 In men’s ODIs, the fielding team chooses one of its two already-used balls after over 34. It does not receive another new ball. Women’s ODIs retain alternate-ball use without that scheduled choice. Before deciding which rule applies, also check whether the entire match was shortened before the first innings began.

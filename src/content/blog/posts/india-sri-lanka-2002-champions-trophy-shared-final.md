@@ -1,7 +1,7 @@
 ---
 title: "Why India and Sri Lanka shared the 2002 Champions Trophy"
 excerpt: "Two separate rain-abandoned finals, rather than one resumed match or tied scores, produced the shared 2002 trophy."
-status: draft
+status: approved
 ---
 
 India and Sri Lanka shared the 2002 Champions Trophy because neither attempt to play the final produced a result. The second day was a fresh match, not a continuation of the first chase.

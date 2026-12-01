@@ -1,7 +1,7 @@
 ---
 title: "Taking batting guard and choosing a stump reference"
 excerpt: "Understand middle, leg and middle-and-leg guard, how a reference mark differs from stance, and what to observe before changing a batting setup."
-status: draft
+status: approved
 ---
 
 Taking guard gives a batter a reference point for the stumps behind them. The mark is not a protective barrier or a promise that the next delivery can be left alone. It helps the batter locate their starting position before responding to the ball.

@@ -1,7 +1,7 @@
 ---
 title: "Alyssa Healy international stats and her final ODI series"
 excerpt: "Her completed batting record, final three ODI innings and why a fielding catch is not always a keeping dismissal."
-status: draft
+status: approved
 ---
 
 *Completed international career through 8 March 2026; sources rechecked on 14 November 2026.*

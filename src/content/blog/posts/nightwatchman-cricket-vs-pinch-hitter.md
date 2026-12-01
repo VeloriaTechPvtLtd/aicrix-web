@@ -1,7 +1,7 @@
 ---
 title: "Nightwatchman in cricket versus pinch hitter explained"
 excerpt: "Why teams use a nightwatchman, how the job differs from pinch hitting, and what happens the next morning."
-status: draft
+status: approved
 ---
 
 A bowler walks out at number four with stumps approaching, while a specialist batter stays in the pavilion. That can look like a strange selection decision until the tactical job becomes clear: the newcomer may be a nightwatchman, sent in to get through the closing passage of play.

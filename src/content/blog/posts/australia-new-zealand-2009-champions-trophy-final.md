@@ -1,7 +1,7 @@
 ---
 title: "2009 Champions Trophy final: Watson and White rebuild from six for two"
 excerpt: "Australia\u2019s title defence depended on a 128-run recovery stand before Shane Watson finished the final with a six."
-status: draft
+status: approved
 ---
 
 Australia defended the Champions Trophy by beating New Zealand by six wickets at Centurion on 5 October 2009. Shane Watson’s unbeaten hundred was the headline, but Cameron White helped repair a chase that began at six for two.

@@ -1,7 +1,8 @@
 ---
 title: "Australia vs Sri Lanka, 2007 World Cup final: Gilchrist and the revised target"
 excerpt: "How Gilchrist’s 149, the revised target and an officiating error shaped the 2007 World Cup final."
-status: draft
+seoTitle: "Australia vs Sri Lanka: 2007 World Cup Final’s Revised Target"
+status: approved
 ---
 
 Australia won the 2007 men's ODI World Cup final by 53 runs under the Duckworth–Lewis method. The match also ended in controversy: the ICC subsequently acknowledged that officials had wrongly required play to continue after a bad-light stoppage. The batting performance, the adjusted result and the procedural mistake are three separate parts of the story. [ICC's statement on the final](https://www.icc-cricket.com/news/icc-statement-regarding-appointment-of-officials-for-the-icc-world-twenty20-in-south-africa)

@@ -1,7 +1,7 @@
 ---
 title: "CSK vs MI IPL 2026: both results compared"
 excerpt: "Chennai’s two wins, the contrasting innings and why run and wicket margins should stay separate."
-status: draft
+status: approved
 ---
 
 Chennai Super Kings won both league meetings with Mumbai Indians in IPL 2026: by **103 runs in Mumbai on 23 April**, then by **eight wickets in Chennai on 2 May**. One victory came while defending a big total; the other came through a controlled chase.

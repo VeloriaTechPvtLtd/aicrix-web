@@ -1,7 +1,8 @@
 ---
 title: "Australia vs England, 2018 Women’s World T20 final: Gardner’s all-round influence"
 excerpt: "Gardner’s all-round performance and an unbroken middle-order stand explain Australia’s 2018 title win."
-status: draft
+seoTitle: "Australia vs England: 2018 Women’s T20 World Cup Final"
+status: approved
 ---
 
 Australia beat England by eight wickets in the 2018 Women's World T20 final at the Sir Vivian Richards Stadium in Antigua. Played on 24 November locally, the match ended with Australia on 106/2 after England had been dismissed for 105 in 19.4 overs. Ashleigh Gardner was Player of the Match, and Australia regained the title with their fourth tournament victory. [ICC final account](https://www.icc-cricket.com/news/young-guns-shine-as-australia-ease-to-fourth-wt20-title)

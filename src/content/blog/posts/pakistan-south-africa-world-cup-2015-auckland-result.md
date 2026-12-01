@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs South Africa 2015 World Cup result and revised target"
 excerpt: "Read how Pakistan defended a revised target of 232, why the margin was 29 runs and how Sarfaraz\u2019s six catches helped end South Africa\u2019s chase."
-status: draft
+status: approved
 ---
 
 **Pakistan beat South Africa by 29 runs under the Duckworth/Lewis method at Eden Park, Auckland, on 7 March 2015.** Pakistan made 222 all out, but South Africa’s revised target was 232 from 47 overs. South Africa were dismissed for 202 in 33.3 overs. [Contemporary match report](https://www.abc.net.au/news/2015-03-07/pakistan-shocks-south-africa-cricket-world-cup/6288448).

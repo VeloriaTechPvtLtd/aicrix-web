@@ -1,7 +1,7 @@
 ---
 title: "Can a bowler change arms during an over?"
 excerpt: "Track bowling arm and over-or-round mode separately, with a six-ball communication example."
-status: draft
+status: approved
 ---
 
 ## Yes, but the change must be communicated

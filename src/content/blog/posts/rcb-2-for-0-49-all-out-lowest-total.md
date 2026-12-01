@@ -1,7 +1,7 @@
 ---
 title: "RCB 2 for 0 versus 49 all out and the lowest total question"
 excerpt: "Compare RCB\u2019s rain-stopped 2/0 in 2015 with its 49 all out in 2017, and learn why low-total tables need an innings-completion rule."
-status: draft
+status: approved
 ---
 
 RCB really did finish a match on **2/0** against Delhi Daredevils on **17 May 2015**. But rain stopped that chase after seven balls: it was not an all-out innings. RCB’s **49 all out against Kolkata Knight Riders on 23 April 2017** describes a different event, in which the batting side was dismissed.

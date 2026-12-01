@@ -1,7 +1,7 @@
 ---
 title: "Shafali Verma WPL stats through 2026: batting pace and bowling role"
 excerpt: "Compare Shafali’s four WPL seasons, boundary returns and small bowling sample without confusing career totals with current form."
-status: draft
+status: approved
 ---
 
 Shafali Verma’s WPL career through 2026 totals 1,124 runs in 37 innings for Delhi Capitals, at a strike rate of 152.10. Her 2026 season was noticeably different from that career picture: 259 runs at 125.12, with four sixes rather than the 16 she hit in 2025. A useful profile needs both the long-term record and that change in scoring pattern. [Career statistics](https://www.cricbuzz.com/profiles/14825/shafali-verma).

@@ -1,7 +1,7 @@
 ---
 title: "Spin bowling drift dip and turn explained"
 excerpt: "Distinguish movement in flight from turn after bouncing and make better notes from a spin-bowling replay."
-status: draft
+status: approved
 ---
 
 A spinner can trouble a batter before the ball touches the pitch. Drift changes its sideways path in the air; dip changes its descent. Turn describes what happens after the bounce. Keeping those stages separate makes a replay much easier to read, especially when a delivery takes a wicket without a dramatic sideways break. [Researchers’ explanation of spin and wind](https://www.sbs.com.au/news/article/comment-could-the-physics-of-spin-bowling-turn-the-ashes-around/6uteknelx)

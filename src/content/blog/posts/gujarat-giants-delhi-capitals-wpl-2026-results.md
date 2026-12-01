@@ -1,7 +1,7 @@
 ---
 title: "Gujarat Giants vs Delhi Capitals: all three WPL 2026 results"
 excerpt: "Two narrow Gujarat league wins gave way to Delhi’s Eliminator victory. Compare all three WPL 2026 meetings, targets and chase outcomes."
-status: draft
+status: approved
 ---
 
 Gujarat Giants won two of their three meetings with Delhi Capitals in WPL 2026, but Delhi won the Eliminator. That distinction matters: a 2–1 season head-to-head describes the results, while the knockout result explains which team advanced to the final.

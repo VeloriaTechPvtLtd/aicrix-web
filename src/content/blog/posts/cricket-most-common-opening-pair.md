@@ -1,7 +1,7 @@
 ---
 title: "How to identify a cricket team’s most common opening pair"
 excerpt: "Count actual opening combinations, distinguish latest from most frequent, and disclose missing innings."
-status: draft
+status: approved
 ---
 
 A team’s most common opening pair is the two-player combination that actually started the most innings together within a stated period. It is not necessarily the latest pair, and it cannot reliably be built by taking the most frequent name in each of two separate position columns.

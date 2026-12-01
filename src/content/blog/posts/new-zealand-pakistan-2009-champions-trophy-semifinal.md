@@ -1,7 +1,7 @@
 ---
 title: "2009 semifinal: Elliott and Vettori carry New Zealand past Pakistan"
 excerpt: "A 104-run fifth-wicket stand linked Vettori\u2019s bowling contribution to Elliott\u2019s unbeaten finish at the Wanderers."
-status: draft
+status: approved
 ---
 
 New Zealand beat Pakistan by five wickets at the Wanderers on 3 October 2009. Grant Elliott finished the chase unbeaten, while Daniel Vettori earned the player-of-the-match award for contributing in both innings.

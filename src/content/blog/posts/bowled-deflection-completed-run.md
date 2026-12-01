@@ -1,7 +1,7 @@
 ---
 title: "Bowled after a deflection or completed run"
 excerpt: "A ball can bowl the striker after touching bat or body, but other contacts change the ruling. See why a completed run may not count."
-status: draft
+status: approved
 ---
 
 An inside edge onto the stumps can be Bowled. A ball returning to those stumps after touching a fielder cannot produce the same dismissal. In both cases the ball breaks the wicket, but the intervening contact changes the legal route.

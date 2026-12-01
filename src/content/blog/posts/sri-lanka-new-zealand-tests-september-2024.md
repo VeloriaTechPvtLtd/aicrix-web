@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka’s 2–0 Test win over New Zealand in September 2024"
 excerpt: "The two Galle scorecards explain the rest day, the follow-on and the arithmetic behind both victories."
-status: draft
+status: approved
 ---
 
 Sri Lanka won both Tests against New Zealand at Galle in September 2024: the first by 63 runs and the second by an innings and 154 runs. Although the venue was unchanged, the matches followed very different scoring patterns. [First Test](https://archive.nzc.nz/Scorecards/1360/1360634.html), [Second Test](https://archive.nzc.nz/Scorecards/1360/1360635.html)

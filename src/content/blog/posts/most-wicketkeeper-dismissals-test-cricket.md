@@ -1,7 +1,7 @@
 ---
 title: "Most Test wicketkeeping dismissals: the complete 300 club"
 excerpt: "Boucher leads four keepers past 300. Compare catches, stumpings and the history behind changing record holders."
-status: draft
+status: approved
 ---
 
 **Mark Boucher’s 555 dismissals lead the men’s Test wicketkeeping career record.** Adam Gilchrist is next on 416, followed by Ian Healy and Rod Marsh. These four are the complete group with at least 300 in the [ACS table checked on 12 November 2026](https://stats.acscricket.com/Records/Test/Overall/Wicket_Keeping/Most_Dismissals_by_Wicketkeeper_in_a_Career.html).

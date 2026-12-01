@@ -1,7 +1,7 @@
 ---
 title: "IPL 2023 points table and playoff results"
 excerpt: "The completed league table, equal-points tiebreak and playoff results explain why Gujarat finished first but Chennai won the 2023 title."
-status: draft
+status: approved
 ---
 
 **Gujarat Titans finished first in the IPL 2023 league table with 20 points.** Chennai Super Kings, Lucknow Super Giants and Mumbai Indians occupied the other playoff places. Chennai subsequently won the championship. [Historical standings](https://m.statisticstimes.com/sports/ipl/all-ipl-points-table.php) and [official final report](https://www.iplt20.com/news/article/tata-ipl-2023-final-csk-vs-gt-match-report).

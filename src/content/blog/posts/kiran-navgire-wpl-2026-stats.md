@@ -1,7 +1,7 @@
 ---
 title: "Kiran Navgire WPL 2026: batting and opening opportunities"
 excerpt: "Six innings, 24 balls and two matches outside the XI: the complete batting ledger with position and sample-size context."
-status: draft
+status: approved
 ---
 
 Kiran Navgire scored 16 runs from 24 balls in six WPL 2026 innings for UP Warriorz. She was dismissed in all six, giving an average of 2.67 and a strike rate of 66.67. Her highest score was 10 against Mumbai Indians. The [Delhi Capitals player profile](https://www.delhicapitals.in/wpl-players/71461-kiran-navgire-profile) confirms the season’s six appearances, runs, highest score and rates.

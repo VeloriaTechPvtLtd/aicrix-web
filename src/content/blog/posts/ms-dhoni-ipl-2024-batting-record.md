@@ -1,7 +1,7 @@
 ---
 title: "MS Dhoni in IPL 2024: all 14 appearances and the batting record"
 excerpt: "Every innings, not-out and DNB, with the opportunity pattern behind 161 runs from 73 balls."
-status: draft
+status: approved
 ---
 
 MS Dhoni scored 161 runs from 73 balls for Chennai Super Kings in IPL 2024, with a strike rate of 220.55 and a highest score of 37 not out. He appeared in 14 matches but batted in 11. Eight of those innings were unbeaten, leaving three dismissals and a batting average of 53.67. The [season summary](https://www.mykhel.com/cricket/players/ms-dhoni-ipl-p3243/) agrees with the scorecard totals below.

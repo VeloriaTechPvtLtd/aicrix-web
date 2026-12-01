@@ -1,7 +1,7 @@
 ---
 title: "Timed out vs batting time wasting: clocks and penalties"
 excerpt: "Separate an incoming batter’s readiness deadline from team warnings and five-run time-wasting penalties."
-status: draft
+status: approved
 ---
 
 ## A dismissal is not a five run penalty

@@ -1,7 +1,7 @@
 ---
 title: "SA20 2026 final league standings and bonus points"
 excerpt: "All six final league positions, derived bonus totals and the season-specific tie-break order."
-status: draft
+status: approved
 ---
 
 **Sunrisers Eastern Cape finished first in the SA20 2025–26 league stage with 28 points.** Pretoria Capitals and Paarl Royals both had 24, while Joburg Super Kings secured the fourth playoff position on 22. Durban’s Super Giants and MI Cape Town finished outside the top four. [Completed league table](https://statz.ai/cricket/competitions/sa20/table)

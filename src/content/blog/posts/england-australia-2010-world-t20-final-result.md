@@ -1,7 +1,7 @@
 ---
 title: "England vs Australia 2010 World T20 final result and chase"
 excerpt: "Revisit England\u2019s 2010 final win, Australia\u2019s recovery from 8/3 and the 111-run partnership that reduced the chase before the finish."
-status: draft
+status: approved
 ---
 
 ## England won with three overs remaining

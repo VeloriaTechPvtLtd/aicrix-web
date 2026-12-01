@@ -1,7 +1,7 @@
 ---
 title: "Sachin Tendulkar stats by format"
 excerpt: "Completed-career Test, ODI and T20I runs, centuries, averages and wickets, with format boundaries and reproducible calculations."
-status: draft
+status: approved
 ---
 
 Sachin Tendulkar finished his international career with **34,357 runs and 100 centuries in 664 matches**. That combines 200 Tests, 463 One-Day Internationals and one Twenty20 International. [BCCI’s completed-career summary, page 20](https://documents.bcci.tv/documents/bcci/documents/1638361890_BCCI%20Annual%20Report%202013-14.pdf#page=20).

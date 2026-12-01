@@ -1,7 +1,7 @@
 ---
 title: "New Zealand vs Australia, 2000 Women’s World Cup final: a four-run finish"
 excerpt: "Clark’s 91 kept Australia in contention, but New Zealand defended 184 in a final decided by the last wicket."
-status: draft
+status: approved
 ---
 
 New Zealand defeated Australia by four runs at Lincoln on 23 December 2000. New Zealand made 184; Australia were dismissed for 180. Belinda Clark’s 91 from 102 balls earned her the player-of-the-match award despite Australia’s defeat. [Full scorecard](https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WWC2000/SCORECARDS/AUS-WOMEN_NZ-WOMEN_WWC2000_WODI-FINAL_23DEC2000.html)

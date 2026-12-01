@@ -1,7 +1,7 @@
 ---
 title: "NZ vs South Africa 2026 semifinal: Allen’s century and the chase"
 excerpt: "How New Zealand reached the final with 43 balls remaining, from early wickets to the 117-run opening stand."
-status: draft
+status: approved
 ---
 
 New Zealand beat South Africa by nine wickets in the men's T20 World Cup semifinal at Eden Gardens, Kolkata, on 4 March 2026. South Africa finished on 169/8; New Zealand reached 173/1 in 12.5 overs. Those totals, date and venue are confirmed by the BCCI match centre. [Official match header](https://www.bcci.tv/matches/3a4f725f-f333-4643-b686-57cac2395314/tbc-vs-tbc/scorecard)

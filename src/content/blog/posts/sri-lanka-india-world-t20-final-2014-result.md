@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka vs India 2014 World T20 final result and scorecard"
 excerpt: "Follow India\u2019s restricted finish and Sri Lanka\u2019s unbroken 56-run stand, with targets, legal-ball calculations and the 2014 final result explained."
-status: draft
+status: approved
 ---
 
 ## Sri Lanka won the final by six wickets

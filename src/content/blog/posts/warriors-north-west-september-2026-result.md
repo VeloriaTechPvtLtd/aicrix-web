@@ -1,7 +1,7 @@
 ---
 title: "Warriors vs North West: 25 September 2026 result"
 excerpt: "Early wickets, Rubin Hermann’s unbeaten finish and the arithmetic of North West’s seven-wicket chase."
-status: draft
+status: approved
 ---
 
 North West Dragons beat Warriors by seven wickets at SuperSport Park, Centurion, on 25 September 2026. Wihan Lubbe’s 3/9 helped restrict Warriors to 128/6; Rubin Hermann then finished unbeaten on 55 from 31 balls as the Dragons reached 131/3. The chase ended with 27 balls unused. [Contemporaneous match report](https://campaigns.supersport.com/football/general/news/4829fcd0-6fbf-4291-8641-f9cecba9c5e3/rubin-hermann-leads-nw-dragons-to-victory).

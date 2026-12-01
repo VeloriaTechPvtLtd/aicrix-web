@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in men’s ODI cricket: the 400-wicket club"
 excerpt: "All four career leaders, their bowling workloads and why wicket totals, strike rates and economy answer different questions."
-status: draft
+status: approved
 ---
 
 Muttiah Muralitharan leads men’s ODI cricket with **534 career wickets**. Wasim Akram follows with 502, Waqar Younis with 416 and Chaminda Vaas with exactly 400. These are the four members of the 400-wicket club in the career tables checked on 14 November 2026. The ICC independently confirms Muralitharan’s 534 wickets across 350 appearances. [ICC career summary](https://www.icc-cricket.com/media-releases/muralidaran-formally-inducted-into-icc-cricket-hall-of-fame).

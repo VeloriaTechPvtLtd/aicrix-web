@@ -1,7 +1,7 @@
 ---
 title: "Sri Lanka vs West Indies 2024: ODI results and revised targets"
 excerpt: "Sri Lanka won the October 2024 ODI series 2–1. Read all three results with the shortened allocations, revised targets and key recovery innings."
-status: draft
+status: approved
 ---
 
 Sri Lanka won the three-match men's ODI series against West Indies **2–1 in October 2024**. The hosts secured the series by winning the first two games at Pallekele. West Indies then won the third, with Evin Lewis's century completing a rain-adjusted chase.

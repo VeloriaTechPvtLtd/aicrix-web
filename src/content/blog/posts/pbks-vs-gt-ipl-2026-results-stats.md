@@ -1,7 +1,7 @@
 ---
 title: "PBKS vs GT IPL 2026 results and contrasting recoveries"
 excerpt: "Two final-over chases, a debut rescue and a first-innings recovery explain Punjab and Gujarat’s 1–1 split."
-status: draft
+status: approved
 ---
 
 Punjab Kings and Gujarat Titans finished their **IPL 2026 meetings level at one win each**. Punjab won by three wickets in New Chandigarh on 31 March; Gujarat answered with a four-wicket victory in Ahmedabad on 3 May.

@@ -1,7 +1,7 @@
 ---
 title: "India vs West Indies 1983 World Cup final scorecard"
 excerpt: "Revisit India\u2019s defence of 183 at Lord\u2019s, the 60-over format, lower-order runs and wicket sequence behind the 1983 World Cup final."
-status: draft
+status: approved
 ---
 
 India beat West Indies by 43 runs in the men’s World Cup final at Lord’s on 25 June 1983. Bowled out for 183, India dismissed the defending champions for 140 and won the tournament for the first time. Mohinder Amarnath was Player of the Match. [Wisden’s contemporary Almanack report](https://www.wisden.com/wisden-cricketers-almanack/1983-world-cup-final-india-v-west-indies-almanack-report)

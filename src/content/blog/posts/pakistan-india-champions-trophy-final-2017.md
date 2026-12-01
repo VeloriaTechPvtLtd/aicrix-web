@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs India 2017 Champions Trophy final result and scorecard"
 excerpt: "Revisit Pakistan\u2019s 180-run win through Fakhar\u2019s century, Amir\u2019s opening spell and the changing chase requirements."
-status: draft
+status: approved
 ---
 
 **Pakistan won the 2017 Champions Trophy final by 180 runs at The Oval on 18 June.** After India chose to field, Pakistan made 338/4 in 50 overs and dismissed India for 158 in 30.3. Fakhar Zaman’s 114 and Mohammad Amir’s early wickets shaped Pakistan’s first title in the competition. [ICC match report](https://www.icc-cricket.com/news/electric-pakistan-marches-to-maiden-title).

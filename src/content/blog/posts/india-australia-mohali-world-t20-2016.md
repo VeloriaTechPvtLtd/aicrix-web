@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia 2016 Mohali scorecard and chase explained"
 excerpt: "Follow India\u2019s Mohali chase from 39 needed off eighteen balls to victory, with Kohli and Dhoni\u2019s partnership and Australia\u2019s contrasting scoring phases."
-status: draft
+status: approved
 ---
 
 India beat Australia by six wickets at Mohali’s Punjab Cricket Association IS Bindra Stadium on 27 March 2016, reaching 161/4 with five balls remaining. Australia had made 160/6. Virat Kohli finished unbeaten on 82, but the revealing part of the chase is not just his final score: India needed 39 from the last three overs and completed the job in 13 deliveries. [Full scorecard](https://m.cricbuzz.com/live-cricket-scorecard/15800/ind-vs-aus-31st-match-super-10-group-2-icc-world-t20-2016)

@@ -1,7 +1,8 @@
 ---
 title: "Australia vs New Zealand, 1997 Women’s World Cup final: support around the top scorer"
 excerpt: "Hockley won the individual award, while Australia’s shared batting contributions completed the chase."
-status: draft
+seoTitle: "Australia vs New Zealand: 1997 Women’s World Cup Final"
+status: approved
 ---
 
 Australia beat New Zealand by five wickets at Eden Gardens on 29 December 1997. New Zealand made 164; Australia reached 165/5 in 47.4 overs. Debbie Hockley scored 79 and was player of the match. [New Zealand Cricket archive scorecard](https://archive.blackcaps.co.nz/Scorecards/65/65086.html)

@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia, 2025 women\u2019s World Cup semifinal: the chase explained"
 excerpt: "Rodrigues\u2019 unbeaten 127 and a 167-run stand with Harmanpreet carried India into the final after chasing a target of 339."
-status: draft
+status: approved
 ---
 
 India beat Australia by five wickets in the **2025 Women’s ODI World Cup semifinal** at Navi Mumbai on 30 October. Australia made 338 all out; India reached 341 for five in 48.3 overs, with nine balls remaining. [ICC match report](https://www.icc-cricket.com/media-releases/awesome-rodrigues-leads-india-to-icc-women-s-cricket-world-cup-2025-final)

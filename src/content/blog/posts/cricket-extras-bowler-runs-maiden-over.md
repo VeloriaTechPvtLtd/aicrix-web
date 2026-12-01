@@ -1,7 +1,7 @@
 ---
 title: "Byes, no-balls and maiden overs: which runs count against the bowler?"
 excerpt: "Learn which extras count against a bowler, how no-ball byes are scored and why a maiden can include team runs, with worked scorecard examples."
-status: draft
+status: approved
 ---
 
 Not every run added to the team score is charged to the bowler. Runs off the bat, wides and no-ball extras enter the bowler’s conceded-runs total. Byes and leg byes do not. That difference explains how a team can score during a maiden over.

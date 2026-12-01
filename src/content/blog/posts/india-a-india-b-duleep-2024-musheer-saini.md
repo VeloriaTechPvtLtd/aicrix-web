@@ -1,7 +1,8 @@
 ---
 title: "India A vs India B, Duleep Trophy 2024: how the first-innings rescue mattered"
 excerpt: "Musheer Khan and Navdeep Saini’s 205-run stand helped India B build the lead behind their 76-run victory."
-status: draft
+seoTitle: "India A vs India B: Musheer and Saini in Duleep Trophy 2024"
+status: approved
 ---
 
 India B won the opening Duleep Trophy match against India A at Bengaluru in September 2024 by 76 runs. The four innings totals explain the result: India B made 321 and 184; India A replied with 231 and 198. [Match scorecard](https://www.cricbuzz.com/live-cricket-scorecard/104202/inda-vs-indb-1st-match-duleep-trophy-2024)

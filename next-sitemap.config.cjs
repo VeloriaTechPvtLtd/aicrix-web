@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const matter = require("gray-matter");
-const { isPublished, dateString } = require("./src/content/blog/content-policy.cjs");
+const { publicPostDate, dateString } = require("./src/content/blog/content-policy.cjs");
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://aicrix.com";
 const POSTS_DIR = path.join(process.cwd(), "src", "content", "blog", "posts");
@@ -10,10 +10,11 @@ function getBlogSlugsWithDates() {
   return fs.readdirSync(POSTS_DIR).filter(name => name.endsWith(".md")).flatMap(name => {
     const slug = name.replace(/\.md$/, "");
     const { data } = matter(fs.readFileSync(path.join(POSTS_DIR, name), "utf8"));
-    return isPublished(data, slug) && data.archived !== true ? [{ slug, lastmod: dateString(data.updated) || dateString(data.date) }] : [];
+    const date = publicPostDate(data, slug);
+    return date && data.archived !== true ? [{ slug, lastmod: dateString(data.updated) || date }] : [];
   });
 }
-const publishedSlugs = new Set(getBlogSlugsWithDates().map(post => post.slug));
+const publishedPosts = getBlogSlugsWithDates();
 // next-sitemap emits no file for an empty sitemap; replace any stale copied sitemap.
 if (process.env.BLOG_PREVIEW === "true") {
   const output = process.env.VERCEL ? "public" : "out";
@@ -30,7 +31,7 @@ module.exports = {
   autoLastmod: false,
   transform: async (config, url) => {
     if (process.env.BLOG_PREVIEW === "true") return null;
-    if (url.startsWith("/blog/") && !publishedSlugs.has(url.slice(6))) return null;
+    if (url.startsWith("/blog/")) return null; // Blog entries below include validated dates.
     return { loc: url, changefreq: config.changefreq, priority: config.priority };
   },
   changefreq: "weekly",
@@ -38,7 +39,7 @@ module.exports = {
   // Vercel builds without `output: "export"` (no `out/`). Static-export
   // hosts still write into `out/`; otherwise sitemap lands in `public/`.
   outDir: process.env.VERCEL ? "public" : "out",
-  exclude: ["/robots.txt", "/404", "/404/*", "/500", "/_not-found", "/_error"],
+  exclude: ["/robots.txt", "/404", "/404/*", "/500", "/predictions/placeholder-prediction-1", "/_not-found", "/_error"],
   additionalPaths: async () => {
     if (process.env.BLOG_PREVIEW === "true") return [];
     const staticPaths = [
@@ -58,7 +59,7 @@ module.exports = {
       { loc: "/download", changefreq: "monthly", priority: 0.8 },
       ...["match-prediction", "player-prediction", "fantasy-xi", "playing-xi", "team-analysis", "pitch-and-toss"].map(slug => ({ loc: `/guides/${slug}`, changefreq: "monthly", priority: 0.7 })),
     ];
-    const blogPosts = getBlogSlugsWithDates().map(({ slug, lastmod }) => ({
+    const blogPosts = publishedPosts.map(({ slug, lastmod }) => ({
       loc: `/blog/${slug}`,
       lastmod: new Date(lastmod).toISOString(),
       changefreq: "monthly",

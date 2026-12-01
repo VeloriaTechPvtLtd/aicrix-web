@@ -1,7 +1,7 @@
 ---
 title: "Joe Root stats: international formats and the Test record gap"
 excerpt: "Updated format totals, independently calculated rates and why unbeaten innings need careful interpretation."
-status: draft
+status: approved
 ---
 
 *Checked on 14 November 2026. Test figures include the Pakistan match that began on 9 September; ODI figures include Australia at Perth on 13 November; the last recorded T20I was against Pakistan on 5 May 2019.*

@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs Canada 2024: victory without qualification"
 excerpt: "Amir’s spell, Rizwan’s chase and the later washout explain why Pakistan’s seven-wicket win did not secure a Super Eight place."
-status: draft
+status: approved
 ---
 
 Pakistan beat Canada by seven wickets at Nassau County International Cricket Stadium in New York on 11 June 2024. Canada made 106/7 in 20 overs; Pakistan reached 107/3 in 17.3 overs. The victory kept Pakistan in contention for the men's T20 World Cup Super Eight, but it did not secure qualification. [ICC match report](https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-pakistan-win-toss-and-field-against-canada-in-crucial-group-a-clash).

@@ -1,7 +1,7 @@
 ---
 title: "England 498, Tamil Nadu 506 and Bihar 574: ODI versus List A"
 excerpt: "Three historical men’s one-day totals show why match classification, date and winning margin must remain separate."
-status: draft
+status: approved
 ---
 
 ## A bigger one day score is not necessarily an ODI record

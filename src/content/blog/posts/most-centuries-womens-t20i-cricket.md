@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in women’s T20Is: the three-hundred club"
 excerpt: "Seven qualifying batters, every tied position and the distinction between T20I and all-format centuries."
-status: draft
+status: approved
 ---
 
 **Esha Oza leads the women’s T20I century list with five hundreds.** Chamari Athapaththu and Laura Wolvaardt follow with four each. The career records retrieved on 14 November 2026 contain seven batters with at least three centuries. This is an international T20 list, so domestic leagues and the other international formats are excluded. [ACS career-century record](https://stats.acscricket.com/Records/Womens_International_Twenty20/Overall/Players/Most_Centuries_in_Career.html).

@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in men’s T20 internationals"
 excerpt: "The joint leaders, all players with at least four hundreds and the difference between international and all-T20 records."
-status: draft
+status: approved
 ---
 
 **Rohit Sharma and Glenn Maxwell share the record for the most centuries in men’s T20 internationals, with five each**, in the career table checked on **14 November 2026**. The next group has four hundreds apiece: Suryakumar Yadav, Karanbir Singh, Phil Salt and Abhishek Sharma. [ACS men’s T20I century table](https://stats.acscricket.com/Records/International_Twenty20/Overall/Players/Most_Centuries_in_Career.html).

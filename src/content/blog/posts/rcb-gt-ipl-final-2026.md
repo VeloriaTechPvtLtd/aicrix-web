@@ -1,7 +1,7 @@
 ---
 title: "RCB vs GT IPL 2026 final: score and Kohli’s unbeaten 75"
 excerpt: "The final chase, its falling required rate and why a target of 156 produced a winning total of 161."
-status: draft
+status: approved
 ---
 
 *Completed final from 31 May 2026. Evidence refreshed on 14 November 2026.*

@@ -1,7 +1,7 @@
 ---
 title: "WBBL 2026 Power Surge and the changed over rate penalty"
 excerpt: "Separate the WBBL opening Powerplay, Power Surge and 2026 timer penalty, with a worked legal-ball example and clear full-innings scope."
-status: draft
+status: approved
 ---
 
 WBBL12 can have more than six overs’ worth of Powerplay-style fielding restrictions. The usual four-over opening period and two-over Power Surge are not the whole story: a slow over-rate can trigger another restricted period late in the innings.

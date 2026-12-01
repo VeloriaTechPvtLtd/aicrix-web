@@ -1,7 +1,7 @@
 ---
 title: "Root and Anderson’s 198-run stand at Trent Bridge"
 excerpt: "England’s last-wicket partnership reversed the first-innings deficit, but India’s later recovery kept the Test drawn."
-status: draft
+status: approved
 ---
 
 Joe Root and James Anderson added 198 for England’s tenth wicket against India at Trent Bridge in July 2014. Root finished unbeaten on 154 and Anderson made 81. The ICC described the partnership as a world record at the time. England nevertheless did not win the Test: it ended in a draw. [ICC’s fourth-day report](https://www.icc-cricket.com/news/england-ahead-after-root-anderson-heroics), [BCCI’s final-day report](https://www.bcci.tv/news/article/report-england-vs-india-1st-test-day-5)

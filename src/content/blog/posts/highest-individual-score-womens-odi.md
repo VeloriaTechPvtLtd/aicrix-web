@@ -1,7 +1,7 @@
 ---
 title: "Women’s ODI double centuries: Kerr’s 232 and Clark’s 229"
 excerpt: "Two historic double centuries, their scorecards and contrasting boundary contributions."
-status: draft
+status: approved
 ---
 
 **Record-table snapshot: 28 October 2026.** This comparison preserves that dated women’s ODI record list rather than claiming a live all-time table.

@@ -1,7 +1,7 @@
 ---
 title: "Women’s T20I 150-wicket club: comparing dated career records"
 excerpt: "Compare published career snapshots, an emerging eighth qualifier and unresolved record differences."
-status: draft
+status: approved
 ---
 
 ## Women’s T20I 150-wicket club: two snapshots, one important change

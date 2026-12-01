@@ -1,7 +1,7 @@
 ---
 title: "How WTC points percentage is calculated"
 excerpt: "Calculate net points and percentage with worked examples, deductions and the right denominator."
-status: draft
+status: approved
 ---
 
 **WTC points percentage is a team’s net competition points divided by the maximum available from its counted Tests, multiplied by 100.** It is not win percentage, net run rate or the share of points held by all teams combined.

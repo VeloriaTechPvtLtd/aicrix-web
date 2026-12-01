@@ -1,7 +1,7 @@
 ---
 title: "Follow-on rules: how to calculate the runs needed"
 excerpt: "Calculate runs needed to avoid the follow-on, compare match-duration thresholds and see how a first-day washout changes the applicable lead."
-status: draft
+status: approved
 ---
 
 To avoid the follow-on, the side batting second must finish close enough to the first side's total that the lead is below the applicable threshold. In a standard five-day men's Test, that threshold is 200 runs. If Team A makes 450, Team B needs 251, not 250: 450 minus 250 is still a 200-run lead. [ICC men's Test conditions, clause 14](https://images.icc-cricket.com/image/upload/prd/a8114zro5tkioifz0jqg.pdf).

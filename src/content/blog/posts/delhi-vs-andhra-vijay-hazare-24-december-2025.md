@@ -1,7 +1,7 @@
 ---
 title: "Delhi vs Andhra Vijay Hazare 2025: the 299-run chase"
 excerpt: "Kohli, Arya and Rana carried Delhi’s chase after Simarjeet and Prince took Andhra’s eight wickets on 24 December 2025."
-status: draft
+status: approved
 ---
 
 Delhi beat Andhra by **four wickets on 24 December 2025**, reaching 300/6 in 37.4 overs in pursuit of 299 at the BCCI Centre of Excellence in Bengaluru. Virat Kohli's 131 was the largest Delhi contribution, but two other substantial innings and Simarjeet Singh's five wickets make this more than a one-player scorecard. [Full match scorecard](https://www.cricbuzz.com/live-cricket-scorecard/125514/ap-vs-del-group-d-vijay-hazare-trophy-elite-2025-26).

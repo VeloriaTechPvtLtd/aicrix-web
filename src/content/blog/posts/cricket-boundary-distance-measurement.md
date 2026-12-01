@@ -1,7 +1,7 @@
 ---
 title: "How cricket boundary distances are measured"
 excerpt: "Use pitch centre, direction and the match’s marked boundary instead of an undated stadium number."
-status: draft
+status: approved
 ---
 
 A cricket ground does not have one boundary distance. The answer depends on the direction, the pitch being used and the boundary marked for that match. A stadium’s outside fence and a batter’s position are different reference points again.

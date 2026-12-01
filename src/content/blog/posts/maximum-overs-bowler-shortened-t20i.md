@@ -1,7 +1,7 @@
 ---
 title: "Maximum overs per bowler in shortened T20Is"
 excerpt: "Work out bowling limits in reduced men’s T20Is and see why a shared over can consume more quota than its scorecard figures suggest."
-status: draft
+status: approved
 ---
 
 **A shortened men’s T20I does not automatically leave each bowler with four overs.** The revised innings length determines the limit. A second distinction matters when someone cannot finish an over: scorecard workload and quota used are not always the same quantity.

@@ -1,7 +1,7 @@
 ---
 title: "India vs USA 2026: Suryakumar’s recovery and a 29-run win"
 excerpt: "India recovered from 77/6 to beat the USA at Wankhede. Suryakumar’s unbeaten 84 and the changing chase equation explained."
-status: draft
+status: approved
 ---
 
 India beat the USA by 29 runs at Wankhede Stadium in Mumbai on 7 February 2026. India finished on 161/9 and restricted the USA to 132/8 in its opening match of the men's T20 World Cup. Suryakumar Yadav was Player of the Match for an unbeaten 84 from 49 balls. [BCCI match details](https://www.bcci.tv/matches/96904c17-3f58-482b-8539-389f189270dc/india-vs-united-states-of-america/match-details).

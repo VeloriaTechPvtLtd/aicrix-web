@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs PNG, 2024: forty needed from the final four overs"
 excerpt: "Chase and Russell turned a late required rate of ten into a five-wicket win with one over remaining."
-status: draft
+status: approved
 ---
 
 West Indies beat Papua New Guinea by five wickets in Guyana on 2 June 2024. PNG made 136/8; West Indies reached 137/5 after 19 overs. The finish was comfortable on the final scorecard, but the last partnership began with a demanding equation. [ICC match report](https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/west-indies-strike-early-after-putting-papua-new-guinea-into-bat-in-t20-world-cup-2024-clash?sf190040171=1), [Scorecard](https://www.cricbuzz.com/live-cricket-scorecard/87507/wi-vs-png-2nd-match-group-c-icc-mens-t20-world-cup-2024)

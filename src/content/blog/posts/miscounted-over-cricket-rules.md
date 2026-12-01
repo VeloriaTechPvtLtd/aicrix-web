@@ -1,7 +1,7 @@
 ---
 title: "Five-ball and seven-ball overs: what happens when the umpire miscounts?"
 excerpt: "Distinguish extra deliveries from miscounted overs, and see how the rules treat five-ball and seven-ball overs."
-status: draft
+status: approved
 ---
 
 Seven deliveries in an over do not automatically mean someone has made a mistake. A wide or no-ball can require an additional delivery without adding to the six valid balls. A genuinely miscounted over is a different issue: the umpire has counted the valid balls incorrectly.
