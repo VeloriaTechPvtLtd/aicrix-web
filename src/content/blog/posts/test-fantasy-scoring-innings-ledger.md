@@ -1,7 +1,7 @@
 ---
 title: "Test fantasy scoring and why the innings ledger must come first"
 excerpt: "See why Test match totals can hide scoring differences, with fictional bonus examples and clear distinctions between DNB, not out and an innings not played."
-status: draft
+status: approved
 ---
 
 A Test match total can lose information needed for fantasy scoring. Two batters can each make 120 runs across a match but reach different innings milestones. Two bowlers can each take six wickets without producing the same innings hauls. Whether those differences affect points depends on the game’s rules, but an aggregate alone cannot answer the question.

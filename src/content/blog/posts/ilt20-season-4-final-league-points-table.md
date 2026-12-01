@@ -1,7 +1,7 @@
 ---
 title: "ILT20 Season 4: final league table and playoff qualification"
 excerpt: "The six-team league standings, final qualification place and December 2025 cutoff, kept separate from the playoffs."
-status: draft
+status: approved
 ---
 
 **Desert Vipers topped the ILT20 Season 4 league table with eight wins and 16 points.** MI Emirates finished second, Dubai Capitals third and Abu Dhabi Knight Riders fourth. Gulf Giants and Sharjah Warriorz missed the playoffs. [Season 4 table](https://www.cricbuzz.com/cricket-series/10884/international-league-t20-2025-26/points-table)

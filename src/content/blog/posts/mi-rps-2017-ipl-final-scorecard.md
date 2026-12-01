@@ -1,7 +1,7 @@
 ---
 title: "MI vs RPS 2017 final and the one run defence"
 excerpt: "Follow Mumbai\u2019s recovery from 79/7, Pune\u2019s changing chase equation and the final over that decided the 2017 IPL final by one run."
-status: draft
+status: approved
 ---
 
 **Mumbai Indians beat Rising Pune Supergiant by one run in the IPL final at Hyderabad on 21 May 2017.** Mumbai made 129/8 and Pune finished on 128/6, both from 20 overs. Krunal Pandya was player of the match, while Mitchell Johnson took 3/26 and delivered the last over. [Official match centre](https://www.mumbaiindians.com/scores/rps-vs-mi-match-rpmi05212017183437) · [IPL final report](https://www.iplt20.com/news/article/match-report-final-rps-vs-mi).

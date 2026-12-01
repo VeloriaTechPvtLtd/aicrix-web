@@ -1,7 +1,7 @@
 ---
 title: "IPL winners 2008–2026: captains and title counts"
 excerpt: "All nineteen champions, their final captains, runners-up and the difference between franchise and captaincy records."
-status: draft
+status: approved
 ---
 
 *Complete through the 2026 season. Checked on 14 November 2026.*

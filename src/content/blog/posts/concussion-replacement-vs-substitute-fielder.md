@@ -1,7 +1,7 @@
 ---
 title: "Concussion replacement vs substitute fielder: who can do what?"
 excerpt: "Separate fielding cover from an approved replacement and read the referee’s participation restrictions."
-status: draft
+status: approved
 ---
 
 A substitute fielder and a concussion replacement are not interchangeable. Seeing a new face on the boundary does not establish that the team has changed its playing personnel for every purpose. The useful first question is not simply who came on, but which replacement process was approved.

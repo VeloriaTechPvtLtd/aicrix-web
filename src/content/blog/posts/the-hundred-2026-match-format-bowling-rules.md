@@ -1,7 +1,7 @@
 ---
 title: "The Hundred 2026 rules explained in balls and bowling sets"
 excerpt: "Understand The Hundred’s 100-ball innings, five-ball sets, bowling limits, powerplay and timeout, with a worked 2026 allocation example."
-status: draft
+status: approved
 ---
 
 ## The Hundred uses five ball overs

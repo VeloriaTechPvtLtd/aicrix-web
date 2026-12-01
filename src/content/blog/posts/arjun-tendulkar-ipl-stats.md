@@ -1,7 +1,7 @@
 ---
 title: "Arjun Tendulkar’s IPL record through 2026"
 excerpt: "Six appearances produce a small but checkable record: four wickets, eighteen runs and different batting and bowling denominators."
-status: draft
+status: approved
 ---
 
 Arjun Tendulkar’s IPL record through the completed 2026 season comprises six appearances, four wickets and 18 runs. The left-arm pace bowler’s record is spread across 2023, 2024 and 2026; this is an IPL-only snapshot, not an all-format biography. [Official LSG profile](https://www.lucknowsupergiants.in/team/arjun-tendulkar-69659-profile)

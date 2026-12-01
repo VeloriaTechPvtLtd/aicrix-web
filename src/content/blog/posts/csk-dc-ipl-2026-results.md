@@ -1,7 +1,7 @@
 ---
 title: "CSK vs DC IPL 2026: two wins, two different tasks"
 excerpt: "Compare CSK’s 23-run defence and eight-wicket chase against Delhi in IPL 2026, including Samson’s unbeaten innings and the changing required rates."
-status: draft
+status: approved
 ---
 
 Chennai Super Kings won both of their IPL 2026 matches against Delhi Capitals: by 23 runs in Chennai on 11 April and by eight wickets in Delhi on 5 May. Sanju Samson was unbeaten in both innings, but the team assignments were different. CSK first defended a substantial total, then completed a chase with 15 balls remaining.

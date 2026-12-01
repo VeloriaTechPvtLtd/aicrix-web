@@ -1,7 +1,7 @@
 ---
 title: "Amelia Kerr’s WPL record through 2026"
 excerpt: "A 54-wicket career snapshot shows how her bowling workload differs from her batting opportunities."
-status: draft
+status: approved
 ---
 
 Amelia Kerr, also listed as Melie Kerr, finished WPL 2026 with **54 wickets in 36 appearances**. Her WPL batting record comprises 511 runs from 29 innings, so her match count should not be used as though she batted every time. [Career ledger](https://www.cricbuzz.com/profiles/11855/amelia-kerr)

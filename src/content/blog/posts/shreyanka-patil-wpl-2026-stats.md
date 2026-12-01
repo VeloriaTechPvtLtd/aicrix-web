@@ -1,7 +1,7 @@
 ---
 title: "Shreyanka Patil WPL 2026: the five-for in context"
 excerpt: "Compare all nine bowling innings, the 5/23 against Gujarat and the varied workloads behind 11 season wickets."
-status: draft
+status: approved
 ---
 
 Shreyanka Patil’s WPL 2026 bowling record contains one outstanding performance that deserves to be read alongside the rest of her season. She took 11 wickets in nine matches for Royal Challengers Bengaluru, with 5/23 against Gujarat Giants her best return. Her 183 legal balls cost 275 runs: a bowling average of 25.00 and a recalculated economy rate of 9.02. [WPL season row in the Cricket West Indies player record](https://www.windiescricket.com/players/shreyanka-patil-19300/)

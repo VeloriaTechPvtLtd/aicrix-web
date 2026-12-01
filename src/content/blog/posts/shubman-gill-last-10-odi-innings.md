@@ -1,7 +1,7 @@
 ---
 title: "Shubman Gill: ten ODI innings through 7 November 2026"
 excerpt: "A dated 797-run window, the retired-hurt correction and why seven dismissals give an average of 113.86."
-status: draft
+status: approved
 ---
 
 **Dated snapshot: 12 November 2026, including batting innings only through 7 November.** This is a preserved historical window, not a live last-ten table. Later matches are outside this cutoff.

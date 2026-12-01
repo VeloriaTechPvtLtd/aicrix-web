@@ -1,7 +1,7 @@
 ---
 title: "James Anderson to Surrey: the confirmed 2027 Championship role"
 excerpt: "The announced red-ball move, his 2026 Lancashire record and the difference between a signing and future selection."
-status: draft
+status: approved
 ---
 
 *Announcement checked 14 November 2026; the 2027 season has not yet taken place.*

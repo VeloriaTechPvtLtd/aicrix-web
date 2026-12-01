@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs Sri Lanka 2012 World T20 final result"
 excerpt: "Understand West Indies\u2019 recovery from 32/2, Samuels\u2019s 78 and the wickets that turned Sri Lanka\u2019s 2012 final chase into a 36-run defeat."
-status: draft
+status: approved
 ---
 
 ## West Indies won the final by 36 runs

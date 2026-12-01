@@ -1,7 +1,7 @@
 ---
 title: "Conventional and reverse swing"
 excerpt: "Understand conventional and reverse swing, how seam and surface condition matter, and why humidity alone cannot predict more movement or wickets."
-status: draft
+status: approved
 ---
 
 Conventional and reverse swing describe sideways movement in flight. The names refer to direction relative to the angled seam, not whether a delivery moves towards a particular batter. A weather percentage alone cannot identify either type.

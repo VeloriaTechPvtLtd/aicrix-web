@@ -1,7 +1,7 @@
 ---
 title: "MI vs DC IPL 2026: April 4 result and key performances"
 excerpt: "Delhi’s six-wicket win, Rizvi’s 90 and the only men’s IPL meeting between these teams that season."
-status: draft
+status: approved
 ---
 
 *Completed 2026 matches. Evidence checked on 14 November 2026.*

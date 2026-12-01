@@ -1,7 +1,8 @@
 ---
 title: "West Indies vs Australia, 2016 Women’s World T20 final: building the winning chase"
 excerpt: "A restrictive final over and a sustained opening partnership carried West Indies to their first women’s World T20 title."
-status: draft
+seoTitle: "West Indies vs Australia: 2016 Women’s World T20 final"
+status: approved
 ---
 
 West Indies won their first Women's World T20 title in Kolkata on 3 April 2016, beating Australia by eight wickets. Australia made 148/5 from 20 overs; West Indies reached 149/2 in 19.3. Hayley Matthews scored 66, Stafanie Taylor 59 and Deandra Dottin an unbeaten 19. Matthews was Player of the Match. [ICC result and scores](https://www.icc-cricket.com/news/west-indies-dethrones-australia-to-win-maiden-icc-womens-world-twenty20-title)

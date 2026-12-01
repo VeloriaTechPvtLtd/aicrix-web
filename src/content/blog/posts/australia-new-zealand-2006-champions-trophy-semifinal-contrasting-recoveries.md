@@ -1,7 +1,7 @@
 ---
 title: "Australia vs New Zealand, 2006 semifinal: two unequal recoveries"
 excerpt: "Australia repaired an early setback; New Zealand’s larger collapse left too much work for its lower order."
-status: draft
+status: approved
 ---
 
 Australia won the Champions Trophy semifinal at Mohali on 1 November 2006 by 34 runs. Australia recovered from 4/2 to 240/9; New Zealand rebuilt from 35/6 but were dismissed for 206. Glenn McGrath was player of the match. [New Zealand Cricket archive](https://archive.blackcaps.co.nz/Scorecards/97/97871.html)

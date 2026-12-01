@@ -1,7 +1,7 @@
 ---
 title: "2009 semifinal: Watson and Ponting\u2019s unbeaten 252 beats England"
 excerpt: "England\u2019s lower-order recovery set a target, but two unbeaten Australian hundreds carried the chase without another wicket."
-status: draft
+status: approved
 ---
 
 Australia beat England by nine wickets in the 2009 Champions Trophy semifinal at Centurion. The match contained two different rebuilding efforts: England rescued its innings, while Australia made sure an early wicket did not become a collapse.

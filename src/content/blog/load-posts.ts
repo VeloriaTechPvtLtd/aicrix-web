@@ -1,11 +1,12 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { dateString, validatePost, isPublished } from "./content-policy.cjs";
+import { dateString, validatePost, publicPostDate } from "./content-policy.cjs";
 
 export interface BlogPostMeta {
   slug: string;
   title: string;
+  seoTitle?: string;
   excerpt: string;
   date?: string;
   image?: string;
@@ -54,17 +55,19 @@ function loadAll(): BlogPost[] {
     }
     const errors = validatePost(data, slug);
     if (errors.length) throw new Error(`[blog] ${name}: ${errors.join(", ")}`);
-    const published = isPublished(data, slug);
+    const publishedDate = publicPostDate(data, slug);
+    const published = Boolean(publishedDate);
     const preview = process.env.BLOG_PREVIEW === "true";
     if (!published && !preview) continue;
     const title = data.title as string;
     const excerpt = data.excerpt as string;
-    const date = dateString(data.date);
+    const date = publishedDate ?? dateString(data.date);
     const image = data.image as string | undefined;
     const author = data.author as string | undefined;
     posts.push({
       slug,
       title,
+      seoTitle: data.seoTitle as string | undefined,
       excerpt,
       date,
       image,

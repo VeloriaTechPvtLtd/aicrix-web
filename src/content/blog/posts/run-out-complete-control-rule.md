@@ -1,7 +1,7 @@
 ---
 title: "Run out complete control rule and how the wicket is broken"
 excerpt: "Understand when a fielder needs control of the ball, why direct hits and deflections still count, and which replay questions decide a run-out."
-status: draft
+status: approved
 ---
 
 A fielder does not have to catch or hold the ball before every run-out. The distinction is what breaks the wicket. If the fielder uses a hand or arm, the ball must be held under control in the relevant hand. If the ball itself hits the wicket, a deflection can still be valid. [MCC’s 8 October 2026 clarification](https://www.lords.org/lords/news-stories/mcc-clarifies-law-relating-to-breaking-the-wicket-for-a-run-out) addresses precisely this confusion.

@@ -1,7 +1,7 @@
 ---
 title: "England vs Nepal 2026: the final over and four-run margin"
 excerpt: "How England defended 184, and why Nepal finished five short of victory but lost by four runs."
-status: draft
+status: approved
 ---
 
 **England beat Nepal by four runs at Wankhede Stadium, Mumbai, on 8 February 2026.** England made 184/7 and Nepal finished on 180/6 in Match 5 of the men’s T20 World Cup. Both innings lasted 20 overs. [BCCI match record](https://www.bcci.tv/matches/d418d6a7-3c8d-4c4f-8f16-7bf6c8526398/england-vs-nepal/match-details).

@@ -1,7 +1,7 @@
 ---
 title: "Arshdeep Singh IPL stats through 2026 and the Mumbai trade"
 excerpt: "Separate Arshdeep’s eight-season Punjab bowling record from his confirmed move to Mumbai, with workload and rate comparisons."
-status: draft
+status: approved
 ---
 
 Arshdeep Singh finished IPL 2026 with 111 career wickets in 96 matches, all accumulated during his Punjab franchise spell. The subsequent trade is a separate fact: on 11 November 2026, the IPL confirmed his move to Mumbai Indians in the trade taking Hardik Pandya to Punjab Kings. His historical Punjab statistics should not be relabelled as Mumbai performances. [Official trade announcement](https://www.iplt20.com/news/article/hardik-pandya-and-arshdeep-singh-complete-major-trade-between-pbks-and-mi).

@@ -1,7 +1,7 @@
 ---
 title: "MI vs RR IPL 2026 results: Guwahati and Wankhede compared"
 excerpt: "Compare Rajasthan’s 11-over victory in Guwahati with its full-length playoff-clinching win in Mumbai, keeping runs and overs together."
-status: draft
+status: approved
 ---
 
 Rajasthan Royals beat Mumbai Indians in **the two IPL 2026 matches compared here**: by 27 runs in Guwahati on 7 April, then by 30 runs at Wankhede on 24 May. The margins look similar, but the matches were very different. The first was reduced to 11 overs per side; the second was a full-length match that secured Rajasthan's playoff place.

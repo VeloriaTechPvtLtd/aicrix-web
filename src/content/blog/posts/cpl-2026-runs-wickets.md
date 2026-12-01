@@ -1,7 +1,7 @@
 ---
 title: "CPL 2026 runs and wickets: leaders and every boundary tie"
 excerpt: "The completed season’s 300-run and 15-wicket groups, with equal totals retained and scoring rates kept separate."
-status: draft
+status: approved
 ---
 
 Quinton de Kock finished CPL 2026 with the most runs, 392. The wicket lead was shared: Imran Tahir, Hunain Shah, Alzarri Joseph and Matthew Forde each took 16. A table naming only one of those four as the sole wicket leader would hide a tie. [Season summary](https://www.cricbuzz.com/cricket-series/12123/caribbean-premier-league-2026)

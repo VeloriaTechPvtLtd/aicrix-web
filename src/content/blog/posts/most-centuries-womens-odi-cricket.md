@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in women’s ODIs: the ten-hundred club"
 excerpt: "Eight qualifying batters and every tied position, with ODI centuries kept separate from all-format hundreds."
-status: draft
+status: approved
 ---
 
 ## Meg Lanning leads with 15 ODI hundreds

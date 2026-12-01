@@ -1,7 +1,7 @@
 ---
 title: "Fantasy cricket fixture grids and transfer planning"
 excerpt: "Read fantasy cricket fixture grids correctly: distinguish rounds from date windows, check doubles and byes, and separate team fixtures from player appearances."
-status: draft
+status: approved
 ---
 
 A fantasy cricket fixture grid answers a narrower question than a player ranking: which teams have scheduled matches inside the period your game counts? That is useful for season-long squad management, but it does not tell you who will play every match or how many points they will score.

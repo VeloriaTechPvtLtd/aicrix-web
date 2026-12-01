@@ -1,7 +1,7 @@
 ---
 title: "Most runs in women’s T20Is: the complete 3500-run club"
 excerpt: "Eight qualifying batters, the joint-ninth boundary and an explicit note on Stafanie Taylor’s conflicting records."
-status: draft
+status: approved
 ---
 
 Smriti Mandhana leads women’s T20I career scoring with 4,923 runs in the records checked on 14 November 2026. Suzie Bates follows on 4,758, a gap of 165. Eight batters have reached 3,500 runs. These are international career totals, not runs in a single World Cup or in domestic competitions such as the WPL and WBBL. [Mandhana record](https://www.cricbuzz.com/profiles/10012/smriti-mandhana), [Bates record](https://www.cricbuzz.com/profiles/9163/suzie-bates).

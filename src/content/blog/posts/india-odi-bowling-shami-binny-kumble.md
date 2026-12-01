@@ -1,7 +1,7 @@
 ---
 title: "Shami, Binny and Kumble: how India’s ODI bowling figures compare"
 excerpt: "Seven wickets outrank six in bowling-figure tables, while runs conceded distinguish spells with the same wicket count."
-status: draft
+status: approved
 ---
 
 Mohammed Shami’s 7/57 against New Zealand in the 2023 World Cup semifinal became India’s best men’s ODI innings figures. Before that, Stuart Binny’s 6/4 against Bangladesh in 2014 had overtaken Anil Kumble’s 6/12 against West Indies in 1993. These are historical milestones, not a claim that every later ODI has been checked. [ICC on Shami](https://www.icc-cricket.com/news/icc-men-s-odi-cricketer-of-the-year-2023-nominees-revealed), [ICC on Binny](https://www.icc-cricket.com/news/brilliant-binny-helps-india-defend-105)

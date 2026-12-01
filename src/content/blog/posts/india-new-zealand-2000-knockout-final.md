@@ -1,7 +1,7 @@
 ---
 title: "2000 KnockOut final: Cairns and Harris rebuild New Zealand\u2019s chase"
 excerpt: "Chris Cairns\u2019s unbeaten hundred and a 122-run stand with Chris Harris turned 132 for five into a four-wicket victory."
-status: draft
+status: approved
 ---
 
 New Zealand beat India by four wickets with two balls remaining in the 2000 ICC KnockOut final in Nairobi. The chase was built around Chris Cairns, but its decisive partnership did not last all the way to the winning run.

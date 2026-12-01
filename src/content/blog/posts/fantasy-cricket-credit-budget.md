@@ -1,7 +1,7 @@
 ---
 title: "How to use a fantasy cricket credit budget"
 excerpt: "Understand unused fantasy cricket credits, player value and points-per-credit ratios, with worked examples showing how to compare a complete team."
-status: draft
+status: approved
 ---
 
 If a fantasy format sets a maximum credit budget, a team can be under that limit and still satisfy the budget rule. Whether it is valid also depends on the format’s other requirements. Spending the remaining credits is useful only when the change improves the team for the objective you have chosen.

@@ -1,7 +1,7 @@
 ---
 title: "Why fantasy selection percentages cannot prove a team is unique"
 excerpt: "See why player ownership percentages cannot reveal duplicate fantasy teams, with a worked counterexample and an exact check for supplied lineups."
-status: draft
+status: approved
 ---
 
 A player’s selection percentage tells you how often that player appears, not which other players appear alongside them. That missing relationship means individual percentages cannot establish how many other entries have your exact fantasy lineup. Even perfectly accurate percentages can leave the duplicate count unknown.

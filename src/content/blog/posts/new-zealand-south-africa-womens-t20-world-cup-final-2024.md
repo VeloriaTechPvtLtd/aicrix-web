@@ -1,7 +1,7 @@
 ---
 title: "2024 women\u2019s T20 World Cup final: Kerr turns the chase"
 excerpt: "South Africa led after the powerplay, but Kerr\u2019s wickets and New Zealand\u2019s late scoring shaped a 32-run victory."
-status: draft
+status: approved
 ---
 
 New Zealand won its first Women’s T20 World Cup by beating South Africa by 32 runs in Dubai on **20 October 2024**. The White Ferns made 158 for five and held South Africa to 126 for nine. [ICC final report](https://www.icc-cricket.com/media-releases/kerr-shines-as-new-zealand-win-their-first-ever-icc-women-s-t20-world-cup-x7488)

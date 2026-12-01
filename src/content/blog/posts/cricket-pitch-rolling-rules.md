@@ -1,7 +1,7 @@
 ---
 title: "Cricket pitch rolling rules between innings explained"
 excerpt: "Learn when cricket pitches can be rolled, who chooses the roller and why ICC Test drying operations differ from a captain’s rolling request."
-status: draft
+status: approved
 ---
 
 When a roller appears between innings, the obvious question is whether one team has been allowed to change the pitch. The answer depends on when the work happens, who requested it and which playing conditions govern the match. Ordinary pitch rolling and an umpire-directed drying operation are not necessarily the same thing.

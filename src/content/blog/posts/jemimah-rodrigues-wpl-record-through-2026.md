@@ -1,7 +1,7 @@
 ---
 title: "Jemimah Rodrigues WPL record through 2026: runs and rates"
 excerpt: "Compare Rodrigues’s four completed WPL seasons, with the innings, dismissals and balls faced behind her 771 runs and batting rates."
-status: draft
+status: approved
 ---
 
 Jemimah Rodrigues completed the 2026 Women's Premier League with 771 career WPL runs for Delhi Capitals. Her record covered 37 matches but 34 batting innings, with eight not-outs. That distinction matters: the published batting average of 29.65 is based on 26 dismissals, not on every match in which she appeared. [Career batting ledger](https://www.cricbuzz.com/profiles/13517/jemimah-rodrigues)

@@ -1,7 +1,7 @@
 ---
 title: "RCB vs Pune Warriors 2013 and Gayle\u2019s 175 not out"
 excerpt: "Reconstruct RCB\u2019s 263/5 and 130-run win through Gayle\u2019s contribution, contrasting Pune bowling spells and the chase\u2019s changing requirements."
-status: draft
+status: approved
 ---
 
 Royal Challengers Bangalore beat Pune Warriors India by **130 runs** at M Chinnaswamy Stadium on **23 April 2013**. Chris Gayle made 175 not out from 66 balls, and RCB finished on 263/5. Pune replied with 133/9 from its full twenty overs. Gayle was Player of the Match. [Official IPL report](https://www.iplt20.com/news/article/report-match-31-rcb-vs-pwi)

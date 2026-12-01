@@ -1,7 +1,7 @@
 ---
 title: "Mohammed Siraj IPL stats through 2026: wickets, workload and economy"
 excerpt: "Siraj’s ten-season IPL bowling table, Gujarat comparisons and why identical wicket totals can describe different campaigns."
-status: draft
+status: approved
 ---
 
 Mohammed Siraj’s IPL career through the completed 2026 season stands at 128 wickets in 125 matches. His 2026 Gujarat Titans campaign produced 19 wickets from 62 overs. That matched his 2023 wicket total, but the two seasons required different workloads and came at very different run costs. [Career ledger](https://www.cricbuzz.com/profiles/10808/mohammed-siraj).

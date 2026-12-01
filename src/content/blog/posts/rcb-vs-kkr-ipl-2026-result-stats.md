@@ -1,7 +1,7 @@
 ---
 title: "RCB vs KKR IPL 2026: Kohli’s Raipur century and the chase"
 excerpt: "The Raipur result, Kohli’s unbeaten 105 and the bowling figures explain a six-wicket chase without confusing balls, overs and margins."
-status: draft
+status: approved
 ---
 
 Royal Challengers Bengaluru beat Kolkata Knight Riders by **six wickets on 13 May 2026**, chasing 193 in Raipur with five balls remaining. This archive covers Match 57 rather than claiming a complete all-time rivalry record.

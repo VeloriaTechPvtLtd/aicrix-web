@@ -1,7 +1,7 @@
 ---
 title: "Can a batter have a runner? Test rules and the MCC baseline"
 excerpt: "Distinguish the Test runner prohibition from the MCC provisions that a local competition may adopt."
-status: draft
+status: approved
 ---
 
 Under the October 2026 ICC men’s Test conditions, a batter cannot use a runner. A local match depends on its own playing conditions: the MCC Laws still contain runner provisions. [ICC Test conditions, clause 25.5](https://images.icc-cricket.com/image/upload/prd/a8114zro5tkioifz0jqg.pdf).

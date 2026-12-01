@@ -1,7 +1,7 @@
 ---
 title: "Australia vs England, 1978 Women's World Cup: a league decider in Hyderabad"
 excerpt: "Tredrea\u2019s four wickets and Jennings\u2019 unbeaten 57 settled Australia\u2019s first Women\u2019s World Cup title in a round-robin decider."
-status: draft
+status: approved
 ---
 
 Australia secured their first Women's World Cup title by beating England by eight wickets in Hyderabad in January 1978. England made 96/8 in fifty overs; Australia reached 100/2 in 31.3. Sharon Tredrea took 4/25, and Margaret Jennings finished unbeaten on 57. [Cricket Australia's historical exhibition](https://artsandculture.google.com/story/australia-s-unparalleled-world-cup-history-cricket-australia/5AXBSSMaUTXgIw?hl=en)

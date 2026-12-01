@@ -1,7 +1,8 @@
 ---
 title: "West Indies vs England, 1979 World Cup final: why a century opening stand was not enough"
 excerpt: "Richards and King rebuilt West Indies’ innings before England’s slow opening stand and late collapse decided the final."
-status: draft
+seoTitle: "West Indies vs England: 1979 World Cup final explained"
+status: approved
 ---
 
 West Indies retained the men's World Cup in 1979, beating England by 92 runs. Their innings had been in difficulty at 99 for four before Viv Richards and Collis King added 139. England later reached 183 for two, yet finished all out for 194. The two recoveries had very different endings. [ICC's 1979 overview](https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-1979-overview)

@@ -22,7 +22,11 @@ the old URL, configured for the deployment host.
 
    Keep drafts undated. At authorized release, set `status: published` and the actual
    `date` in `YYYY-MM-DD` format. Use a unique title and a
-   concise, accurate excerpt. Quote text containing punctuation such as colons.
+   concise, accurate excerpt. Use the relevant query from the keyword research
+   as editorial input where it fits the text, not as a keyword tag or claim of
+   measured demand. An optional `seoTitle` lets you use a shorter, equally
+   accurate title for search and social cards without changing the visible H1.
+   Quote text containing punctuation such as colons.
    `image` and `author` are optional; the default image is `/og-image.png`.
    For a custom local image, place it in `public/` and use its root-relative URL.
    Add `imageAlt` and an honest `imageCaption` for custom editorial imagery.
@@ -55,8 +59,7 @@ the old URL, configured for the deployment host.
 
 The loader supplies the blog index and each statically generated post route.
 Titles, excerpts and dates also supply canonical metadata, social cards and
-Article/Breadcrumb structured data. The current model uses `date` for both
-publication and modification dates; it has no separate `updated` field.
+Article/Breadcrumb structured data. The date represents publication, and optional `updated` represents a real substantive edit.
 
 `npm run build` runs `next-sitemap` through the `postbuild` script. The sitemap
 includes Markdown posts automatically, writing to `out/` for static hosting or
@@ -80,9 +83,9 @@ AI-generated illustrations must be disclosed and never represented as photograph
 
 ## Current review coverage
 
-418 individually revised educational and historical match articles are staged from a frozen 503-draft membership snapshot. 421 source drafts have received individual editorial review; the venue average/par manuscript has additionally been consolidated into the existing venue URL, the probable/confirmed playing-XI manuscript is consolidated into its existing guide, and probability-interpretation material is consolidated into the match-prediction guide. 82 drafts are not integrated. All 418 staged articles have also passed an independent scoped source/arithmetic audit; this is not publication approval. The hit-wicket article is expressly MCC-scoped and no longer asserts the disputed cross-reference interpretation.
+The prior staging pass prepared 418 individually revised educational and historical match articles from a frozen 503-draft membership snapshot. 421 source drafts have received individual editorial review; the venue average/par manuscript has additionally been consolidated into the existing venue URL, the probable/confirmed playing-XI manuscript is consolidated into its existing guide, and probability-interpretation material is consolidated into the match-prediction guide. That prior pass left 82 manuscripts outside staging. All 418 staged articles have also passed an independent scoped source/arithmetic audit; this is not publication approval. The hit-wicket article is expressly MCC-scoped and no longer asserts the disputed cross-reference interpretation.
 
-Zero new articles are release-approved. Rendered/mobile/accessibility review and accountable editorial release approval remain outstanding. Local Chromium cannot start under this environment's socket restriction; HTML tests are not a substitute for visual QA. Independent review corrected a VJD report-date wording issue; all current staged articles have completed scoped second factual/arithmetic review. Private source pages and provenance manifests must never enter this public repository.
+This batch selects 500 approved articles: 418 already in the repository and 82 additionally sourced from the manuscript collection. Consolidated topics do not get duplicate URLs. The approval is for this PR and does not authorize merging, deployment or indexing. Full manual visual review remains outstanding. Local Chromium cannot start under this environment's socket restriction; HTML tests are not a substitute for visual QA. Independent review corrected a VJD report-date wording issue; all current staged articles have completed scoped second factual/arithmetic review. Private source pages and provenance manifests must never enter this public repository.
 
 ## Release checklist
 
@@ -93,6 +96,26 @@ Zero new articles are release-approved. Rendered/mobile/accessibility review and
 - Run `npm run test:content`, TypeScript, lint, production build and `npm run test:export`. Update the explicit staged-count assertion when scope changes.
 - Run `npm run test:preview` after a local preview build. It checks all draft routes, semantic tables, image disclosure, noindex, dates and sitemap safety. Rebuild normally afterward.
 - Obtain editorial release approval separately from draft-PR review.
+
+## Approved batch and sitemap
+
+An article with `status: approved` is approved for this batch but is not deployed
+automatically. Do not give an approved Markdown file a `date` or `updated`: the
+configured `BLOG_RELEASE_DATE` supplies its first publication date. Configure
+that variable only in an authorized production build, using the actual first
+public date in UTC (`YYYY-MM-DD`). Keep that date fixed in later builds. Missing,
+invalid, and future dates do not activate the batch. Hosted Vercel previews
+cannot activate it, and local `BLOG_PREVIEW=true` remains noindex with an empty
+sitemap.
+
+The production build derives the blog index, real article routes and sitemap
+entries from the same content policy. `npm run test:export` checks an exact
+match, unique sitemap URLs, canonical page URLs, indexability, Article
+structured data, and dates. Keep the four active legacy blog URLs and the
+five legacy archive URLs; archive URLs are not in the sitemap. Review both
+the normal release-disabled build and a local release-enabled simulation
+before merging. Do not submit to Search Console before the production URLs
+are served and verified.
 
 ## Organic growth
 

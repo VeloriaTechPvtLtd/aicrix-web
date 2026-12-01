@@ -1,7 +1,8 @@
 ---
 title: "Australia vs South Africa, 2023 Women's T20 World Cup final: why the late chase fell short"
 excerpt: "Mooney\u2019s unbeaten 74 set the total before South Africa\u2019s recovery left too much to do in the closing overs."
-status: draft
+seoTitle: "Australia vs South Africa: 2023 Women’s T20 World Cup Final"
+status: approved
 ---
 
 Australia beat South Africa by 19 runs at Newlands, Cape Town, on 26 February 2023. Australia made 156/6 and South Africa finished on 137/6. Beth Mooney's unbeaten 74 earned Player of the Match. Both sides lost six wickets, but Australia converted the same twenty-over allowance into more runs. [ICC final report](https://www.icc-cricket.com/media-releases/australia-surge-to-sixth-t20-world-cup-title-with-clinical-performance)

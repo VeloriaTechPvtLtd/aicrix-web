@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in IPL history: top ten through 2026"
 excerpt: "Chahal leads on 233. See the complete top ten, Bumrah and Ashwin’s tied fifth place and why equal wickets can conceal different workloads."
-status: draft
+status: approved
 ---
 
 *Career IPL statistics through the completed 2026 season; checked on 14 November 2026.*

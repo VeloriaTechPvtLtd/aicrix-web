@@ -1,7 +1,7 @@
 ---
 title: "Shoaib Akhtar\u2019s 161.3 km/h ball: the recorded speed explained"
 excerpt: "Guinness lists Akhtar\u2019s 2003 delivery at 161.3 km/h. The measurement, conversion and comparison limits matter as much as the headline."
-status: draft
+status: approved
 ---
 
 Guinness World Records lists **Shoaib Akhtar’s 161.3 km/h delivery** in its fastest-delivery category for men. The Pakistan fast bowler recorded it against England at Newlands, Cape Town, on 22 February 2003 during the World Cup. [Guinness record entry](https://www.guinnessworldrecords.com/world-records/fastest-bowl-of-a-cricket-ball)

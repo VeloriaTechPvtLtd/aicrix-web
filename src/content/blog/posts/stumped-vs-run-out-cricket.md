@@ -1,7 +1,7 @@
 ---
 title: "Stumped versus run out and the wicketkeeper exception"
 excerpt: "Keeper involvement alone does not mean stumped. Compare run attempts, another fielder’s touch and no-balls through five clear fictional cases."
-status: draft
+status: approved
 ---
 
 A wicketkeeper can complete either a stumping or a run-out. The player removing the bails does not, by itself, identify the dismissal. Equally, a batter need not be attempting a run to be run out.

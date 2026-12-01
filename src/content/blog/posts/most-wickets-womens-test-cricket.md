@@ -1,7 +1,7 @@
 ---
 title: "Most wickets in women’s Tests: every bowler with at least 50"
 excerpt: "All ten qualifying bowlers, best innings and equal ranks, with the inclusive 50-wicket boundary explained."
-status: draft
+status: approved
 ---
 
 ## Mary Duggan leads the women’s Test wicket list

@@ -1,7 +1,7 @@
 ---
 title: "Shubman Gill stats by international format"
 excerpt: "A dated comparison of Gill’s Test, ODI and T20I runs, hundreds and batting rates, with source differences explained."
-status: draft
+status: approved
 ---
 
 **Statistics through 7 November 2026.** The latest included international is New Zealand versus India’s second ODI in Wellington. This is an explicitly dated snapshot, rechecked on 14 November. It does not add any subsequent appearance by assumption.

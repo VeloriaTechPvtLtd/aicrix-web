@@ -1,7 +1,8 @@
 ---
 title: "Australia vs England, 1982 Women's World Cup final: a chase rebuilt in stages"
 excerpt: "Australia recovered from 28 for three to retain the title, completing a sixty-over chase with an over remaining."
-status: draft
+seoTitle: "Australia vs England: 1982 Women’s World Cup Final"
+status: approved
 ---
 
 Australia beat England by three wickets at Lancaster Park, Christchurch, on 7 February 1982. England made 151/5 in sixty overs; Australia reached 152/7 after 59. The allocation matters: this was a sixty-over final, and Australia finished with six legal balls remaining. [Archived scorecard](https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WWC82/AUS-WOMEN_ENG-WOMEN_WWC82_WODI-FINAL_07FEB1982.html)

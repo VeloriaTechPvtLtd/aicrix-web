@@ -1,7 +1,7 @@
 ---
 title: "Women’s ODI World Cup 2025: final points table and qualifiers"
 excerpt: "All eight league standings, the wins-first tiebreaker and how fourth-placed India won the title."
-status: draft
+status: approved
 ---
 
 **Australia finished first in the Women’s ODI World Cup 2025 league table with 13 points.** England, South Africa and India completed the top four and qualified for the semi-finals. India then won the tournament, defeating South Africa by 52 runs in the final on 2 November 2025. [ICC semi-final confirmation](https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/cwc25-semi-final-matchups-confirmed) · [ICC final report](https://www.icc-cricket.com/media-releases/india-clinch-historic-first-icc-women-s-cricket-world-cup-title).

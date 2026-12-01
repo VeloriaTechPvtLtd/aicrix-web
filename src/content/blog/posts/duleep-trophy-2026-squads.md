@@ -1,7 +1,7 @@
 ---
 title: "Duleep Trophy 2026 squads: original lists and dated changes"
 excerpt: "The six original zonal squads, BCCI replacement notes and later South Zone additions, kept separate from playing XIs."
-status: draft
+status: approved
 ---
 
 **The Duleep Trophy 2026–27 began with six announced zonal squads of 15 players each.** Those original lists are useful historical records, but they are not identical to the squads available at every later stage. BCCI appended replacement notes by 30 August, and South Zone additions were reported before September’s final. [BCCI squad announcement](https://www.bcci.tv/news/article/duleep-trophy-2026-27-all-six-squads-revealed).

@@ -1,7 +1,7 @@
 ---
 title: "Free-hit rules: no-balls, wides, dismissals and field changes"
 excerpt: "Understand free-hit triggers, wides, permitted dismissals and field changes, with a worked delivery sequence and checks for the applicable rulebook."
-status: draft
+status: approved
 ---
 
 A free hit is protection against certain dismissals, not a promise of free runs. In the October 2026 ICC men's ODI and T20I conditions, it follows any type of no-ball, not only an overstep. A wide by itself does not create one. [ODI clause 21.18](https://images.icc-cricket.com/image/upload/prd/bxkzkcyvfn6tvi70zh0w.pdf) and [T20I clause 21.18](https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf).

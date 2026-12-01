@@ -1,7 +1,7 @@
 ---
 title: "Fantasy cricket player exposure and impossible lineup settings"
 excerpt: "Convert fantasy lineup exposure percentages into whole appearances, distinguish captain counts, and spot impossible minimum and maximum settings."
-status: draft
+status: approved
 ---
 
 Player exposure is the proportion of a lineup collection containing that player. If a player appears in nine of 20 lineups, roster exposure is 45%. It describes your collection, not the player’s selection percentage across an entire platform or a probability of future performance.

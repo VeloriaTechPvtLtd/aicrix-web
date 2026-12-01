@@ -1,7 +1,7 @@
 ---
 title: "Cricket Appeals: Timing, No Appeal and Withdrawing a Decision"
 excerpt: "Learn when a cricket appeal is valid, why walking differs from an umpire’s decision, and how recalling a batter differs from withdrawing an appeal."
-status: draft
+status: approved
 ---
 
 An umpire cannot give a batter out without a fielder’s appeal. But that does not mean every dismissal requires a visible raised finger: a batter who is genuinely out can leave the wicket without waiting for an appeal. [MCC Laws 31.1–31.2](https://www.lords.org/getattachment/e8b12929-1e84-4927-af4e-2a5875b53589/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29.pdf) distinguish those two routes.

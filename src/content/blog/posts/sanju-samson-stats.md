@@ -1,7 +1,7 @@
 ---
 title: "Sanju Samson stats: international formats and IPL"
 excerpt: "Dated ODI, T20I and IPL batting totals, recent form and transparent appearance-count differences."
-status: draft
+status: approved
 ---
 
 **Statistics through 1 November 2026. Sources checked on 14 November 2026.**

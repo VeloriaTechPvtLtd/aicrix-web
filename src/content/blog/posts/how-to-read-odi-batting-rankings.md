@@ -1,7 +1,7 @@
 ---
 title: "How to read ODI batting rankings"
 excerpt: "Understand ICC ODI batting rankings, rating points and position changes, with a simple example and checks to make before comparing players."
-status: draft
+status: approved
 ---
 
 ODI batting rankings tell you where a player stands in the ICC’s rating system. Read the format, category and effective date before comparing two positions. A men’s ODI batting list answers a different question from a T20I list, a team table or a tournament’s run-scoring leaderboard.

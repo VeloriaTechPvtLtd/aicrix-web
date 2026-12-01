@@ -1,7 +1,7 @@
 ---
 title: "Leg side wide rules in international cricket after October 2026"
 excerpt: "Understand the international leg-side wide change, the batter’s position at delivery and why a later shuffle does not automatically create a wide."
-status: draft
+status: approved
 ---
 
 The international leg-side wide change is no longer merely a trial. The ICC permanently added it to ODI and T20I playing conditions in October 2026, with the updated conditions applying to series starting on or after 1 October. A series already underway keeps its previous regulations.

@@ -1,7 +1,7 @@
 ---
 title: "All ten wickets in a Test innings: the three bowlers"
 excerpt: "Laker, Kumble and Ajaz took every wicket in one innings, but workloads and team results tell different stories."
-status: draft
+status: approved
 ---
 
 **Jim Laker, Anil Kumble and Ajaz Patel are the three bowlers to have taken all ten wickets in a men’s Test innings.** Laker’s 10/53 is the best return by runs conceded, followed by Kumble’s 10/74 and Ajaz’s 10/119. The [ACS innings-record table](https://stats.acscricket.com/Records/Test/Overall/Bowling/Most_Wickets_in_Innings_by_BB.html), checked on 12 November 2026, contains these three before the nine-wicket entries.

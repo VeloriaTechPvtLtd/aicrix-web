@@ -1,7 +1,7 @@
 ---
 title: "Boundary catch rules in cricket under the 2026 Laws"
 excerpt: "Understand when a boundary catch is fair, why an airborne touch can still be illegal, and how the 2026 rules apply to relay catches."
-status: draft
+status: approved
 ---
 
 A ball crossing the boundary in the air is not automatically six, and a fielder being airborne is not automatically safe. A boundary catch depends on where the fielder last touched the ground, what happens at every contact with the ball, and how the fielding sequence finishes.

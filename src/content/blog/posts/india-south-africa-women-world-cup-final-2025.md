@@ -1,7 +1,7 @@
 ---
 title: "India vs South Africa women 2025 World Cup final result"
 excerpt: "Revisit India\u2019s first women\u2019s ODI World Cup title through its opening platform, closing runs and the wickets that overtook Wolvaardt\u2019s century."
-status: draft
+status: approved
 ---
 
 ## India won their first women’s ODI World Cup

@@ -1,7 +1,7 @@
 ---
 title: "India vs England, March 2026 semifinal: how seven runs separated them"
 excerpt: "Samson’s 89 and Bethell’s 105 shaped a Wankhede semifinal decided by seven runs. Compare the powerplay positions, partnerships and economical overs."
-status: draft
+status: approved
 ---
 
 India beat England by seven runs in the men's T20 World Cup semifinal at Wankhede Stadium, Mumbai, on 5 March 2026. India made 253/7 and England finished on 246/7, both from 20 overs. England had chosen to field; Sanju Samson was named Player of the Match after making 89 from 42 balls. [BCCI match details](https://www.bcci.tv/matches/c5677298-f888-4c23-8ed8-4a3566086e5c/england-vs-india/match-details)

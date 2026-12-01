@@ -1,7 +1,7 @@
 ---
 title: "2002 semifinal: how India defended after Gibbs retired hurt"
 excerpt: "Gibbs\u2019s retirement did not count as a wicket. Harbhajan and Sehwag still had to turn the opening into India\u2019s ten-run win."
-status: draft
+status: approved
 ---
 
 India beat South Africa by ten runs in the 2002 Champions Trophy semifinal in Colombo. The turning point is often linked to Herschelle Gibbs leaving the field, but his retirement and India’s subsequent wickets were separate events.

@@ -1,7 +1,8 @@
 ---
 title: "Australia vs New Zealand, 2021 T20 World Cup final: Marsh answers Williamson"
 excerpt: "Williamson’s acceleration, Hazlewood’s spell and Marsh’s unbeaten reply explain Australia’s first men’s T20 world title."
-status: draft
+seoTitle: "Australia vs New Zealand: 2021 T20 World Cup Final Chase"
+status: approved
 ---
 
 Australia won their first men's T20 World Cup title in Dubai on 14 November 2021, beating New Zealand by eight wickets. New Zealand made 172 for four; Australia reached 173 for two in 18.5 overs. Mitchell Marsh's unbeaten 77 earned Player of the Match, but Josh Hazlewood's three for 16 was an equally important part of the route to the trophy. [ICC's final report](https://www.icc-cricket.com/news/magical-marsh-innings-fires-australia-to-maiden-icc-mens-t20-world-cup-crown)

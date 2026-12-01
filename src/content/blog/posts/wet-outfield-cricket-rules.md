@@ -1,7 +1,7 @@
 ---
 title: "Wet outfield cricket rules and restart inspections"
 excerpt: "Understand who decides whether a wet outfield is fit, why inspections differ from restart times and how to follow official match updates."
-status: draft
+status: approved
 ---
 
 Rain has stopped, the covers are coming off, and the scoreboard still says play is delayed. The missing piece can be the ground rather than the weather. A clear sky is encouraging, but it does not itself establish that players can safely bowl, field and run.

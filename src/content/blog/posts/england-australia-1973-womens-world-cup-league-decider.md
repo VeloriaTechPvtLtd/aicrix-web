@@ -1,7 +1,8 @@
 ---
 title: "England vs Australia, 1973 Women's World Cup: the league match that settled the title"
 excerpt: "Bakewell\u2019s century and England\u2019s 92-run victory settled the inaugural World Cup through the league table, not a knockout final."
-status: draft
+seoTitle: "England vs Australia: 1973 Women’s World Cup Title Decider"
+status: approved
 ---
 
 England beat Australia by 92 runs at Edgbaston on 28 July 1973 to win the first Cricket World Cup. The women's event began before the men's competition. Although the decisive meeting is often called a final, it was the last match of a round-robin tournament. [ICC anniversary account](https://www.icc-cricket.com/news/icc-celebrates-50-years-of-the-first-ever-cricket-world-cup)

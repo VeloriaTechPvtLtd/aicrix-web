@@ -1,7 +1,8 @@
 ---
 title: "England vs New Zealand, 2016 T20 World Cup semifinal: Roy and the chase equation"
 excerpt: "How late New Zealand wickets and Jason Roy’s 78 shaped England’s seven-wicket semifinal victory in 2016."
-status: draft
+seoTitle: "England vs New Zealand: Roy’s 2016 T20 World Cup Semifinal"
+status: approved
 ---
 
 **England beat New Zealand by seven wickets in Delhi on 30 March 2016 to reach the men’s World T20 final.** New Zealand made 153/8 from 20 overs; England finished on 159/3 after 17.1 overs. Jason Roy’s 78 from 44 balls earned the match award. [Match record](https://www.crictracker.com/live-scores/eng-vs-nz-1st-semi-final-t20i-icc-mens-t20-world-cup-2016-1459344600/full-scorecard/).

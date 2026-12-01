@@ -1,7 +1,7 @@
 ---
 title: "Harmanpreet Kaur’s WPL batting record through 2026"
 excerpt: "Four season totals explain her career average, while two unbeaten Gujarat innings show why a high score and a winning chase are different things."
-status: draft
+status: approved
 ---
 
 Harmanpreet Kaur’s record through WPL 2026 contains **1,193 runs from 34 batting innings in 35 matches**. Eight not outs leave 26 dismissals, producing a batting average of 45.88. Her 820 balls faced give a strike rate of 145.49. [WPL career ledger](https://www.cricbuzz.com/profiles/9082/HarmanpreetKaur)

@@ -1,7 +1,7 @@
 ---
 title: "India’s 118-run powerplay: comparing exceptional T20I starts"
 excerpt: "Nine selected men’s T20I starts, with actual ball counts, wickets and the difference between a powerplay and an opening stand."
-status: draft
+status: approved
 ---
 
 India reached **118/0 after six overs** against New Zealand in Wellington on 27 October 2026. The opening burst by Abhishek Sharma and Vaibhav Sooryavanshi put the pursuit of 199 on a very different footing: only 81 more runs were needed from the remaining 84 legal balls. [ICC match report](https://www.icc-cricket.com/news/india-race-to-a-historic-chase-to-seal-t20i-series-in-wellington)

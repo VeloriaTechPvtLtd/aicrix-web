@@ -1,7 +1,7 @@
 ---
 title: "Leg breaks and googlies explained by batter handedness"
 excerpt: "Understand leg breaks and googlies by keeping the bowling arm and batter’s handedness in view."
-status: draft
+status: approved
 ---
 
 A right-arm leg-spinner’s stock **leg break** turns from the leg side towards the off side of a right-handed batter after pitching. For a left-handed batter, the same spin direction brings the ball in towards the batter instead. A **googly** from that bowler turns the opposite way to the stock leg break. [Liam Sanders, 2019 doctoral thesis, section 2.2](https://drpaulfelton.com/wp-content/uploads/2022/08/2019-sanders-factors-affecting-performance-in-elite-finger-spin-bowlers.pdf)

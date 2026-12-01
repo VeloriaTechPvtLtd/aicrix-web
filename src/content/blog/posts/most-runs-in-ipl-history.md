@@ -1,7 +1,7 @@
 ---
 title: "Most runs in IPL history: top ten through 2026"
 excerpt: "Kohli’s 9,336 leads the career list. Compare all ten batters above 5,000, innings workloads and the disclosed Dhawan discrepancy."
-status: draft
+status: approved
 ---
 
 *Career IPL statistics through the completed 2026 season; checked on 14 November 2026.*

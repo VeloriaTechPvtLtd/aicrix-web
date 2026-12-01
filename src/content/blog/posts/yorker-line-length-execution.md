@@ -1,7 +1,7 @@
 ---
 title: "Yorker bowling length line and execution explained"
 excerpt: "Understand yorker length, different target lines and batter movement, then review every attempt rather than highlights."
-status: draft
+status: approved
 ---
 
 A yorker is a very full delivery that reaches the batter around the feet and beneath the bat. Cornwall Cricket’s introductory guide describes it as landing close to the toes, just under or behind the bat. The defining feature is its length, not whether it produces a wicket. [Cornwall Cricket glossary](https://cornwallcricket.co.uk/uploads/assets/5d7d0663-4195-410d-aa04a94201ccc162/A-Simple-Guide-to-Cricket.pdf).

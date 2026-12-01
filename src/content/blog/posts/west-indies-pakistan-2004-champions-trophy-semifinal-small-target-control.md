@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs Pakistan, 2004 semifinal: Sarwan steadied a small chase"
 excerpt: "Shared wickets created a modest target, but Sarwan still had to guide West Indies past early dismissals and Lara’s retirement."
-status: draft
+status: approved
 ---
 
 West Indies beat Pakistan by seven wickets at Southampton on 22 September 2004. Pakistan were dismissed for 131 in 38.2 overs; West Indies reached 132/3 in 28.1. Ramnaresh Sarwan finished unbeaten on 56 and was player of the match. [Contemporary scorecard](https://img.cricinfo.com/db/ARCHIVE/2004/OD_TOURNEYS/ICCCT/SCORECARDS/KNOCKOUTS/PAK_WI_ICCCT_ODI-SEMI2_22SEP2004.html)

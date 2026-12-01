@@ -1,7 +1,7 @@
 ---
 title: "Season long versus daily fantasy cricket leagues"
 excerpt: "Compare match-by-match and season-long fantasy cricket, player ownership, snake drafts, virtual auctions and scoring choices before starting a friends league."
-status: draft
+status: approved
 ---
 
 ## Choose the rules before the app

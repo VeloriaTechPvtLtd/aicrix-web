@@ -1,7 +1,7 @@
 ---
 title: "Nat Sciver-Brunt’s WPL record through 2026"
 excerpt: "A career snapshot of 1,348 runs and 40 wickets, with the first WPL century placed in its match and season context."
-status: draft
+status: approved
 ---
 
 Nat Sciver-Brunt finished WPL 2026 with a career record of **1,348 runs and 40 wickets in 36 appearances**. This snapshot separates her WPL performances from England internationals and other domestic competitions. [Career statistics](https://www.cricbuzz.com/profiles/9419/nat-sciver-brunt)

@@ -1,7 +1,7 @@
 ---
 title: "2006 Champions Trophy final: Australia win a rain-revised chase"
 excerpt: "Bracken\u2019s wickets and an unbeaten Watson\u2013Martyn stand carried Australia past West Indies under the historical D/L method."
-status: draft
+status: approved
 ---
 
 Australia beat West Indies by eight wickets in the 2006 Champions Trophy final in Mumbai. Rain changed the target, so Australia’s winning 116 must be read against the revised conditions rather than compared directly with West Indies’ 138.

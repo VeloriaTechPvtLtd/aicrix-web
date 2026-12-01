@@ -1,7 +1,7 @@
 ---
 title: "ILT20 2024: MI Emirates\u2019 final win and season awards"
 excerpt: "MI Emirates beat Dubai Capitals by 45 runs. The season\u2019s belt winners included two joint wicket leaders but only one White Belt recipient."
-status: draft
+status: approved
 ---
 
 **MI Emirates won ILT20 2024**, beating Dubai Capitals in the final. The franchise identifies itself as the 2024 champion on its [official website](https://miemirates.com/AboutUs).

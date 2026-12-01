@@ -1,7 +1,7 @@
 ---
 title: "Most runs in men’s ODI World Cups"
 excerpt: "Career, single-edition and individual-innings World Cup records explained, with a top-ten table and clearly dated tournament scope."
-status: draft
+status: approved
 ---
 
 **Sachin Tendulkar has the most career runs in men’s ODI World Cups: 2,278. Virat Kohli holds the single-edition record with 765 runs in 2023.** These answer different questions: one adds a player’s runs across World Cups, while the other covers one tournament.

@@ -1,7 +1,7 @@
 ---
 title: "CSK vs Gujarat Titans IPL 2026 results and batting comparisons"
 excerpt: "Compare Gujarat’s Chennai chase and Ahmedabad defence, with Sai Sudharsan’s similar scores but different scoring rates."
-status: draft
+status: approved
 ---
 
 Gujarat Titans won the two IPL 2026 meetings with Chennai Super Kings compared here: **by eight wickets in Chennai on 26 April and by 89 runs in Ahmedabad on 21 May**. One win came while chasing; the other came after setting a target. The season's two results therefore should not be compressed into a claim that batting first or second was the decisive advantage. [April match details](https://www.iplt20.com/matches/237330/chennai-super-kings-vs-gujarat-titans/match-details), [May match details](https://www.iplt20.com/matches/b862c40e-5873-406c-9158-8dc824e2e0e6/gujarat-titans-vs-chennai-super-kings/match-details).

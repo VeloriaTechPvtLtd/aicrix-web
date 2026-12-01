@@ -1,7 +1,8 @@
 ---
 title: "India vs Pakistan Women T20 World Cup 2026: result and Deepti’s five wickets"
 excerpt: "India’s recovery and Pakistan’s changing chase explain the 64-run result, with phase rates and verified bowling figures."
-status: draft
+seoTitle: "India vs Pakistan: 2026 Women’s T20 World Cup Result"
+status: approved
 ---
 
 India beat Pakistan by **64 runs at Edgbaston on 14 June 2026** in the Women's T20 World Cup. India made 170/6 after choosing to bat, then dismissed Pakistan for 106 in seventeen overs. This was the Group A match in Birmingham, not the women's Asia Cup meeting or a men's fixture. [BCCI match record](https://www.bcci.tv/matches/228862/More/scorecard).

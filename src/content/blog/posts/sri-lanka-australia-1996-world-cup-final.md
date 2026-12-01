@@ -1,7 +1,8 @@
 ---
 title: "Sri Lanka vs Australia, 1996 World Cup final: the chase that outlasted an early setback"
 excerpt: "De Silva’s bowling and unbeaten century helped Sri Lanka recover from 23 for two to win the 1996 final."
-status: draft
+seoTitle: "Sri Lanka vs Australia: the 1996 World Cup final chase"
+status: approved
 ---
 
 Sri Lanka beat Australia by seven wickets in the men's ODI World Cup final at Lahore on 17 March 1996. Australia made 241 for seven; Sri Lanka finished on 245 for three in 46.2 overs. Aravinda de Silva finished unbeaten on 107. Those headline figures describe a successful chase, but they leave out why the middle order mattered so much. [ICC historical finals review](https://www.icc-cricket.com/news/six-months-to-cwc-2011-final)

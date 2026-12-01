@@ -1,7 +1,8 @@
 ---
 title: "Australia vs Oman T20 World Cup 2026: score and Maxwell’s last international"
 excerpt: "Zampa’s four wickets, the 62-ball margin and the distinction between the match and Maxwell’s later retirement."
-status: draft
+seoTitle: "Australia vs Oman: 2026 T20 World Cup Score and Maxwell’s Farewell"
+status: approved
 ---
 
 Australia beat Oman by **nine wickets with 62 balls remaining** at Pallekele on 20 February 2026. Oman were all out for 104, and Australia reached 108/1 in 9.4 overs. Adam Zampa took 4/21 and Mitchell Marsh finished unbeaten on 64. The [full match scorecard](https://www.cricbuzz.com/live-cricket-scorecard/139351/aus-vs-oman-40th-match-group-b-icc-mens-t20-world-cup-2026) confirms the result and innings totals.

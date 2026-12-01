@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in men’s ODIs: the complete 25-hundred club"
 excerpt: "Nine qualifying batters, tied ranks and innings-per-hundred calculations with a dated cutoff."
-status: draft
+status: approved
 ---
 
 **Virat Kohli leads men’s ODI cricket with 55 centuries**, ahead of Sachin Tendulkar’s 49 and Rohit Sharma’s 35. Nine batters have reached at least 25 ODI hundreds in the career records checked on 14 November 2026. The threshold includes exactly 25, so all three players tied on that figure belong in the table. [ACS overall ODI century records](https://stats.acscricket.com/Records/ODI/Overall/Players/Most_Centuries_in_Career.html).

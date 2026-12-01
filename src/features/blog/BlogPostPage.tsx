@@ -46,6 +46,7 @@ export const BlogPostPage = ({ post }: { post: BlogPost }) => {
           </article>
           <footer className="blog-article-footer">
             <Link href="/blog" className="blog-back-link"><ArrowLeft size={16} aria-hidden="true" /> Back to Blog</Link>
+            {!post.preview && !post.archived && <Link href="/download" className="blog-back-link">Get the AiCrix app</Link>}
           </footer>
         </main>
       </div>

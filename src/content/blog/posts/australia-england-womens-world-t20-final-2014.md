@@ -1,7 +1,7 @@
 ---
 title: "Australia vs England: 2014 Women’s World T20 final"
 excerpt: "Sarah Coyte’s wickets and the Lanning–Perry partnership explain Australia’s six-wicket win and third consecutive Women’s World T20 title."
-status: "draft"
+status: approved
 ---
 
 Australia beat England by six wickets in the 2014 Women’s World T20 final in Mirpur on 6 April. England made 105/8 from 20 overs; Australia reached 106/4 in 15.1 overs, winning a third consecutive title with 29 balls remaining.

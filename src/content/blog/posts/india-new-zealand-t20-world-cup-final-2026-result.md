@@ -1,7 +1,7 @@
 ---
 title: "India vs New Zealand T20 World Cup 2026 final: score and decisive phases"
 excerpt: "The 96-run result explained through partnerships, powerplays, wickets and the separate match and tournament awards."
-status: draft
+status: approved
 ---
 
 **India beat New Zealand by 96 runs in the men’s T20 World Cup 2026 final on 8 March at Narendra Modi Stadium, Ahmedabad.** India made **255/5 in 20 overs**, and New Zealand were dismissed for **159 in 19 overs**. This is the completed World Cup final, not a match from the teams’ later bilateral series. [Official result](https://archive.blackcaps.co.nz/Scorecards/1427/1427211.html).

@@ -1,7 +1,7 @@
 ---
 title: "Most Test wickets: all nine bowlers in the 500 club"
 excerpt: "The complete 500-wicket group, Lyon’s current position and why appearances, bowling innings and strike rates measure different things."
-status: draft
+status: approved
 ---
 
 Muttiah Muralitharan holds the men’s Test career wicket record with 800. Nine bowlers have taken at least 500 Test wickets as checked on 14 November 2026.

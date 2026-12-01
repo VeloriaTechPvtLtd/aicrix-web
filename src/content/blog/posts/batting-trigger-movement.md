@@ -1,7 +1,7 @@
 ---
 title: "Batting trigger movements timing and readiness"
 excerpt: "Learn what a batting trigger movement prepares, why timing matters, and how coaching observations differ from a universal technique rule."
-status: draft
+status: approved
 ---
 
 A trigger movement is the small preparation a batter makes before responding to the delivery: a shuffle, a press or another repeatable adjustment. It is not the stroke itself. The useful question is not whether the movement looks like a famous player's, but whether the batter can respond freely once the ball supplies the information that matters.

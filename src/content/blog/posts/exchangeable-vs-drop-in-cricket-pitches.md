@@ -1,7 +1,7 @@
 ---
 title: "Exchangeable versus drop in cricket pitches explained"
 excerpt: "Understand movable turf pitches and why a surface’s identity is different from its position at a ground."
-status: draft
+status: approved
 ---
 
 ## A movable pitch is still a turf pitch

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { screens } from "./screens";
+import { screens } from "./screen-gallery-data";
 
 /** Progressive enhancement only: all page copy and links are rendered by Next.js. */
 export function SiteInteractions() {

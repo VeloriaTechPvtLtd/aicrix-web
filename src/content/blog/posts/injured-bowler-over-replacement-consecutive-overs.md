@@ -1,7 +1,7 @@
 ---
 title: "Who can finish an injured bowler’s over"
 excerpt: "Work out who may complete an interrupted over, why the previous bowler is excluded and how the replacement affects the next over."
-status: draft
+status: approved
 ---
 
 If a bowler cannot finish an over, the bowler who delivered the previous over cannot simply take over. The restriction concerns adjacent overs in the innings, including shared overs, rather than how rested a player feels.

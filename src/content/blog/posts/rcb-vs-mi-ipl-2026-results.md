@@ -1,7 +1,7 @@
 ---
 title: "RCB vs MI IPL 2026: Mumbai defence and Raipur last-ball chase"
 excerpt: "Compare the 12 April and 10 May scorecards, contributors and target calculations across two very different RCB wins."
-status: draft
+status: approved
 ---
 
 Royal Challengers Bengaluru beat Mumbai Indians in the two IPL 2026 matches compared here: 12 April and 10 May. The first was an 18-run defence of 240 at Wankhede; the second was a two-wicket chase of 167 that lasted until the final delivery in Raipur. Identical winners did not mean similar contests. [IPL April report](https://www.iplt20.com/news/article/tata-ipl-2026-match-20-mi-vs-rcb-match-report), [IPL May report](https://www.iplt20.com/news/article/tata-ipl-2026-match-54-rcb-v-mi-match-report).

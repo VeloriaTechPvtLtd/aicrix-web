@@ -1,7 +1,7 @@
 ---
 title: "ICC stop clock warnings penalties and Test reset"
 excerpt: "Understand cricket’s between-overs stop clock, warning sequence, Test 80-over reset and the difference between fielding and batting delays."
-status: draft
+status: approved
 ---
 
 A stop clock is not an instruction to finish an entire over in one minute. It regulates the gap between overs. Understanding that distinction explains why a team can face a five-run sanction even when no delivery has been bowled during the delay.

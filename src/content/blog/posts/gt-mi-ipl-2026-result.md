@@ -1,7 +1,7 @@
 ---
 title: "GT vs MI IPL 2026: Tilak’s century and a 99-run win"
 excerpt: "How nearly level powerplay scores became a 99-run result in Ahmedabad on 20 April 2026."
-status: draft
+status: approved
 ---
 
 Mumbai Indians beat Gujarat Titans by **99 runs** at Narendra Modi Stadium, Ahmedabad, on **20 April 2026**. MI made 199/5; GT were dismissed for 100 in 15.5 overs. Tilak Varma's unbeaten 101 and Ashwani Kumar's four wickets supplied the standout individual performances. [Official IPL report](https://www.iplt20.com/news/article/tata-ipl-2026-match-30-gt-vs-mi-match-report).

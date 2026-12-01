@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs England 2016 World T20 final and the four six finish"
 excerpt: "Follow the 2016 final from England\u2019s recovery to Samuels\u2019s unbeaten innings and the four sixes that turned a tied score into a West Indies victory."
-status: draft
+status: approved
 ---
 
 **West Indies beat England by four wickets in the men’s World T20 final at Eden Gardens on 3 April 2016.** England made 155/9; West Indies reached 161/6 after 19.4 overs. Marlon Samuels finished on 85 not out, and Carlos Brathwaite hit four consecutive sixes in the final over. [Match scorecard](https://www.mykhel.com/cricket/west-indies-vs-england-scorecard-icc-world-t20-s9925-900959/) · [ICC’s account of the finish](https://www.icc-cricket.com/news/postpe-greatest-moments-the-finalists).

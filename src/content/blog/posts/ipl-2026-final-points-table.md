@@ -1,7 +1,7 @@
 ---
 title: "IPL 2026 final points table and playoff qualifiers"
 excerpt: "The completed ten-team league standings, equal-points ordering and why Rajasthan qualified ahead of Punjab."
-status: draft
+status: approved
 ---
 
 **Royal Challengers Bengaluru finished first in the IPL 2026 league table with 18 points.** Gujarat Titans and Sunrisers Hyderabad also had 18, while Rajasthan Royals took the fourth playoff place with 16. The table below is the completed league-stage record, not a live table for another season. [Official IPL standings with 2026 selected](https://www.iplt20.com/points-table).

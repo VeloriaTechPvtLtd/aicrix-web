@@ -1,7 +1,7 @@
 ---
 title: "England vs New Zealand: 2009 Women’s ODI World Cup final"
 excerpt: "Nicky Shaw’s four wickets and unbeaten finish helped England recover from 149/6 to win the 2009 ODI final."
-status: "draft"
+status: approved
 ---
 
 England beat New Zealand by four wickets at North Sydney Oval on 22 March 2009 to win the Women’s ODI World Cup. New Zealand made 166 in 47.2 overs; England reached 167/6 in 46.1. This was the 50-over final, not the [T20 final between the same teams later that year](/blog/england-new-zealand-2009-womens-world-t20-final).

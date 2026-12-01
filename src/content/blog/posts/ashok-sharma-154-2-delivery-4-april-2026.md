@@ -1,7 +1,7 @@
 ---
 title: "Ashok Sharma’s 154.2 km/h ball: the dated IPL 2026 record"
 excerpt: "The delivery to Dhruv Jurel, its match context and the difference between an early leader and a final-season record."
-status: draft
+status: approved
 ---
 
 Ashok Sharma’s delivery to Dhruv Jurel on 4 April 2026 was reported at **154.2 km/h**, making it the fastest ball of that IPL season at the time. The same report describes the Gujarat Titans pacer delivering the yorker during the last ball of the 16th over against Rajasthan Royals in Ahmedabad. [Contemporary ANI report carried by The Tribune](https://www.tribuneindia.com/news/ipl-2026/ashok-sharma-bowls-fastest-bowl-of-ipl-2026-vs-rajasthan-royals/).

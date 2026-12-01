@@ -1,7 +1,7 @@
 ---
 title: "Fielder absence and penalty time in men’s ODIs"
 excerpt: "Work through an absence timeline and separate permission to return from eligibility to bowl or bat."
-status: draft
+status: approved
 ---
 
 A player returning to the field is not necessarily ready to bowl immediately. In men’s ODIs, the useful distinction is between permission to return and having served any outstanding penalty time. Neither a substitute’s presence nor the start of a new innings automatically settles that second question.

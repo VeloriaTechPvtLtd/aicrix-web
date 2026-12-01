@@ -1,7 +1,7 @@
 ---
 title: "UP Warriorz vs RCB: WPL results and head-to-head record through 2026"
 excerpt: "Eight matches, a separate Super Over and the difference between a regulation tie and an eventual winner."
-status: draft
+status: approved
 ---
 
 *Evidence refreshed on 14 November 2026. Covers the eight WPL meetings from 10 March 2023 to 29 January 2026.*

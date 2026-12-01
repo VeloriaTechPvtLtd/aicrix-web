@@ -1,7 +1,7 @@
 ---
 title: "Ranji Trophy final 2026: why Jammu and Kashmir won a drawn match"
 excerpt: "The first-innings lead, Pundir’s century and the distinction between a drawn final and a championship win."
-status: draft
+status: approved
 ---
 
 **Jammu and Kashmir won their first Ranji Trophy title after drawing the 2025–26 final against Karnataka in Hubli on 28 February 2026.** Their **291-run first-innings lead** decided the championship. The match itself was a draw, not a 291-run victory. [Official match result](https://www.bcci.tv/matches/230838/More/match-details); [first-title confirmation](https://newsonair.gov.in/jammu-kashmir-clinches-first-ever-ranji-trophy/).

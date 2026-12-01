@@ -1,7 +1,7 @@
 ---
 title: "DC vs RCB IPL 2026: both results and key statistics"
 excerpt: "The Bengaluru recovery and Delhi collapse, with chase duration, bowling figures and aggregate limits explained."
-status: draft
+status: approved
 ---
 
 Delhi Capitals and Royal Challengers Bengaluru split their **two men's IPL 2026 meetings 1–1**. Delhi won in Bengaluru on 18 April; RCB won the return fixture in Delhi on 27 April. Both victories came while chasing, but the similarity ends there: one finished with a ball remaining, while the other left 81 balls unused.

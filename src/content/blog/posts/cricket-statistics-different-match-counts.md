@@ -1,7 +1,7 @@
 ---
 title: "Why cricket statistics websites show different match counts"
 excerpt: "Reconcile conflicting appearance counts using match lists, coverage, toss records and replacement classifications."
-status: draft
+status: approved
 ---
 
 Different match counts do not necessarily mean someone added incorrectly. Two pages can be counting different competitions, date ranges, player roles or source files. They can also disagree because a team list is incomplete. The way to decide is to compare the matches behind the totals, not to choose the larger number or the more familiar website.

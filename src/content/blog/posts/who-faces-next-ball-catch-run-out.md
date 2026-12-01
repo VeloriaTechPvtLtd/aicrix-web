@@ -1,7 +1,7 @@
 ---
 title: "Who faces the next ball after a catch or run out"
 excerpt: "Crossing does not decide strike after a catch. Learn how run-outs and the end of an over change the next batter, with three worked examples."
-status: draft
+status: approved
 ---
 
 ## Identify the dismissal before following the crossing

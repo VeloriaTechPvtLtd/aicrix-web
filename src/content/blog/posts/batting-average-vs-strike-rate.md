@@ -1,7 +1,7 @@
 ---
 title: "Batting average vs strike rate: formulas and worked examples"
 excerpt: "Calculate batting average and strike rate with worked examples, not-outs and DNB explained, and learn why averaging individual innings rates misleads."
-status: draft
+status: approved
 image: /images/blog/cricket-bat-ball.png
 imageAlt: "A plain cricket bat and red leather ball resting on grass beside a cricket pitch."
 imageCaption: "AI-generated cricket equipment illustration."

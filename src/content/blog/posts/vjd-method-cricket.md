@@ -1,7 +1,7 @@
 ---
 title: "What VJD means on an Indian domestic cricket scorecard"
 excerpt: "Understand what VJD means on Indian domestic scorecards, distinguish the official target from the raw score difference and avoid guessing revised totals."
-status: draft
+status: approved
 ---
 
 VJD is the rain-adjustment method named after V Jayadevan. It sets revised targets in interrupted limited-overs cricket and appears on Indian domestic scorecards. When a result says VJD, keep that label: it is not another spelling of Duckworth–Lewis–Stern.

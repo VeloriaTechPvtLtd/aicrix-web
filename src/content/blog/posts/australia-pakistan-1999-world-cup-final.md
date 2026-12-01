@@ -1,7 +1,7 @@
 ---
 title: "Australia vs Pakistan: the 1999 World Cup final explained"
 excerpt: "Warne’s four wickets and Gilchrist’s fast half-century gave Australia an eight-wicket victory with 179 balls remaining."
-status: draft
+status: approved
 ---
 
 Australia beat Pakistan by eight wickets at Lord's on 20 June 1999, winning their second men's ODI World Cup. Pakistan had beaten them earlier in the tournament, but the final produced a very different contest. Both Pakistan openers were dismissed within 5.1 overs, and only Ijaz Ahmed went beyond 20. [ICC's anniversary account](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-australia-win-cwc99)

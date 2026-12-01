@@ -1,7 +1,7 @@
 ---
 title: "WTC table at the end of 2024: the standings after Melbourne"
 excerpt: "A dated nine-team snapshot shows South Africa qualified and Australia leading the race for the other final place."
-status: draft
+status: approved
 ---
 
 South Africa led the World Test Championship standings after the Melbourne Test ended on 30 December 2024. Australia were second and India third. This snapshot belongs to the **2023–25 cycle**: it is neither the final cycle table nor today’s standings. [ICC’s 30 December assessment](https://www.icc-cricket.com/tournaments/world-test-championship/news/world-test-championship-state-of-play-ahead-of-2025-final)

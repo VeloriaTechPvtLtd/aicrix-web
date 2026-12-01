@@ -1,7 +1,7 @@
 ---
 title: "IPL 2026 Purple Cap: final top ten wicket-takers"
 excerpt: "Rabada’s 29 wickets led the completed season. Compare the final top ten, tied totals and bowling workloads."
-status: draft
+status: approved
 ---
 
 ## Rabada finished one wicket ahead

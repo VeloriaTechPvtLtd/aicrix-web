@@ -1,7 +1,7 @@
 ---
 title: "KKR vs RR IPL 2026: Rinku and Anukul finish the recovery"
 excerpt: "KKR won their sole IPL 2026 meeting with Rajasthan by four wickets. Follow the spin-led recovery, final partnership and changing chase equation."
-status: draft
+status: approved
 ---
 
 Kolkata Knight Riders beat Rajasthan Royals by four wickets at Eden Gardens on 19 April 2026. Rajasthan made 155/9; Kolkata reached 161/6 in 19.4 overs, with Rinku Singh finishing unbeaten on 53 and Anukul Roy on 29. The winning six carried the score beyond the target of 156.

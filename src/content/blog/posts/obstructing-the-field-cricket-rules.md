@@ -1,7 +1,7 @@
 ---
 title: "Obstructing the Field: Running Lines and Returning the Ball"
 excerpt: "Learn why accidental contact differs from wilful obstruction, why a likely run-out is not always required, and why returning a live ball needs consent."
-status: draft
+status: approved
 ---
 
 Being hit by a throw does not automatically make a batter out obstructing the field. Equally, being likely to reach the crease safely does not automatically protect a batter who deliberately obstructs the fielding side.

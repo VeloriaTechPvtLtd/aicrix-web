@@ -1,7 +1,7 @@
 ---
 title: "T20 World Cup 2024 winner final score and records"
 excerpt: "Review India\u2019s 2024 title, the final\u2019s closing overs, tournament leaders and records, with historical achievements kept separate from current rankings."
-status: draft
+status: approved
 ---
 
 **India won the ICC Men's T20 World Cup 2024, defeating South Africa by seven runs** in the final on **29 June at Kensington Oval in Bridgetown, Barbados**. India won the toss and chose to bat. [BCCI’s final match record](https://www.bcci.tv/matches/0aaa903c-1b4e-4647-b739-bdfa695798f4/south-africa-vs-india/match-details).

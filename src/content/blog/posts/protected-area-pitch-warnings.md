@@ -1,7 +1,7 @@
 ---
 title: "Protected area pitch warnings for batters and bowlers"
 excerpt: "Understand the protected area, a bowler’s warning sequence and why batting-side warnings can affect a different batter."
-status: draft
+status: approved
 ---
 
 When an umpire points towards the middle of the pitch, the next question is not always “How many penalty runs?” A warning to a bowler following through and a warning to a batting side do not have the same sequence of consequences. To understand the decision, identify who was involved, what happened and which warning already applied.

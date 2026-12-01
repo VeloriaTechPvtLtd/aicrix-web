@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh’s Rawalpindi recovery from 26/6 in 2024"
 excerpt: "Litton’s hundred kept the second Test alive before the bowlers and a shared chase completed a 2–0 series win."
-status: draft
+status: approved
 ---
 
 Bangladesh recovered from 26/6 in the first innings of the second Rawalpindi Test against Pakistan in 2024, then won by six wickets. The result completed a 2–0 series victory, Bangladesh’s first Test-series win over Pakistan. [ICC series assessment](https://www.icc-cricket.com/tournaments/world-test-championship/news/confident-najmul-ready-for-india-challenge-after-pakistan-triumph), [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/101032/pak-vs-ban-2nd-test-bangladesh-tour-of-pakistan-2024)

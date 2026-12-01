@@ -1,7 +1,7 @@
 ---
 title: "Australia vs Oman 2024 and Stoinis all round performance"
 excerpt: "See how Australia turned 63/3 after twelve overs into a winning total against Oman, with Stoinis\u2019s contribution and the chase explained."
-status: draft
+status: approved
 ---
 
 ## Australia vs Oman 2024: the score and the date

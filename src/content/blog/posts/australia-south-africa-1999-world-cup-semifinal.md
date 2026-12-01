@@ -1,7 +1,7 @@
 ---
 title: "Australia vs South Africa 1999 semifinal tie explained"
 excerpt: "Separate the tied match from Australia\u2019s progression, then follow the recoveries and final-over arithmetic that left both teams on 213."
-status: draft
+status: approved
 ---
 
 Australia and South Africa tied their 1999 World Cup semifinal at Edgbaston on 17 June. Both were dismissed for 213, but Australia advanced to the final because they had finished higher in the preceding Super Six stage. The result was a tie, not an Australian victory by one run. [ICC tournament history](https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-1999-overview)

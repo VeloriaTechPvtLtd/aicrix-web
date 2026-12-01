@@ -1,7 +1,7 @@
 ---
 title: "Fastest Test century: every recorded hundred within 60 balls"
 excerpt: "McCullum’s 54-ball record, the four leading recorded hundreds and the difference between a century milestone and a final innings."
-status: draft
+status: approved
 ---
 
 Brendon McCullum holds the men’s Test record for the fastest century by balls faced: 54 deliveries against Australia at Hagley Oval, Christchurch, on 20 February 2016. His final innings was 145 from 79 balls. Those are two different measurements, and the 79-ball scorecard entry does not change the 54-ball record. [ICC match report](https://www.icc-cricket.com/news/new-zealand-posts-370-after-mccullums-record-ton).

@@ -1,7 +1,7 @@
 ---
 title: "Suryakumar Yadav: ten T20I innings through 8 March 2026"
 excerpt: "A dated 305-run window, the unbeaten USA innings and the difference between batting average and runs per innings."
-status: draft
+status: approved
 ---
 
 **Historical batting window, rechecked on 14 November 2026.** This table preserves its stated playing cutoff rather than silently moving it when the page is reviewed.

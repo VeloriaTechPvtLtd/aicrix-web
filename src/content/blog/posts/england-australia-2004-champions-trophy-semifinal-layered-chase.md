@@ -1,7 +1,7 @@
 ---
 title: "England vs Australia, 2004 semifinal: Vaughan’s all-round contribution"
 excerpt: "Vaughan contributed with the ball and bat before Strauss supplied a quick unbeaten finish."
-status: draft
+status: approved
 ---
 
 England beat Australia by six wickets in the Champions Trophy semifinal at Edgbaston on 21 September 2004. Michael Vaughan took two wickets and made 86; Marcus Trescothick and Andrew Strauss helped complete the chase. [ICC rivalry review](https://www.icc-cricket.com/news/major-rivalries-england-v-australia-at-icc-events-x7776)

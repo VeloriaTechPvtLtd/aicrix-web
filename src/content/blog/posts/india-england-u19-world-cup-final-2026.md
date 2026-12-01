@@ -1,7 +1,7 @@
 ---
 title: "India vs England U19 World Cup final 2026: score and decisive collapse"
 excerpt: "Sooryavanshi’s 175, England’s four wickets for three runs and the arithmetic behind India’s sixth title."
-status: draft
+status: approved
 ---
 
 *Completed match from 6 February 2026. Evidence refreshed on 14 November 2026.*

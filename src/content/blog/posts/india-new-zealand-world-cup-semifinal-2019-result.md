@@ -1,7 +1,7 @@
 ---
 title: "India vs New Zealand World Cup semifinal 2019 result and reserve day"
 excerpt: "Follow the 2019 semifinal across its reserve day, India\u2019s early wickets and the Jadeja\u2013Dhoni recovery, with exact targets and legal-ball calculations."
-status: draft
+status: approved
 ---
 
 New Zealand beat India by 18 runs in the 2019 men’s ODI World Cup semifinal at Old Trafford, Manchester. Play began on 9 July and finished on the reserve day, 10 July. New Zealand made 239/8; India were dismissed for 221 with three balls unused. Matt Henry was Player of the Match. [NZC match archive](https://archive.nzc.nz/Scorecards/1065/1065913.html)

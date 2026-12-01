@@ -1,7 +1,7 @@
 ---
 title: "Off cutters leg cutters and slower balls explained"
 excerpt: "Separate a cutter’s release from a slower ball’s pace change, then judge line, length and outcome."
-status: draft
+status: approved
 ---
 
 A cutter and a slower ball describe different aspects of a delivery. A cutter concerns the bowler's release and the rotation put on the ball; a slower ball concerns a deliberate reduction from that bowler's usual pace. One delivery can fit both descriptions, but the terms are not interchangeable.

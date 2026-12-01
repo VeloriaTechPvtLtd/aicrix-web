@@ -1,7 +1,7 @@
 ---
 title: "Most ducks in IPL through 2026: totals and frequency"
 excerpt: "All eight players with at least 15 IPL ducks, the shared record and why identical totals can mean different frequencies."
-status: draft
+status: approved
 ---
 
 *Completed IPL seasons through 31 May 2026; sources rechecked 14 November 2026.*

@@ -1,7 +1,7 @@
 ---
 title: "Bevon Jacobs 202*: why Otago still won the Auckland chase"
 excerpt: "Jacobs’s 21 sixes and Auckland’s late surge set up a big target, but Otago’s unbeaten closing partnership decided the Ford Trophy match."
-status: draft
+status: approved
 ---
 
 Bevon Jacobs scored 202 not out for Auckland against Otago on 12 November 2026, but the double century did not secure victory. Auckland finished on 334/8; Otago reached 338/5 in 49.1 overs to win by five wickets. The completed scorecard places the Ford Trophy match at Eden Park Outer Oval, Auckland. [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/170503/auc-vs-otg-13th-match-the-ford-trophy-2026-27)

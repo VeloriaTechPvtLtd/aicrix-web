@@ -1,7 +1,7 @@
 ---
 title: "Men's Cricket World Cup 2027 format and Super 7 explained"
 excerpt: "Follow the announced 2027 ODI World Cup rounds, check the 57-match arithmetic and understand why seeded fixture labels remain conditional."
-status: draft
+status: approved
 ---
 
 **The announced 2027 men’s ODI World Cup format has a three-team Super Series, two six-team groups, a seven-team round robin and then semifinals and a final.** Fourteen teams enter the event, but only twelve reach its Group Stage. Those numbers describe different rounds, not competing versions of the same team count. [ICC format announcement](https://www.icc-cricket.com/news/icc-men-s-cricket-world-cup-2027-schedule-revealed-and-ballot-system-opens).

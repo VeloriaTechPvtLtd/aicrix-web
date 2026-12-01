@@ -1,7 +1,7 @@
 ---
 title: "IPL century milestones: comparing 30, 35, 36 and 37 balls"
 excerpt: "Selected rapid IPL hundreds show why balls to the milestone must be separated from final innings length."
-status: draft
+status: approved
 ---
 
 Chris Gayle reached his IPL century in 30 balls against Pune Warriors in 2013. Later milestones include Vaibhav Sooryavanshi’s 35-ball hundred against Gujarat Titans in 2025 and his 36-ball hundred against Sunrisers Hyderabad in April 2026. This is a comparison of documented innings through 25 April 2026, not an exhaustive live ranking. [IPL’s Gayle statistics](https://www.iplt20.com/news/article/quick-stats-match-31-rcb-vs-pwi), [IPL’s 2025 report](https://www.iplt20.com/news/article/tata-ipl-2025-match-47-rr-vs-gt-match-report), [Royals’ 2026 report](https://www.rajasthanroyals.com/latest-news/rajasthan-royals-vs-sunrisers-hyderabad-ipl-2026-rr-srh-match-report)

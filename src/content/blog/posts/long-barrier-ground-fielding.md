@@ -1,7 +1,7 @@
 ---
 title: "Long barrier fielding secure stops and attacking pickups"
 excerpt: "Compare a defensive long-barrier stop with an attacking pickup, using coaching guidance and match-context questions."
-status: draft
+status: approved
 ---
 
 The long barrier is a ground-fielding technique that puts a second line of defence behind the hands. Instead of treating a rolling ball as something to snatch while already preparing the throw, the fielder gets into its path and makes stopping it the first task. It is especially easy to recognise when one knee goes down and one foot and the horizontal shin of the opposite leg form a barrier across the ball's route.

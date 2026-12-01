@@ -1,7 +1,7 @@
 ---
 title: "Dream11 Second Innings rules and scoring scope"
 excerpt: "Understand Dream11’s documented five-player second-innings format, lock timing and innings-only scoring with an example that separates earlier contributions."
-status: draft
+status: approved
 ---
 
 ## Identify the mode before checking a score

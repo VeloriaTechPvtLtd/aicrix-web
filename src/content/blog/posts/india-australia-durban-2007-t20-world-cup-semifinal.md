@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia 2007 T20 World Cup semifinal scorecard"
 excerpt: "Trace Yuvraj\u2019s acceleration, Australia\u2019s middle-order recovery and the late wickets that sent India into the 2007 World Twenty20 final."
-status: draft
+status: approved
 ---
 
 India beat Australia by 15 runs at Kingsmead, Durban, on 22 September 2007 to reach the inaugural men’s World Twenty20 final. India made 188/5 and restricted Australia to 173/7. Yuvraj Singh’s 70 from 30 balls earned the match award, but the defence still required India to break a dangerous Australian recovery. [Contemporary PTI report](https://www.rediff.com/cricket/report/india1/20070922.htm)

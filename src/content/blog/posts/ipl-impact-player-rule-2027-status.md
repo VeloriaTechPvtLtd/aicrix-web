@@ -1,7 +1,8 @@
 ---
 title: "Is the Impact Player staying in IPL 2027? Confirmed policy and season checks"
 excerpt: "Check the published IPL Impact Player policy covering 2027, distinguish nomination from actual use and identify season details still requiring confirmation."
-status: draft
+seoTitle: "IPL 2027 Impact Player Rule: What’s Confirmed"
+status: approved
 ---
 
 The published IPL Governing Council policy keeps the Impact Player regulation for the 2025–2027 cycle. That is the official starting point as checked on 14 November 2026. It is stronger evidence than a prediction that the rule will disappear because players or commentators dislike it. [IPL's cycle announcement, point 8](https://www.iplt20.com/news/article/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27).

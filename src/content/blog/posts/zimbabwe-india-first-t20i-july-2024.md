@@ -1,7 +1,7 @@
 ---
 title: "How Zimbabwe defended 115 against India in July 2024"
 excerpt: "A last-wicket stand and early strikes made a modest Harare total enough for a 13-run victory."
-status: draft
+status: approved
 ---
 
 Zimbabwe beat India by 13 runs in the first T20I at Harare on 6 July 2024. Zimbabwe made 115/9, then dismissed India for 102 in 19.5 overs. Ravi Bishnoi’s 4/13 had kept the first innings small, but India still had to complete a target of 116. [Match scorecard](https://www.cricbuzz.com/live-cricket-scorecard/88991/zim-vs-ind-1st-t20i-india-tour-of-zimbabwe-2024), [Contemporary report](https://www.cricket.com.au/news/4052981/zimbabwe-beat-india-first-t20-harare-report-scores-sikandar-raza-world-cup-winners-rested)

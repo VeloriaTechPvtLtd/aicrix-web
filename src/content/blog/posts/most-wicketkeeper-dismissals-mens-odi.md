@@ -1,7 +1,7 @@
 ---
 title: "Most men’s ODI wicketkeeping dismissals: the 400 club"
 excerpt: "Four career leaders, a disputed component split and the difference between dismissal composition and success rates."
-status: draft
+status: approved
 ---
 
 **Kumar Sangakkara leads the checked men’s ODI wicketkeeping dismissal table with 482, ahead of Adam Gilchrist on 472.** MS Dhoni and Mark Boucher complete the four-player group with at least 400. These totals count catches made as wicketkeeper plus stumpings, not every dismissal in which the player was involved. [ACS career record](https://stats.acscricket.com/Records/ODI/Overall/Players/Most_Dismissals_by_Wicketkeeper_in_a_Career.html).

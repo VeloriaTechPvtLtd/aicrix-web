@@ -1,7 +1,7 @@
 ---
 title: "Hong Kong Sixes 2026 rules and Cup Plate Bowl format"
 excerpt: "Understand the 2026 Hong Kong Sixes bowling allocation, Cup, Plate and Bowl pathways, and the distinction between 24 men’s fixtures and 25 event slots."
-status: draft
+status: approved
 ---
 
 ## Six players and six overs

@@ -1,7 +1,7 @@
 ---
 title: "SA20 2026 winner: final score, awards and season records"
 excerpt: "How Sunrisers Eastern Cape won their third title, plus final performances and season leaders."
-status: draft
+status: approved
 ---
 
 **Sunrisers Eastern Cape won SA20 2026, beating Pretoria Capitals by six wickets in the final at Newlands, Cape Town, on 25 January.** They reached 162/4 in 19.2 overs after Pretoria made 158/7, completing the chase with four balls remaining. It was Sunrisers’ third championship in the league’s first four seasons. [Official final score](https://www.sa20.co.za/matches/8516/229143), [SA20 final report](https://www.sa20.co.za/news/report-sunrisers-eastern-cape-win-third-betway-sa20-title).

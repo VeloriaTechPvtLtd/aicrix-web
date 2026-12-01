@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia Kolkata Test 2001 result and follow on comeback"
 excerpt: "Follow Kolkata 2001 across all four innings, the 376-run partnership and the declaration that gave India a chance to win."
-status: draft
+status: approved
 ---
 
 **India won the Kolkata Test against Australia by 171 runs on 15 March 2001 after following on.** The second Test at Eden Gardens ran from 11 to 15 March and levelled the three-match series at 1–1. VVS Laxman was Player of the Match. [Contemporary scorecard](https://img.cricinfo.com/link_to_database/ARCHIVE/2000-01/AUS_IN_IND/SCORECARDS/AUS_IND_T2_11-15MAR2001.html).

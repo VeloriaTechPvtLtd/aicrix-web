@@ -1,7 +1,7 @@
 ---
 title: "Best women’s T20I bowling figures: all six seven-plus hauls"
 excerpt: "Cardoso’s nine wickets, the tied 7/3 spells and why wickets, runs and spell length answer different questions."
-status: draft
+status: approved
 ---
 
 **Laura Cardoso's 9/4 against Lesotho on 9 April 2026 leads the checked women's T20I bowling-figures record.** The Brazilian took nine wickets in three overs, becoming the first player in men's or women's T20 internationals to take nine in an innings. [ICC record report](https://www.icc-cricket.com/news/brazil-s-laura-cardoso-makes-t20i-history-with-nine-wicket-haul).

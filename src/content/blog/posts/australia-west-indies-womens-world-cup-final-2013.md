@@ -1,7 +1,7 @@
 ---
 title: "Australia vs West Indies: 2013 Women’s ODI World Cup final"
 excerpt: "Cameron’s 75, a 50-run eighth-wicket stand and Perry’s early wickets shaped Australia’s 114-run win."
-status: "draft"
+status: approved
 ---
 
 Australia won their sixth Women’s ODI World Cup title at Brabourne Stadium in Mumbai on 17 February 2013. They made 259/7 before dismissing West Indies for 145 in 43.1 overs, a 114-run victory. Jess Cameron scored 75 and was named player of the match.

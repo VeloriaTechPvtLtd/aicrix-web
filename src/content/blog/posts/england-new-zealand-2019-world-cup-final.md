@@ -1,7 +1,7 @@
 ---
 title: "England vs New Zealand 2019 World Cup final result explained"
 excerpt: "Separate the tied innings, tied Super Over and 26\u201317 boundary count that decided the 2019 World Cup final, with the chase arithmetic explained."
-status: draft
+status: approved
 ---
 
 England won the 2019 men’s Cricket World Cup at Lord’s on 14 July after the final and its Super Over both finished level. New Zealand made 241/8 and England 241 all out. Each side then scored 15 in the tie-break; England’s larger boundary count decided the title under that tournament’s rules. [ICC’s match-day report](https://www.icc-cricket.com/tournaments/cricketworldcup/news/england-win-maiden-mens-world-cup-title-at-lords)

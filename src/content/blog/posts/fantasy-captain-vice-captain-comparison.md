@@ -1,7 +1,7 @@
 ---
 title: "How to compare fantasy captain and vice captain choices"
 excerpt: "Compare captain and vice-captain choices using multipliers, expected points and clear uncertainty examples, without mistaking a projection for a result."
-status: draft
+status: approved
 ---
 
 Choosing a fantasy captain is a multiplier decision built on a player-performance estimate. Start by identifying which players are eligible, what points system applies and what you want to compare. A larger projected average and a greater chance of exceeding a particular score are not automatically the same objective.

@@ -1,7 +1,7 @@
 ---
 title: "Ranji run quotient explained with a historical BCCI formula"
 excerpt: "Work through the historical BCCI run-quotient formula, learn why it differs from net run rate, and calculate from aggregate runs and wickets."
-status: draft
+status: approved
 ---
 
 Run quotient compares runs per wicket, not runs per over. That distinction matters when a Ranji table resembles a limited-overs standings page: a familiar layout does not make its “Net RR” label or a negative “quotient” mathematically appropriate.

@@ -1,7 +1,7 @@
 ---
 title: "IPL hat-trick milestones: Balaji, Rohit and repeat achievers"
 excerpt: "The first IPL hat-trick, Rohit Sharma’s two-over sequence and selected repeat milestones through 2025."
-status: draft
+status: approved
 ---
 
 *Selected historical milestones through 30 April 2025; not an exhaustive all-time list.*

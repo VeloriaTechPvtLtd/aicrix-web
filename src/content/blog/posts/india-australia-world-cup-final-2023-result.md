@@ -1,7 +1,7 @@
 ---
 title: "India vs Australia ODI World Cup 2023 final"
 excerpt: "Revisit India\u2019s scoring slowdown and Australia\u2019s recovery from 47/3, with the final scores and clear limits on what the six-wicket margin explains."
-status: draft
+status: approved
 ---
 
 Australia beat India by six wickets in the men's ODI World Cup final at Narendra Modi Stadium, Ahmedabad, on 19 November 2023. After choosing to field, Australia dismissed India for 240 in 50 overs and reached 241/4 in 43 overs. [BCCI match record](https://www.bcci.tv/matches/092337b2-25ac-47b5-b4b7-d40447f16c4a/india-vs-australia/match-details).

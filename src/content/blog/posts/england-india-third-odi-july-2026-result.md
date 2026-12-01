@@ -1,7 +1,7 @@
 ---
 title: "England vs India third ODI 2026: the Lord’s decider"
 excerpt: "How England defended 387 at Lord’s despite Rohit’s century, with the closing partnerships and chase equations explained."
-status: draft
+status: approved
 ---
 
 England beat India by 27 runs in the third men's ODI at Lord's on 19 July 2026. England made 387/3 after choosing to bat; India replied with 360/7. Ben Duckett and Rohit Sharma both scored centuries, but the Player of the Match was Jacob Bethell, whose 91 was followed by the wicket of Rohit. [BCCI match details](https://www.bcci.tv/matches/3068bfaa-fe7f-4a49-8f1c-d1b9077bc171/england-vs-india/match-details).

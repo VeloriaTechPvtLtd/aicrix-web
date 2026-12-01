@@ -1,7 +1,7 @@
 ---
 title: "Kohli’s 558 and Fakhar’s 515: understanding the 2018 ODI series records"
 excerpt: "Two exceptional 2018 series show why total runs, runs per innings and batting average answer different questions."
-status: draft
+status: approved
 ---
 
 Virat Kohli scored 558 runs in six ODIs against South Africa in February 2018. Fakhar Zaman followed with 515 in five matches against Zimbabwe that July. This is a historical comparison of the records reported in 2018, not a live ranking. [ICC’s July 2018 table](https://www.icc-cricket.com/news/fakhar-zaman-imam-ul-haq-march-into-the-record-books)

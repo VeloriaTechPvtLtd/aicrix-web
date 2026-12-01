@@ -1,7 +1,7 @@
 ---
 title: "What happens to unsold players in an IPL auction?"
 excerpt: "Separate initially unsold, accelerated recalls and replacement eligibility, with the IPL 2026 auction as a dated example."
-status: draft
+status: approved
 ---
 
 An IPL player being called **unsold during an auction** is not always the same as finishing the auction without a team. A later round can bring the player back for bidding. A subsequent replacement signing is another possibility, but it is a separate process with its own eligibility requirements.

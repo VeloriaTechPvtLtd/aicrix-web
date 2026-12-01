@@ -1,7 +1,8 @@
 ---
 title: "Australia vs England, 1988 Women’s World Cup final: a recovery built on control"
 excerpt: "Australia’s bowlers restricted England before Reeler and Annetts repaired an early setback in the chase."
-status: draft
+seoTitle: "Australia vs England: 1988 Women’s World Cup Final"
+status: approved
 ---
 
 Australia beat England by eight wickets at the Melbourne Cricket Ground on 18 December 1988. It completed Australia’s third consecutive Women’s World Cup title, following seven wins in eight preliminary matches. [ICC tournament history](https://www.icc-cricket.com/news/womens-world-cup-a-trip-down-memory-lane)

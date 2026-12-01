@@ -1,7 +1,7 @@
 ---
 title: "Fastest men\u2019s ODI century: de Villiers\u2019 31-ball milestone"
 excerpt: "The century milestone, final innings length and match classification explain why de Villiers\u2019 31-ball hundred is a distinct record."
-status: draft
+status: approved
 ---
 
 AB de Villiers’ **31-ball century** leads the men’s ODI fastest-hundreds table maintained by the Association of Cricket Statisticians and Historians. He reached the milestone against West Indies at the Wanderers in Johannesburg on **18 January 2015**, then finished with 149 from 44 balls. [ACS record table](https://stats.acscricket.com/Records/ODI/Overall/Batting/Fastest_Hundreds_by_Balls.html), [Guinness ODI entry](https://www.guinnessworldrecords.com/world-records/650709-fastest-one-day-international-hundred)

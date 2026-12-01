@@ -1,7 +1,7 @@
 ---
 title: "Deepti Sharma at the 2025 World Cup: every innings and spell"
 excerpt: "All nine appearances reconcile her 215 runs and 22 wickets, including two did-not-bat entries and the rain-affected Bangladesh match."
-status: draft
+status: approved
 ---
 
 Deepti Sharma finished the 2025 Women’s ODI World Cup with 215 runs and a tournament-leading 22 wickets, earning the Player of the Tournament award. Her record covered nine appearances, but only seven batting innings. She bowled in every match, including the rain-affected no-result against Bangladesh. [ICC tournament recognition](https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/icc-women-s-cricket-world-cup-team-of-the-tournament-revealed).

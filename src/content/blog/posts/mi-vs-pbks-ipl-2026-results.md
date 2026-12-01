@@ -1,7 +1,7 @@
 ---
 title: "MI vs PBKS IPL 2026: two targets, very different chases"
 excerpt: "The 16 April and 14 May results, partnerships and legal-ball calculations behind Punjab and Mumbai’s successful chases."
-status: draft
+status: approved
 ---
 
 Mumbai Indians and Punjab Kings split the two IPL 2026 games compared here, on 16 April and 14 May, with the chasing team winning each time. Punjab reached 198/3 in 16.3 overs at Wankhede; Mumbai needed until 19.5 overs to reach 205/4 in Dharamshala. The targets differed by only five runs, but the chases had very different shapes. [IPL April report](https://www.iplt20.com/news/article/tata-ipl-2026-match-24-mi-vs-pbks-match-report), [IPL May report](https://www.iplt20.com/news/article/tata-ipl-2026-match-58-pbks-vs-mi-match-report).

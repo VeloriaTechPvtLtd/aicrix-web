@@ -1,7 +1,7 @@
 ---
 title: "Tie vs draw in Test cricket: why level scores are not enough"
 excerpt: "Learn when equal Test scores produce a tie or a draw, with worked targets and a real level-score finish."
-status: draft
+status: approved
 ---
 
 A Test match can finish with the teams' total runs exactly level and still be a draw. The missing condition is completion of the innings. Equal scores describe the arithmetic; a tie describes a particular completed result.

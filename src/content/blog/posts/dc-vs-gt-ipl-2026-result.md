@@ -1,7 +1,7 @@
 ---
 title: "DC vs GT IPL 2026: Gujarat’s one-run win explained"
 excerpt: "The completed Delhi fixture, Rashid Khan’s bowling figures and the final-over distinction between a tie and a win."
-status: draft
+status: approved
 ---
 
 Gujarat Titans beat Delhi Capitals by one run at Arun Jaitley Stadium on 8 April 2026. GT made 210/4; Delhi finished on 209/8, with Kuldeep Yadav run out from the final delivery while attempting a run.

@@ -1,7 +1,7 @@
 ---
 title: "WPL 2026 schedule, results and venues: the complete archive"
 excerpt: "All 22 completed fixtures, scheduled start times, two venue legs and team-by-team navigation."
-status: draft
+status: approved
 ---
 
 **WPL 2026 ran from 9 January to 5 February, with 22 matches split equally between Navi Mumbai and Vadodara.** Royal Challengers Bengaluru won the final against Delhi Capitals. This is the completed 2026 archive, not the upcoming 2027 fixture list. [Official schedule announcement](https://www.wplt20.com/news/article/tata-womens-premier-league-2026-schedule-announced), [official final report](https://www.wplt20.com/news/article/match-report-tata-wpl-2026-final).

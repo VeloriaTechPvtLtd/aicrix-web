@@ -1,7 +1,7 @@
 ---
 title: "Harmanpreet Kaur at the 2025 World Cup: all eight innings"
 excerpt: "Her 260 runs, one did-not-bat appearance and the two fifties that shaped the completed tournament."
-status: draft
+status: approved
 ---
 
 **Harmanpreet Kaur scored 260 runs from 292 balls in the 2025 Women’s ODI World Cup.** She played nine matches but batted eight times, averaging 32.50 with a strike rate of 89.04. Her highest score was 89 against Australia in the semifinal, and she made two fifties. These are completed tournament figures, not her ODI career totals. [Tournament statistics](https://www.cricbuzz.com/cricket-series/10009/icc-womens-world-cup-2025/stats).

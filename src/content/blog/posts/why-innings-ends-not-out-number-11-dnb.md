@@ -1,7 +1,7 @@
 ---
 title: "Why Cricket Innings End With a Batter Not Out"
 excerpt: "Learn why ten wickets can end an eleven-player innings, when No. 11 bats, and how not out differs from did not bat on a scorecard."
-status: draft
+status: approved
 ---
 
 The eleventh player **can bat**. In an ordinary eleven-player innings, two batters begin and nine others can join them. After nine wickets, the final pair can still score. Once a tenth batter is dismissed, the survivor has no partner and cannot continue alone. “All out” therefore need not mean that every player was dismissed. [MCC Laws, Law 13.3](https://www.lords.org/getattachment/e8b12929-1e84-4927-af4e-2a5875b53589/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29.pdf)

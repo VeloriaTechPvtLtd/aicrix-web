@@ -1,7 +1,7 @@
 ---
 title: "RCB vs GT in April 2026: comparing two successful chases"
 excerpt: "The 24 and 30 April results, full scorecard links and the different equations when each chasing side lost its fifth wicket."
-status: draft
+status: approved
 ---
 
 Royal Challengers Bengaluru and Gujarat Titans each won a chase in their two April 2026 IPL meetings. RCB reached 206/5 in Bengaluru on 24 April; GT replied with a four-wicket win in Ahmedabad on 30 April, finishing at 158/6. The outcomes look similar at a glance, but the targets and late-innings pressures were quite different. [IPL Bengaluru report](https://www.iplt20.com/news/article/tata-ipl-2026-match-34-rcb-vs-gt-match-report), [IPL Ahmedabad report](https://www.iplt20.com/news/article/tata-ipl-2026-match-42-gt-v-rcb-match-report)

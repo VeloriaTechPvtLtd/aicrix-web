@@ -1,7 +1,7 @@
 ---
 title: "Best bowling figures in men’s ODIs: the seven-wicket threshold"
 excerpt: "Vaas’s 8/19 and fifteen seven-wicket spells in the dated record tables, with figures and economy kept separate."
-status: draft
+status: approved
 ---
 
 Chaminda Vaas leads the men's ODI bowling-figures record with **8/19 against Zimbabwe** in Colombo on 8 December 2001. The record ranks wickets first and runs conceded second. That is why Vaas's eight wickets place him ahead of Shahid Afridi's seven for 12 despite Afridi conceding fewer runs. [ICC's leading-record table](https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-league-2/news/scotland-quick-breaks-rabada-s-record-with-seven-wicket-haul-on-debut).

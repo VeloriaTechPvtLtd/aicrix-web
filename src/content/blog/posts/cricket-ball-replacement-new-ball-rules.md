@@ -1,7 +1,7 @@
 ---
 title: "Cricket ball replacement rules and the Test new ball"
 excerpt: "Learn when a lost or unfit cricket ball is replaced, how that differs from taking a new ball, and what the men’s Test 80 and 110 over conditions mean."
-status: draft
+status: approved
 ---
 
 A ball leaving the ground does not automatically entitle the fielding team to a brand-new one. Replacing missing equipment and exercising a new-ball option are different decisions. The important questions are why the ball is being changed, which competition rules apply, and how much play has taken place with it.

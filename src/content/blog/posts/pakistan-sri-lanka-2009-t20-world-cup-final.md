@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs Sri Lanka: the 2009 World T20 final explained"
 excerpt: "Early wickets, Sri Lanka’s recovery and Afridi’s controlled chase explain Pakistan’s first men’s T20 World Cup title."
-status: draft
+status: approved
 ---
 
 Pakistan won the 2009 men's World Twenty20 final at Lord's by eight wickets, securing their first title in the competition. Shahid Afridi's unbeaten 54 is the defining image, but the result becomes more interesting when the two innings are read together: Sri Lanka had to repair a collapse, while Pakistan could manage a chase with wickets available. [ICC's Lord's finals history](https://www.icc-cricket.com/media-releases/a-history-of-icc-world-cup-finals-at-lord-s?appview=true)

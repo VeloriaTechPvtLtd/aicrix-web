@@ -6,7 +6,7 @@ import matter from 'gray-matter';
 test('preview drafts have noindex, visible warning and no fabricated publication dates', () => {
   for (const file of readdirSync('src/content/blog/posts')) {
     const { data } = matter(readFileSync(`src/content/blog/posts/${file}`, 'utf8'));
-    if (data.status !== 'draft') continue;
+    if (!['draft', 'approved'].includes(data.status)) continue;
     const html = readFileSync(`out/blog/${file.replace(/\.md$/, '')}.html`, 'utf8');
     assert.ok(html.includes('noindex, nofollow'), file);
     assert.ok(html.includes('Editorial preview. Not published or approved for release.'), file);

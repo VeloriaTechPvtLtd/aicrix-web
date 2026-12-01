@@ -1,7 +1,7 @@
 ---
 title: "Most centuries in men’s T20 World Cup history"
 excerpt: "Gayle and Farhan’s shared career lead, the four innings and the separate single-edition and speed records."
-status: draft
+status: approved
 ---
 
 **Chris Gayle and Sahibzada Farhan share the men’s T20 World Cup record with two centuries each.** Gayle scored his hundreds in 2007 and 2016. Farhan scored both of his in 2026, becoming the first batter to make two hundreds in one edition. The record below covers completed men’s World Cup tournaments through 2026 and was checked on 14 November 2026. [ICC’s record report](https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/history-made-as-farhan-breaks-kohli-s-record-matches-gayle)

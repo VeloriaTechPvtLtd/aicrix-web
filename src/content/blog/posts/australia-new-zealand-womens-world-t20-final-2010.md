@@ -1,7 +1,7 @@
 ---
 title: "Australia vs New Zealand: 2010 Women’s World T20 final"
 excerpt: "Australia defended 106 with three runs to spare after Ellyse Perry’s wickets and a decisive last-ball stop."
-status: "draft"
+status: approved
 ---
 
 Australia beat New Zealand by three runs at Kensington Oval on 16 May 2010 to win the Women’s World T20 title. Australia made 106/8 and New Zealand replied with 103/6, both from 20 overs. Ellyse Perry took 3/18 and bowled the final over.

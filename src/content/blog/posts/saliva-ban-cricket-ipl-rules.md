@@ -1,7 +1,7 @@
 ---
 title: "Saliva ban in cricket and why IPL rules differ"
 excerpt: "Separate the international saliva ban, permitted sweat and penalty procedures from the IPL’s dated 2025 exception."
-status: draft
+status: approved
 ---
 
 A clip of a bowler shining the ball can provoke two opposite comments: “Saliva is banned” and “They brought it back.” Both comments can refer to real rules while still giving the wrong answer for the match on screen. The missing information is the competition and the date.

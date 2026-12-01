@@ -1,7 +1,7 @@
 ---
 title: "New Zealand vs Pakistan, 2000 semifinal: two repairs in one chase"
 excerpt: "Twose and Astle rebuilt the innings before McMillan and Styris answered a second burst of wickets."
-status: draft
+status: approved
 ---
 
 New Zealand beat Pakistan by four wickets at Nairobi on 11 October 2000. Pakistan made 252; New Zealand reached 255/6 in 49 overs. Shayne O’Connor’s 5/46 earned the player-of-the-match award. [New Zealand Cricket archive](https://archive.nzc.nz/Scorecards/70/70705.html)

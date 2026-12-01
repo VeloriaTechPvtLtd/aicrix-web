@@ -1,7 +1,7 @@
 ---
 title: "MI vs KKR 2026: both results and the two chases"
 excerpt: "March at Wankhede and May at Eden Gardens, with the targets, partnerships and turning points kept separate."
-status: draft
+status: approved
 ---
 
 Mumbai Indians and Kolkata Knight Riders split their two IPL 2026 meetings. MI won the March match at Wankhede; KKR won the May return at Eden Gardens. The fixtures had very different scoring demands, so select the date before interpreting a headline or scorecard.

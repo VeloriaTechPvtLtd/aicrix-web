@@ -1,7 +1,7 @@
 ---
 title: "Duleep Trophy 2026 final: East Zone’s title and first-innings lead"
 excerpt: "East Zone took the title after a drawn final, with a 372-run first-innings lead and 350 match runs from Ishan Kishan."
-status: draft
+status: approved
 ---
 
 **East Zone won the 2026 Duleep Trophy, but the final itself was drawn.** Their title was decided by a 372-run first-innings lead over South Zone in the match played from 6 to 10 September at MA Chidambaram Stadium, Chennai. Calling it a 372-run match victory would confuse the championship decision with an outright result. [BCCI match record](https://www.bcci.tv/matches/f126c6e3-0a51-4194-aded-8445fbe27e35/east-zone-vs-south-zone/scorecard), [official title report](https://www.bcci.tv/news/article/commanding-east-zone-lift-third-duleep-trophy-title-2026).

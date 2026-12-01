@@ -1,7 +1,8 @@
 ---
 title: "Australia vs England, 1987 World Cup final: more than Gatting's reverse sweep"
 excerpt: "Boon’s 75, Veletta’s late burst and England’s chase explain the seven-run final beyond Gatting’s reverse sweep."
-status: draft
+seoTitle: "Australia vs England: 1987 World Cup Final Explained"
+status: approved
 ---
 
 Australia won their first men's World Cup by defeating England by seven runs in Kolkata in 1987. David Boon's 75 helped set a target of 254, and Mike Gatting's dismissal attempting a reverse sweep against Allan Border became the final's defining image. But a seven-run result deserves a wider explanation than one unsuccessful shot. [ICC's 1987 overview](https://www.icc-cricket.com/tournaments/cricketworldcup/news/mens-cricket-world-cup-1987-overview)

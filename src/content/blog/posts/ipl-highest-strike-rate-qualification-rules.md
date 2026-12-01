@@ -1,7 +1,7 @@
 ---
 title: "Highest IPL strike rate and why qualification rules change the answer"
 excerpt: "See how minimum balls and batting innings change a strike-rate leaderboard, using one fictional dataset and an explicitly attributed record definition."
-status: draft
+status: approved
 ---
 
 The highest IPL strike rate is not a complete record description. You also need the period, the qualifying workload and the statistic being ranked. A one-season table with a minimum number of balls can answer a different question from a record requiring a minimum number of batting innings. Both can calculate strike rate correctly and still admit different players.

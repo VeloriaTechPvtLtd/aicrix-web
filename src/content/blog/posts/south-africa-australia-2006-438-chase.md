@@ -1,7 +1,7 @@
 ---
 title: "South Africa vs Australia 2006 and the 438 chase"
 excerpt: "Trace the 2006 chase from a target of 435 through Gibbs\u2019s 175, changing requirements and the final-over boundary that took South Africa to 438."
-status: draft
+status: approved
 ---
 
 South Africa beat Australia by one wicket at Johannesburg on 12 March 2006, reaching 438/9 with one ball remaining after Australia made 434/4. The fifth ODI decided the series 3–2 in South Africa’s favour. The match remembered as the 438 chase actually began with a winning target of 435. [Contemporary Reuters report carried by ABC](https://www.abc.net.au/news/2006-03-13/proteas-claim-series-with-stunning-chase/816426)

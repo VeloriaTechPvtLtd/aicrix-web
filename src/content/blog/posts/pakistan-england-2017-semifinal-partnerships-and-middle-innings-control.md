@@ -1,7 +1,7 @@
 ---
 title: "Pakistan vs England, 2017 semifinal: breaking the platform"
 excerpt: "Pakistan disrupted England’s middle innings before an opening partnership transformed the chase."
-status: draft
+status: approved
 ---
 
 Pakistan beat England by eight wickets at Cardiff on 14 June 2017. England made 211 in 49.5 overs; Pakistan reached 215/2 in 37.1. [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/16712/eng-vs-pak-1st-semi-final-a1-v-b2-icc-champions-trophy-2017)

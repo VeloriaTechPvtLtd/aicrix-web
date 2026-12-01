@@ -1,7 +1,7 @@
 ---
 title: "Shivang Kumar’s IPL 2026 record"
 excerpt: "Nine wickets and 53 runs describe different opportunities in his first IPL season, with two Punjab matches providing useful context."
-status: draft
+status: approved
 ---
 
 Shivang Kumar’s completed IPL 2026 record contains **13 appearances, nine wickets and 53 runs**. His bowling and batting opportunities were not equal: the ledger lists 13 bowling innings but six batting innings. [IPL statistics](https://www.cricbuzz.com/profiles/1455907/shivang-kumar)

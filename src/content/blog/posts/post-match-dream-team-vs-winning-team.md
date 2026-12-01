@@ -1,7 +1,7 @@
 ---
 title: "Post match dream team versus the actual winning team"
 excerpt: "Compare a submitted fantasy team with a legal hindsight benchmark without confusing actual winners, captain changes or predictions."
-status: draft
+status: approved
 ---
 
 A post-match dream team and the winning entry need not be the same lineup. The first may be the highest-scoring legal selection anyone could have made. The second is an entry someone actually submitted. A pre-match suggested team is a third thing: it was chosen before the scores were known.

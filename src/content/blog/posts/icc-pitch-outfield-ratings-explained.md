@@ -1,7 +1,7 @@
 ---
 title: "ICC pitch and outfield ratings explained"
 excerpt: "What ICC pitch ratings mean, how venue demerit points work and why a later appeal can change the record without predicting the next match’s score."
-status: draft
+status: approved
 ---
 
 **An ICC pitch rating is an assessment of how a surface performed in a particular international match. It is not a forecast of the next match’s runs.** The match referee rates the pitch and outfield after the game, and the ICC provides that feedback to the home board. [ICC pitch and outfield overview](https://www.icc-cricket.com/about/cricket/rules-and-regulations/pitch-ratings).

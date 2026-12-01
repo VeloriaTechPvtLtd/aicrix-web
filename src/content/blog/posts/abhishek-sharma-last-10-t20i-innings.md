@@ -1,7 +1,7 @@
 ---
 title: "Abhishek Sharma: ten T20I innings through 1 November 2026"
 excerpt: "All ten scores, the 342-run total and why the Wellington century changes the shape of this dated window."
-status: draft
+status: approved
 ---
 
 **Historical batting window, rechecked on 14 November 2026.** This table preserves its stated playing cutoff rather than silently moving it when the page is reviewed.

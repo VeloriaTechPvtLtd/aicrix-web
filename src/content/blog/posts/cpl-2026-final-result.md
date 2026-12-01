@@ -1,7 +1,7 @@
 ---
 title: "CPL 2026 final: how the Falcons chased 171"
 excerpt: "The final score, Moqim’s four wickets and the changing chase equation behind Antigua and Barbuda’s first title."
-status: draft
+status: approved
 ---
 
 Antigua and Barbuda Falcons won the CPL 2026 final by eight wickets, chasing Jamaica Kingsmen’s 170/9 with 20 balls remaining. The Falcons finished on 173/2 to claim their first Caribbean Premier League title. Sufyan Moqim’s 4/14 broke the middle order before Amir Jangoo and Hasan Nawaz completed an unbeaten 89-run partnership. [CPL final report](https://cplt20.prezly.com/falcons-complete-dream-flight-to-maiden-title)

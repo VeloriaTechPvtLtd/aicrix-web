@@ -1,7 +1,7 @@
 ---
 title: "How UAE chased down New Zealand in Dubai in 2023"
 excerpt: "Aayan’s wickets, Waseem’s acceleration and an unbeaten finishing stand explain UAE’s seven-wicket win."
-status: draft
+status: approved
 ---
 
 UAE beat New Zealand by seven wickets in the second T20I at Dubai on 19 August 2023. New Zealand made 142/8; UAE reached 144/3 in 15.4 overs, levelling the series at 1–1. [Full scorecard](https://www.cricbuzz.com/live-cricket-scorecard/66883/uae-vs-nz-2nd-t20i-new-zealand-tour-of-united-arab-emirates-2023)

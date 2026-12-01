@@ -1,7 +1,7 @@
 ---
 title: "India vs Zimbabwe 2026: score and innings phases"
 excerpt: "The 72-run Chennai result, Bennett’s 97 and why India’s fifth-wicket stand differs from its final-five-over total."
-status: draft
+status: approved
 ---
 
 *Completed match from 26 February 2026. Checked on 14 November 2026.*

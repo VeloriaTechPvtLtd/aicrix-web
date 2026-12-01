@@ -1,7 +1,8 @@
 ---
 title: "New Zealand vs South Africa, 2011 World Cup quarterfinal: how 221 was defended"
 excerpt: "Ryder’s recovery, Oram’s four wickets and the changing chase equation explain New Zealand’s 2011 quarterfinal win."
-status: draft
+seoTitle: "New Zealand vs South Africa: 2011 World Cup quarterfinal"
+status: approved
 ---
 
 New Zealand beat South Africa by 49 runs in the men’s World Cup quarterfinal at Shere Bangla National Stadium, Dhaka, on 25 March 2011. New Zealand made 221/8 in 50 overs; South Africa were dismissed for 172 in 43.2. Jacob Oram was Player of the Match. This was a defence built around wickets and fielding, not an unusually large first-innings total. [Full match record](https://www.cricbuzz.com/live-cricket-scorecard/2211/nz-vs-rsa-3rd-quarter-final-icc-world-cup-2011)

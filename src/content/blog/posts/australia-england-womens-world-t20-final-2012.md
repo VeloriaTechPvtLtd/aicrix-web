@@ -1,7 +1,7 @@
 ---
 title: "Australia vs England: 2012 Women’s World T20 final"
 excerpt: "Cameron’s middle-innings acceleration and Sthalekar’s all-round contribution helped Australia defend 142 in a last-ball finish."
-status: "draft"
+status: approved
 ---
 
 Australia retained the Women’s World T20 title in Colombo on 7 October 2012, beating England by four runs. Australia made 142/4 and England finished on 138/9, both from 20 overs. England still had a chance to win from the final delivery, but the required six became a single.

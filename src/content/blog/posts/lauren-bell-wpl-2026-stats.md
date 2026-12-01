@@ -1,7 +1,7 @@
 ---
 title: "Lauren Bell WPL 2026: nine matches and 12 wickets"
 excerpt: "The complete nine-match bowling ledger, consistent workload and economical wicketless final explained."
-status: draft
+status: approved
 ---
 
 Lauren Bell finished WPL 2026 with 12 wickets from nine matches for Royal Challengers Bengaluru. Her workload was unusually consistent: four overs in every appearance, including the final. Across 216 legal deliveries she conceded 199 runs, giving a bowling average of 16.58 and a recalculated economy rate of 5.53 runs per over. Her best return was 3/26 against Delhi Capitals. [Season and player record](https://timesofindia.indiatimes.com/sports/cricket/wpl/player-stats/lauren-bell/69906)

@@ -1,7 +1,7 @@
 ---
 title: "India vs Pakistan 2007 T20 World Cup final scorecard"
 excerpt: "Revisit India\u2019s five-run win in the 2007 final, with the batting contributions, economical spells and a delivery-by-delivery final-over calculation."
-status: draft
+status: approved
 ---
 
 India won the inaugural men’s World Twenty20 final by five runs at the Wanderers in Johannesburg on 24 September 2007. India made 157/5; Pakistan were dismissed for 152 in 19.3 overs. Misbah-ul-Haq was the last wicket, caught by Sreesanth off Joginder Sharma while attempting a scoop. [ICC historical final review](https://www.icc-cricket.com/news/a-look-back-at-previous-icc-world-twenty20-final-matches)

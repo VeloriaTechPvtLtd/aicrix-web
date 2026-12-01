@@ -1,7 +1,7 @@
 ---
 title: "Straight and lateral batting backlifts: what research can tell us"
 excerpt: "Understand preparation, observational evidence and why an unusual backlift is not automatically a flaw."
-status: draft
+status: approved
 ---
 
 A bat does not have to travel backwards along precisely the same line on which it later meets the ball. That is the starting point for understanding the argument about straight and lateral backlifts.

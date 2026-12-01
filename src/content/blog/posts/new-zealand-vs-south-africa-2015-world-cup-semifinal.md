@@ -1,7 +1,7 @@
 ---
 title: "New Zealand vs South Africa 2015 semifinal result and revised target"
 excerpt: "Understand New Zealand\u2019s rain-adjusted target of 298 in 2015, Elliott and Anderson\u2019s rebuilding stand, and the contributions behind the winning six."
-status: draft
+status: approved
 ---
 
 **New Zealand beat South Africa by four wickets under the Duckworth/Lewis method at Eden Park on 24 March 2015**, reaching their first men's Cricket World Cup final. Grant Elliott hit the winning six with one ball remaining and finished unbeaten on 84. [NZC's contemporary report](https://www.nzc.nz/match-reports/archive/blackcaps-book-historic-first-cwc-final/).

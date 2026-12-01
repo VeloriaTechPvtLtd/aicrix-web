@@ -1,7 +1,7 @@
 ---
 title: "RCB vs SRH, 2024: why 262 was not enough in a 549-run match"
 excerpt: "RCB’s fast start still left the required rate climbing as SRH’s late surge set a target of 288."
-status: draft
+status: approved
 ---
 
 Sunrisers Hyderabad made 287/3 against Royal Challengers Bengaluru on 15 April 2024. RCB finished on 262/7, losing by 25 runs despite a huge reply. The two totals added to **549 runs**. [Official IPL match report](https://www.iplt20.com/news/article/tata-ipl-2024-match-30-rcb-vs-srh-match-report)

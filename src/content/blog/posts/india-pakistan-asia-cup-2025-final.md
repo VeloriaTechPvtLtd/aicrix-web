@@ -1,7 +1,8 @@
 ---
 title: "India vs Pakistan, Asia Cup 2025 final: the two recoveries that won the chase"
 excerpt: "Pakistan’s collapse, Tilak Varma’s unbeaten 69 and India’s partnerships explain a five-wicket final victory in Dubai."
-status: draft
+seoTitle: "India vs Pakistan: 2025 Asia Cup Final Chase Explained"
+status: approved
 ---
 
 **India beat Pakistan by five wickets in the men's Asia Cup final at Dubai International Cricket Stadium on 28 September 2025.** Pakistan were dismissed for 146; India reached 150/5 with two balls remaining. Tilak Varma finished unbeaten on 69 and was Player of the Match. [Completed match record](https://cricketdatabase.com/matches/2025-09-28-pakistan-v-india).

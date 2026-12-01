@@ -1,7 +1,7 @@
 ---
 title: "Super Over rules: batting order, repeat players and tied finishes"
 excerpt: "Understand men's T20I Super Over rules, batting order, repeat-player eligibility and tied rounds, with a worked scorecard and competition checks."
-status: draft
+status: approved
 ---
 
 A tied score does not always settle a T20 international. Under the October 2026 ICC men's T20I conditions, the teams use a Super Over: each gets up to six valid balls, and losing two wickets ends that side's innings. More runs wins; losing fewer wickets does not break another tie. The original chasing side bats first in the first Super Over. [ICC conditions, clause 16.3 and Appendix F](https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf).

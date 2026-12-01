@@ -1,7 +1,7 @@
 ---
 title: "Australia vs New Zealand, 2015 World Cup final: recovery and collapse"
 excerpt: "Why New Zealand’s 111-run recovery ended abruptly and Australia completed the 2015 final with 101 balls unused."
-status: draft
+status: approved
 ---
 
 Australia won the 2015 men's World Cup final by seven wickets at the Melbourne Cricket Ground on 29 March. New Zealand were dismissed for 183 in 45 overs; Australia reached 186 for three in 33.1. The scorecard gives the result plainly, but the decisive passage was the interruption of a recovery that had taken New Zealand to 150 for three. [New Zealand Cricket's archived scorecard](https://archive.blackcaps.co.nz/Scorecards/560/560902.html)

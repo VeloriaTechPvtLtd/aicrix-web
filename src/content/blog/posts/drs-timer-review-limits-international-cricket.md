@@ -1,7 +1,7 @@
 ---
 title: "DRS timer and review limits in international cricket"
 excerpt: "Understand the 15-second request window, unsuccessful-review limits and when an unchanged decision retains a review."
-status: draft
+status: approved
 ---
 
 The DRS countdown gives a player a short window to request a review. Under the current men’s international protocol, that window is **15 seconds from the ball becoming dead**. It is not a countdown for the third umpire to finish examining the incident. [ICC men’s T20I conditions, Appendix D, paragraph 3.2](https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf)

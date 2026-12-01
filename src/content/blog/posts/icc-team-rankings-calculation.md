@@ -1,7 +1,7 @@
 ---
 title: "ICC team ratings and weighted points explained"
 excerpt: "Understand ICC team rating points, weighted match totals and annual updates through a fictional calculation and the dated May 2026 ranking changes."
-status: draft
+status: approved
 ---
 
 An ICC team rating is an average of rating points over the relevant match or series total, rounded for display. It is not the team’s accumulated runs, its win percentage or the sum of its players’ individual ratings. [ICC methodology overview](https://www.icc-cricket.com/rankings/about).

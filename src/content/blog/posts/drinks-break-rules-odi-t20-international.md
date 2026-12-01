@@ -1,7 +1,7 @@
 ---
 title: "Drinks breaks in ODIs and T20Is: timing and exceptions"
 excerpt: "Distinguish scheduled drinks, individual drinks and innings intervals, including shortened T20I examples."
-status: draft
+status: approved
 ---
 
 Scheduled drinks, a quick drink for one player and the interval between innings are different events. Seeing someone carry water onto the field does not by itself mean a full drinks break has started. The format and applicable playing conditions decide which permissions apply.

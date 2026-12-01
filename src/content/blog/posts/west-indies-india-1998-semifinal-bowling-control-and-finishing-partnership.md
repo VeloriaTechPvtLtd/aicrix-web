@@ -1,7 +1,7 @@
 ---
 title: "West Indies vs India, 1998 semifinal: control and a finishing stand"
 excerpt: "Dillon’s wickets and King’s economical debut helped set up a chase completed by Lara and Arthurton."
-status: draft
+status: approved
 ---
 
 West Indies beat India by six wickets at Dhaka on 31 October 1998. India made 242/6; West Indies reached 245/4 in 47 overs. Mervyn Dillon was player of the match. [Contemporary scorecard](https://i.imgci.com/link_to_database/ARCHIVE/1998-99/OD_TOURNEYS/WIC/SCORECARDS/IND_WI_WIC_ODI-SF2_31OCT1998.html)

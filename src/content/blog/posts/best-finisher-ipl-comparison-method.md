@@ -1,7 +1,7 @@
 ---
 title: "Best finisher in IPL and how to compare the evidence"
 excerpt: "Compare IPL finishers using consistent phase windows, sample sizes and match situations, rather than treating not-outs or strike rate as a universal ranking."
-status: draft
+status: approved
 ---
 
 There is no single statistic that settles who is the best finisher in the IPL. A batter can lead a selected death-over strike-rate table, accumulate more late-innings runs or complete more successful chases. Those are different achievements, and the answer changes when the comparison quietly switches between them.

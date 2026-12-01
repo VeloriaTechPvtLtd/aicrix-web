@@ -1,7 +1,7 @@
 ---
 title: "UP Warriorz vs Delhi Capitals: contrasting WPL 2026 chases"
 excerpt: "Delhi won both 2026 meetings with UP Warriorz, but the larger wicket margin came in the slower chase. Compare the targets, partnerships and finishes."
-status: draft
+status: approved
 ---
 
 Delhi Capitals won both matches against UP Warriorz in WPL 2026, but the seven-wicket victory took longer to finish than the five-wicket one. The first chase ended on the last ball; the second finished with eight balls available. Wickets remaining and time remaining tell different parts of a T20 result.

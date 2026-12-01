@@ -1,7 +1,7 @@
 ---
 title: "Short Runs in Cricket: Accidental, Deliberate and Abandoned"
 excerpt: "Understand when a short run is deducted, when five penalty runs apply, and why turning back is different. Includes worked scoring examples."
-status: draft
+status: approved
 ---
 
 A short run is not automatically a five-run offence. An accidental failure to reach the ground, a deliberate attempt to claim an uncompleted run and an honestly abandoned attempt are different situations. Identify which occurred before changing the score.

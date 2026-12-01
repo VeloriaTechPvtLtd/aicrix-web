@@ -1,7 +1,7 @@
 ---
 title: "England vs Pakistan, 2022 T20 World Cup final: how the chase was won"
 excerpt: "How England restricted Pakistan, managed a difficult chase and finished through Ben Stokes in the 2022 T20 final."
-status: draft
+status: approved
 ---
 
 England won the men's T20 World Cup final at the Melbourne Cricket Ground on 13 November 2022, beating Pakistan by five wickets. Pakistan finished on 137/8 from 20 overs; England reached 138/5 in 19. England had chosen to field, and Sam Curran received the Player of the Match award. Those are the essentials of the result, but the final score alone understates the difficulty of the chase. [BCCI match details](https://www.bcci.tv/matches/4a111d53-fd0f-4555-a727-e01bffb1573f/england-vs-pakistan/match-details)

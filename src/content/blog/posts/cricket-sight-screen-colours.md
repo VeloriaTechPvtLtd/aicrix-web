@@ -1,7 +1,7 @@
 ---
 title: "Cricket sight screens colours and pauses explained"
 excerpt: "Learn what cricket sight screens do, why red and white balls use contrasting backgrounds and why day-night Test rules need a separate check."
-status: draft
+status: approved
 ---
 
 The large plain panel behind a bowler is not an unfinished advertising board. It is a sight screen: a background intended to help the batter pick out the ball. Its position and colour serve a different purpose from the scoreboard or the stadium’s video screen.

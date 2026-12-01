@@ -1,7 +1,7 @@
 ---
 title: "Meg Lanning WPL stats through 2026: Delhi and UP Warriorz"
 excerpt: "Separate Lanning’s three Delhi seasons from her first UP campaign, with batting pace, boundary mix and the 70 against Mumbai."
-status: draft
+status: approved
 ---
 
 Meg Lanning finished WPL 2026 with 1,200 career runs from 35 innings. Her first three seasons were with Delhi Capitals; her 2026 season was with UP Warriorz. A profile that labels all those runs as a Delhi record therefore misses a material change in her career.

@@ -1,7 +1,7 @@
 ---
 title: "India vs South Africa, 2000 KnockOut semifinal: Ganguly’s continuity"
 excerpt: "Three major partnerships built India’s total before early wickets disrupted South Africa’s reply."
-status: draft
+status: approved
 ---
 
 India beat South Africa by 95 runs in the ICC KnockOut semifinal at Nairobi on 13 October 2000. Sourav Ganguly’s unbeaten 141 underpinned 295/6; South Africa were dismissed for 200. Zaheer Khan, Anil Kumble and Sachin Tendulkar took two wickets apiece. [ICC retrospective](https://www.icc-cricket.com/news/india-v-south-africa-icc-champions-trophy-2017-a-look-ahead)

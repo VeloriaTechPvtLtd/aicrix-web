@@ -1,7 +1,7 @@
 ---
 title: "Most runs in men’s T20Is: the complete 4000-run club"
 excerpt: "Four qualifying batters, the next player below the threshold and a dated comparison of runs per innings."
-status: draft
+status: approved
 ---
 
 Babar Azam leads men’s T20I career runs with 4,596. Four batters have reached 4,000 in the complete all-international ledger checked on 14 November 2026: Babar, Jos Buttler, Rohit Sharma and Virat Kohli. The next player is Paul Stirling on 3,895, so there is no fifth qualifier at this cutoff. [ACS career leaderboard](https://stats.acscricket.com/Records/International_Twenty20/Overall/Players/Most_Career_Runs.html).

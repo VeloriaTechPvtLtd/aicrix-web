@@ -1,7 +1,7 @@
 ---
 title: "The Hundred 2026 fantasy rules squad locks and substitutes"
 excerpt: "Understand the official Hundred 2026 fantasy squad, eight block deadlines and why a substitute did not inherit an absent captain’s multiplier."
-status: draft
+status: approved
 ---
 
 ## The Hundred 2026 official fantasy game explained

@@ -1,7 +1,7 @@
 ---
 title: "India vs South Africa Durban 2007 result and the 153 run defence"
 excerpt: "Explore India\u2019s recovery in Durban, RP Singh\u2019s four-wicket spell and why the completed match result and Group E qualification outcome must be read separately."
-status: draft
+status: approved
 ---
 
 **India beat South Africa by 37 runs at Kingsmead, Durban, on 20 September 2007.** India made 153/5 and restricted South Africa to 116/9, both innings lasting 20 overs. Rohit Sharma’s unbeaten 50 earned the match award; RP Singh took 4/13. [Complete match card](https://www.mykhel.com/cricket/south-africa-vs-india-scorecard-icc-world-t20-s9920-122503/).

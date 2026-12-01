@@ -1,7 +1,7 @@
 ---
 title: "India vs South Africa, February 2026: a recovery worth 76 runs"
 excerpt: "South Africa recovered from 20/3 to 187/7 in Ahmedabad. The partnerships, bowling debits and chase equations explain India’s 76-run defeat."
-status: draft
+status: approved
 ---
 
 South Africa defeated India by 76 runs in their T20 World Cup Super Eight meeting at Narendra Modi Stadium, Ahmedabad, on 22 February 2026. South Africa made 187/7 in 20 overs, then dismissed India for 111 in 18.5. The BCCI match centre confirms the date, venue and result. This was a Super Eight match, not the final between these countries in 2024. [Official match centre](https://www.bcci.tv/matches/c2362d8c-07f8-4fd5-92b3-ff8ccf3c5d67/india-vs-south-africa)

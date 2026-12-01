@@ -1,7 +1,7 @@
 ---
 title: "Yashasvi Jaiswal IPL 2026: all 16 batting innings"
 excerpt: "The complete 427-run season ledger, not-outs and the opportunity pattern behind the 11-over Mumbai innings."
-status: draft
+status: approved
 ---
 
 Yashasvi Jaiswal finished IPL 2026 with 427 runs from 280 balls in 16 batting innings for Rajasthan Royals. He averaged 30.50, struck at 152.50 and made three half-centuries. His highest score was 77 not out against Mumbai Indians in a match reduced to 11 overs per side.

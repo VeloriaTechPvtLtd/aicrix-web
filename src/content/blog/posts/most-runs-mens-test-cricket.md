@@ -1,7 +1,7 @@
 ---
 title: "Most runs in men’s Tests: the 12,000-run club"
 excerpt: "Seven career leaders, Root’s gap to Tendulkar and why overall totals differ from country records."
-status: draft
+status: approved
 ---
 
 **Sachin Tendulkar leads men's Test cricket with 15,921 runs.** Joe Root is second on 14,278 in the records checked on 14 November 2026. Seven players have reached 12,000 Test runs; the next player below that threshold is Brian Lara on 11,953. This is an overall career list, not a calendar-year or World Test Championship table. [ACS career records](https://stats.acscricket.com/Records/Test/Overall/Batting/Most_Career_Runs.html).

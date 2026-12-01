@@ -1,7 +1,7 @@
 ---
 title: "Smriti Mandhana’s T20I centuries through October 2026"
 excerpt: "Two hundreds, a separate October batting sample and dated captaincy announcements explain what this T20I snapshot does and does not cover."
-status: draft
+status: approved
 ---
 
 Smriti Mandhana had two Women’s T20 International centuries through 20 October 2026. Her first came against England in June 2025; her second came against Hong Kong China in September 2026. This is a dated international-format record, not her WPL or ODI century tally.

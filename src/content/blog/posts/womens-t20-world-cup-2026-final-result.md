@@ -1,7 +1,7 @@
 ---
 title: "Women’s T20 World Cup 2026 final: Australia’s seven-wicket chase"
 excerpt: "England’s recovery, Australia’s century stand and the changing chase equation in the Lord’s final."
-status: draft
+status: approved
 ---
 
 ## Australia won by seven wickets at Lord’s

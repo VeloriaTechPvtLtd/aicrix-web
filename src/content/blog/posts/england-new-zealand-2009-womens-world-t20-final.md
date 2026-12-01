@@ -1,7 +1,8 @@
 ---
 title: "England vs New Zealand, 2009 Women’s World T20 final: Brunt and Taylor lead the win"
 excerpt: "Brunt’s early wickets and Claire Taylor’s unbeaten chase secured the inaugural women’s World T20 title at Lord’s."
-status: draft
+seoTitle: "England vs New Zealand: 2009 Women’s T20 World Cup Final"
+status: approved
 ---
 
 England won the inaugural Women's World T20 final at Lord's on 21 June 2009, beating New Zealand by six wickets. New Zealand were dismissed for 85, and England reached 86/4 in 17 overs with Claire Taylor unbeaten on 39. Katherine Brunt was Player of the Match after taking 3/6. [NZC historical scorecard](https://archive.blackcaps.co.nz/Scorecards/180/180955.html)

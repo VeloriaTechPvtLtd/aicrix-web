@@ -1,7 +1,7 @@
 ---
 title: "India vs England NatWest final 2002 result and the 326 chase"
 excerpt: "Follow the 326-run chase from India\u2019s five-wicket collapse through Yuvraj and Kaif\u2019s recovery and the decisive final deliveries."
-status: draft
+status: approved
 ---
 
 India won the **2002 NatWest Series final by two wickets with three balls remaining** at Lord’s on 13 July. England made 325/5; India reached 326/8 in 49.3 overs. Mohammad Kaif finished unbeaten on 87 and was player of the match. This was the final of the England–India–Sri Lanka triangular ODI series. [Contemporary scorecard](https://img.cricinfo.com/db/ARCHIVE/2002/OD_TOURNEYS/NWS/SCORECARDS/ENG_IND_NWS_ODI-FINAL_13JUL2002.html).

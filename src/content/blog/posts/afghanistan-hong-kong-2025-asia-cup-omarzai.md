@@ -1,7 +1,7 @@
 ---
 title: "Afghanistan vs Hong Kong, 2025: Omarzai’s two-part contribution"
 excerpt: "Omarzai accelerated Afghanistan’s innings and then took an early wicket in a 94-run Asia Cup win."
-status: draft
+status: approved
 ---
 
 Afghanistan beat Hong Kong by 94 runs in the Asia Cup opener at Abu Dhabi on 9 September 2025. Afghanistan made 188/6; Hong Kong finished on 94/9. Hong Kong were **not all out**. [Afghanistan Cricket Board fixture and report](https://acb.af/en-us/matches/fixture/129)

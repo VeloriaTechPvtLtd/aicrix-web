@@ -1,7 +1,7 @@
 ---
 title: "PBKS vs RR IPL 2026: the 223-run chase and contrasting spells"
 excerpt: "How Rajasthan overcame Punjab’s economical spin spells and finished a six-wicket chase in Mullanpur."
-status: draft
+status: approved
 ---
 
 Rajasthan Royals beat Punjab Kings by six wickets in their only completed meeting of IPL 2026, at New Chandigarh on 28 April. Punjab made 222/4 in 20 overs; Rajasthan reached 228/4 in 19.2, with Donovan Ferreira finishing on 52 not out and Shubham Dubey on 31 not out.

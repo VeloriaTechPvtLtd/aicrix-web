@@ -1,7 +1,7 @@
 ---
 title: "Cricket bat size limits and the bat gauge explained"
 excerpt: "Compare blade limits with gauge openings, and understand why passing through a larger opening is not enough."
-status: draft
+status: approved
 ---
 
 When an umpire slides a frame over a cricket bat, the object is a **bat gauge**. It checks the bat against a prescribed shape. The test is not a measurement of how far the batter can hit the ball.

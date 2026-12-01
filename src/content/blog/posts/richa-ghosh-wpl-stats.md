@@ -1,7 +1,7 @@
 ---
 title: "Richa Ghosh WPL stats through 2026: batting and keeping records"
 excerpt: "Four seasons of batting returns, a zero-ball not-out and separate fielding categories explain Richa’s WPL contribution."
-status: draft
+status: approved
 ---
 
 Richa Ghosh’s WPL record through 2026 contains 814 runs from 35 matches, with a highest score of 90. The headline total is only part of her contribution: she is a wicketkeeper-batter, and her fielding record needs to be kept separate from her scoring rate.
