@@ -1,6 +1,7 @@
 ---
 title: "Powerplay rules in men’s ODIs and T20Is"
-excerpt: "Compare men's ODI and T20I powerplay fielding restrictions, scheduled phases and shortened-match adjustments without mixing international and league rules."
+seoTitle: "ODI & T20I Powerplay Rules: Overs & Field Limits"
+excerpt: "Exact fielding restrictions and over windows for men's ODI and T20I powerplays, including shortened-match adjustments—separate from league rules."
 status: approved
 ---
 
