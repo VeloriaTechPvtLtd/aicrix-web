@@ -1,6 +1,7 @@
 ---
 title: "Most international centuries: the complete 60-hundred club"
-excerpt: "Six men, their Test, ODI and T20I components, and why format leaders differ from the combined record."
+seoTitle: "Most Centuries in International Cricket: Full List"
+excerpt: "See the complete list of batters with 60+ international centuries across Tests, ODIs and T20Is—plus why format leaders differ from the combined total."
 status: approved
 ---
 
