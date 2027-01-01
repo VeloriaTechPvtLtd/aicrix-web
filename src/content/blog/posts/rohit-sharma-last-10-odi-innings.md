@@ -1,6 +1,7 @@
 ---
 title: "Rohit Sharma’s last 10 ODI innings through 13 November 2026"
-excerpt: "A dated ten-innings table shows 502 runs, two hundreds and two ducks, with calculations that distinguish this sample from career form."
+seoTitle: "Rohit Sharma Last 10 ODI Innings Scores (Table)"
+excerpt: "Match-by-match Rohit Sharma last 10 ODI innings scorecard (through 13 Nov 2026): 502 runs, two centuries, two ducks and exact rolling average."
 status: approved
 ---
 
