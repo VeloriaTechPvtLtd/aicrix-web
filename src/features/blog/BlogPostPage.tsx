@@ -3,6 +3,7 @@ import { ArrowLeft } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import type { BlogPost } from '@/content/blog/load-posts';
+import { APP_STORE_URL, GOOGLE_PLAY_BLOG_URL } from '@/lib/app-stores';
 import { SiteShell } from '../reference/SiteShell';
 import '../pages/page-layout-aicrix.css';
 import './blog-article.css';
@@ -44,6 +45,46 @@ export const BlogPostPage = ({ post }: { post: BlogPost }) => {
               ),
             }}>{post.body}</ReactMarkdown>
           </article>
+          {!post.preview && !post.archived && (
+            <aside className="blog-app-cta" aria-label="Download the AiCrix app">
+              <div className="blog-app-cta-copy">
+                <h2>Get live AI cricket predictions on your phone</h2>
+                <p>Track win probabilities, player matchups, toss updates, and Fantasy XI insights in the AiCrix app.</p>
+              </div>
+              <div className="stores">
+                <a
+                  className="store-badge google"
+                  href={GOOGLE_PLAY_BLOG_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Get AiCrix on Google Play, opens in a new tab"
+                >
+                  <svg aria-hidden="true">
+                    <use href="#google"></use>
+                  </svg>
+                  <span>
+                    <small>GET IT ON</small>
+                    <strong>Google Play</strong>
+                  </span>
+                </a>
+                <a
+                  className="store-badge"
+                  href={APP_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Download AiCrix on the App Store, opens in a new tab"
+                >
+                  <svg aria-hidden="true">
+                    <use href="#apple"></use>
+                  </svg>
+                  <span>
+                    <small>Download on the</small>
+                    <strong>App Store</strong>
+                  </span>
+                </a>
+              </div>
+            </aside>
+          )}
           <footer className="blog-article-footer">
             <Link href="/blog" className="blog-back-link"><ArrowLeft size={16} aria-hidden="true" /> Back to Blog</Link>
             {!post.preview && !post.archived && <Link href="/download" className="blog-back-link">Get the AiCrix app</Link>}

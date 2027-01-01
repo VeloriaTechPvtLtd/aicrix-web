@@ -224,14 +224,24 @@ export function ScreenGallery() {
             </svg>
           </button>
         </div>
-        <a
-          className="gallery-source"
-          href="https://apps.apple.com/in/app/aicrix-ai-cricket-predictions/id6759485224"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {"View on the App Store ↗"}
-        </a>
+        <div className="gallery-sources">
+          <a
+            className="gallery-source"
+            href="https://play.google.com/store/apps/details?id=com.veloria.aicrix&hl=en_IN"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {"View on Google Play ↗"}
+          </a>
+          <a
+            className="gallery-source"
+            href="https://apps.apple.com/in/app/aicrix-ai-cricket-predictions/id6759485224"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {"View on the App Store ↗"}
+          </a>
+        </div>
       </div>
     </dialog>
   );
