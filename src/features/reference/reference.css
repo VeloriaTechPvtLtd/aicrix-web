@@ -4299,3 +4299,4 @@ details p {
   .home-blog-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .home-blog-card { padding: 22px; }
 }
+.gallery-sources { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }

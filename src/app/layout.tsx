@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "@/features/reference/reference.css";
+import { APP_STORE_ID } from "@/lib/app-stores";
 
 /**
  * Prevent Next.js error overlay from showing "[object Event]" when a promise rejects
@@ -70,6 +71,7 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   icons: { icon: "/applogo.svg", apple: "/applogo.svg" },
+  other: { "apple-itunes-app": `app-id=${APP_STORE_ID}` },
 };
 
 const jsonLd = {
