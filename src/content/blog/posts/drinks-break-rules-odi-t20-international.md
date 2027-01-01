@@ -1,6 +1,7 @@
 ---
 title: "Drinks breaks in ODIs and T20Is: timing and exceptions"
-excerpt: "Distinguish scheduled drinks, individual drinks and innings intervals, including shortened T20I examples."
+seoTitle: "ODI & T20I Drinks Break Time & Rules Explained"
+excerpt: "Exact ODI and T20I drinks break timing, duration limits, unscheduled drinks exceptions and innings intervals—including shortened-match examples."
 status: approved
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Sachin Tendulkar stats by format"
-excerpt: "Completed-career Test, ODI and T20I runs, centuries, averages and wickets, with format boundaries and reproducible calculations."
+seoTitle: "Sachin Tendulkar Stats: Runs, 100s & Records"
+excerpt: "Complete career Sachin Tendulkar stats by format—Test, ODI and T20I runs, centuries, averages and wickets, with exact format boundaries explained."
 status: approved
 ---
 

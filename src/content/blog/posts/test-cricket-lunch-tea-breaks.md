@@ -1,6 +1,7 @@
 ---
 title: "Test cricket lunch and tea breaks explained"
-excerpt: "Understand Test lunch and tea durations, early intervals and late breaks, with a practical checklist for following official restart updates."
+seoTitle: "Test Cricket Lunch & Tea Break Times Explained"
+excerpt: "How long are Test cricket lunch and tea breaks? Exact session durations, early/late interval rules, and how to track overs remaining and restart times."
 status: approved
 ---
 

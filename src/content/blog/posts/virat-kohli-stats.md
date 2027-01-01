@@ -1,6 +1,7 @@
 ---
 title: "Virat Kohli stats by format and career stage"
-excerpt: "Kohli’s completed Test and T20I records, active ODI figures through 13 November 2026, and separate IPL totals."
+seoTitle: "Virat Kohli Stats: Test, ODI, T20I & IPL"
+excerpt: "Virat Kohli career stats by format: completed Test and T20I records, ODI figures through 13 Nov 2026, plus separate IPL totals and milestones."
 status: approved
 ---
 
