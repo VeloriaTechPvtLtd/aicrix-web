@@ -1,6 +1,7 @@
 ---
 title: "Most centuries in men’s T20 internationals"
-excerpt: "The joint leaders, all players with at least four hundreds and the difference between international and all-T20 records."
+seoTitle: "Most Centuries in T20 International Cricket"
+excerpt: "Who holds the record for most T20I centuries? Full list of joint leaders and every player with 4+ T20I hundreds, kept separate from franchise T20 stats."
 status: approved
 ---
 
